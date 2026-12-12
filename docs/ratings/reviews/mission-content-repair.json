@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1797048925401,
+  "generatedAt": 1797089781032,
   "modId": "mission-content-repair",
   "reviews": [
     {
@@ -13,7 +13,12 @@
       "version": "1.3.4",
       "date": "2026-12-02",
       "body": "3级任务截击破坏者 最后一层 没有刷掉任务品40x被没收的病原体 （20 m²) 的任务怪 找到了 任务品刷都了第一层怪死亡后",
-      "edited": true
+      "edited": true,
+      "reply": {
+        "date": "2026-12-12",
+        "body": "已修复",
+        "edited": false
+      }
     },
     {
       "id": "rv-1796109387465-3908",
@@ -25,7 +30,12 @@
       "version": "1.3.4",
       "date": "2026-12-01",
       "body": "姐妹会剧情任务 跟踪还是扫描 与修女对话出来的是空白界面 无法进行",
-      "edited": false
+      "edited": false,
+      "reply": {
+        "date": "2026-12-12",
+        "body": "已修复",
+        "edited": false
+      }
     },
     {
       "id": "rv-1795944967981-13412",
@@ -37,7 +47,12 @@
       "version": "1.3.4",
       "date": "2026-11-29",
       "body": "2级任务 测量地点 第二次 有刷任务船 但是无法使用分析仪获得任务物品  还有触发的高声望1级故事线-安全 任务人特斯 艾耶姆 没有显示任务",
-      "edited": false
+      "edited": false,
+      "reply": {
+        "date": "2026-12-12",
+        "body": "已修复",
+        "edited": false
+      }
     },
     {
       "id": "rv-1795513982234-11268",
@@ -49,7 +64,12 @@
       "version": "1.3.2",
       "date": "2026-11-24",
       "body": "感谢作者辛苦修复，目前只刷了一些萨沙四级安全反映以下\n1：所有四级任务奖励 lp ISK给的一模一样\n2：已安装作者的更合理掉落，打腹背受敌G海军 供养者A海军 瓶瓶罐罐A海军 \n统合部 不掉落对应狗牌\n3：缺了势力任务过滤，比如我在萨沙做任务会接到打萨沙怪任务",
-      "edited": true
+      "edited": true,
+      "reply": {
+        "date": "2026-12-12",
+        "body": "这三项均已修复，部分修复内容在更合理的掉落模组内，需结合一起使用",
+        "edited": false
+      }
     },
     {
       "id": "rv-1795534484871-26156",
@@ -121,7 +141,7 @@
     }
   ],
   "stars": {
-    "count": 17,
+    "count": 19,
     "keys": [
       "1cf18c6a9660",
       "f7363ebbc238",
@@ -139,12 +159,14 @@
       "2ce343b21782",
       "a21722a4fb5d",
       "5cbd4a76f7f7",
-      "462ec728ed16"
+      "462ec728ed16",
+      "be7e32f53bf8",
+      "f423dc6ab3e0"
     ]
   },
   "signature": {
     "alg": "ed25519",
     "keyId": "evejs-ratings-2026-10-01",
-    "sig": "sbCOydAJuc4I7Z1hbvbdkkeZpXv37chESFKr2fj5p9jZa5hTB1i1TVKAyeHE/mgJUCdwfs19JuSAvuTTPkEcAA=="
+    "sig": "iTcAEzTmbRS3iCzBwsl3dRdGK8P2uWiFuECViYG+p1iZJNOMV94DbP9eM4+noI4lQwXFfPSzJZpGmxooP7qgDw=="
   }
 }

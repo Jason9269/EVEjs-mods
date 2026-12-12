@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1797048925401,
+  "generatedAt": 1797089890122,
   "mods": {
     "belt-respawn-cooldown": {
       "stars": 1,
@@ -17,17 +17,17 @@
       ]
     },
     "better-loot": {
-      "stars": 5,
+      "stars": 6,
       "comments": 0,
       "average": 5,
-      "count": 5,
+      "count": 6,
       "withText": 0,
       "histogram": [
         0,
         0,
         0,
         0,
-        5
+        6
       ]
     },
     "bug-fixes": {
@@ -129,17 +129,17 @@
       ]
     },
     "evejs-autolockfire": {
-      "stars": 12,
+      "stars": 13,
       "comments": 3,
       "average": 5,
-      "count": 12,
+      "count": 13,
       "withText": 3,
       "histogram": [
         0,
         0,
         0,
         0,
-        12
+        13
       ]
     },
     "evejs-autolockfire-cn": {
@@ -157,17 +157,17 @@
       ]
     },
     "evejs-automining": {
-      "stars": 7,
+      "stars": 8,
       "comments": 3,
       "average": 5,
-      "count": 7,
+      "count": 8,
       "withText": 3,
       "histogram": [
         0,
         0,
         0,
         0,
-        7
+        8
       ]
     },
     "evejs-bastion-10s": {
@@ -591,17 +591,17 @@
       ]
     },
     "mission-content-repair": {
-      "stars": 17,
+      "stars": 19,
       "comments": 8,
       "average": 5,
-      "count": 17,
+      "count": 19,
       "withText": 8,
       "histogram": [
         0,
         0,
         0,
         0,
-        17
+        19
       ]
     },
     "mobile-tractor-enhancement": {
@@ -748,6 +748,6 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "evejs-ratings-2026-10-01",
-    "sig": "FYuVNXaYZwO38rAKzlSu2vOcu7qRVjJ1RYYvtltLgBcJwyJ0H3xOUEaYKKbXmXaFsHm6CXld1NZJx/KPu3TrBA=="
+    "sig": "N6M+01D2G3+pCgtT4d1iCi2QnTZD2hXkJbkDOTsrrN36l24/5HIehVRYk4V1nVQxVEJ96L4Iko+lL1DDvBEVBQ=="
   }
 }

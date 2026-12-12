@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1795596287910,
+  "generatedAt": 1797089768782,
   "modId": "evejs-automining",
   "reviews": [
     {
@@ -56,7 +56,7 @@
     }
   ],
   "stars": {
-    "count": 7,
+    "count": 8,
     "keys": [
       "12486cab79d0",
       "be5406f98fa8",
@@ -64,12 +64,13 @@
       "6a316d31c8c0",
       "bc816da2a7bc",
       "e5d047c9455a",
-      "f7363ebbc238"
+      "f7363ebbc238",
+      "f423dc6ab3e0"
     ]
   },
   "signature": {
     "alg": "ed25519",
     "keyId": "evejs-ratings-2026-10-01",
-    "sig": "fcdcPVr3cTV5956z/XOSMQhFgVEViyW5pExh0nnZYNxeXWyAV4OR7lfVuckRW1/btlGIhN0wvoiuQ52NR7ubCQ=="
+    "sig": "uSH03wnVLqoOIgBertLdeMl6uNBz8e9bTiaOF6gbsywiIxnoJ4WvtNtMEeMWcWbI+VRf+yLLrQtKms3w+4GsDQ=="
   }
 }
