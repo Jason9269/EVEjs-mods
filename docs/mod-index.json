@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-12-12T17:17:43.901Z",
+  "publishedAt": "2026-12-12T17:21:14.317Z",
   "mods": [
     {
       "author": {
@@ -436,7 +436,7 @@
       ],
       "version": "1.0.24",
       "source": "diguo520/evejs-mod-evejs-automining",
-      "downloads": 2124,
+      "downloads": 2125,
       "cdnHits": 3121
     },
     {
@@ -839,7 +839,7 @@
       ],
       "version": "1.1.1",
       "source": "fengkuangtm/evejs-mod-evejs-faction-sim-fork",
-      "downloads": 997,
+      "downloads": 998,
       "cdnHits": 0
     },
     {
@@ -5002,7 +5002,7 @@
       ],
       "version": "1.2.4",
       "source": "jealous123456789/evejs-mod-pi-manager",
-      "downloads": 749,
+      "downloads": 750,
       "cdnHits": 2
     },
     {
@@ -5699,7 +5699,7 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "944f9c6ed4b6",
-    "sig": "eLb2RUpMzNK7XJm0c4XWKKipDGFGe5HO1cH/BdpKTrcEmzeNO9BCQ8/1WeFi2Q2uXSLpwpCcEi1vQn1amb9zBA==",
-    "signedAt": "2026-12-12T17:17:43.908Z"
+    "sig": "bFWmGAaw+4aNut8x6rquNYwjwutIToJgFbHJqxHGGRdDkmdLz3RbKLOJNPBm2ytc48Quco6Wm0OeMyz/RUB2Ag==",
+    "signedAt": "2026-12-12T17:21:14.323Z"
   }
 }
