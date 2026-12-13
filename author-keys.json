@@ -238,5 +238,11 @@
     "publicKey": "",
     "repo": "zhukai121/evejs-mod-ship-operations-assistant-261126",
     "firstSeen": "2026-12-05"
+  },
+  "au-mwxotp20bv4k": {
+    "keyId": "87dd14afef14",
+    "publicKey": "",
+    "repo": "wbllm99199/evejs-mod-ship-fighter-conversion",
+    "firstSeen": "2026-12-13"
   }
 }

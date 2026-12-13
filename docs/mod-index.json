@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-12-13T07:13:29.356Z",
+  "publishedAt": "2026-12-13T08:13:39.440Z",
   "mods": [
     {
       "author": {
@@ -616,7 +616,7 @@
       "tags": [],
       "version": "0.1.6",
       "source": "MateralCMX/evejs-mod-gm-menu-localization",
-      "downloads": 1108,
+      "downloads": 1109,
       "cdnHits": 6
     },
     {
@@ -778,7 +778,7 @@
       ],
       "banner": "shots/Banner/banner.jpg",
       "source": "xuenaimiao/evejs-mod-evejs-faction-sim",
-      "downloads": 2733,
+      "downloads": 2736,
       "cdnHits": 3311
     },
     {
@@ -839,7 +839,7 @@
       ],
       "version": "1.1.1",
       "source": "fengkuangtm/evejs-mod-evejs-faction-sim-fork",
-      "downloads": 1005,
+      "downloads": 1006,
       "cdnHits": 0
     },
     {
@@ -1529,7 +1529,7 @@
       ],
       "version": "1.0.12",
       "source": "diguo520/evejs-mod-evejs-cntext-fix",
-      "downloads": 1764,
+      "downloads": 1765,
       "cdnHits": 2
     },
     {
@@ -1748,7 +1748,7 @@
       ],
       "version": "1.4.1",
       "source": "jealous123456789/evejs-mod-mission-content-repair",
-      "downloads": 3874,
+      "downloads": 3884,
       "cdnHits": 6
     },
     {
@@ -1798,7 +1798,7 @@
       "tags": [],
       "version": "0.1.2",
       "source": "MateralCMX/evejs-mod-mission-repair",
-      "downloads": 626,
+      "downloads": 627,
       "cdnHits": 0
     },
     {
@@ -2179,7 +2179,7 @@
       ],
       "version": "1.2.0",
       "source": "xxxuan42/evejs-mod-evejs-moonscan-all",
-      "downloads": 653,
+      "downloads": 654,
       "cdnHits": 6
     },
     {
@@ -4046,7 +4046,7 @@
       ],
       "version": "1.1.9",
       "source": "jealous123456789/evejs-mod-better-loot",
-      "downloads": 1331,
+      "downloads": 1332,
       "cdnHits": 6
     },
     {
@@ -4360,7 +4360,7 @@
       "tags": [],
       "version": "1.6.6",
       "source": "Mimataer/evejs-mod-evejs-xin-shi-li-chuan",
-      "downloads": 222,
+      "downloads": 227,
       "cdnHits": 0
     },
     {
@@ -5124,6 +5124,51 @@
     },
     {
       "author": {
+        "id": "au-mwxotp20bv4k",
+        "keyId": "87dd14afef14",
+        "name": "廻"
+      },
+      "category": "玩法",
+      "changelog": "首次市场发布：支持将装配舰船影印为 6 舰轻型、3 舰重型及 1 舰战列级铁骑；提供常规武器／自用／特种三组控制、环绕交战、模板更新与增造、真实电容、配套无人机、指挥脉冲波和注电器。修复中止召回后堡垒无法重启，支持批量堡垒控制。已清理历史测试和缓存，并补充安装、使用及卸载说明。首次使用须安装客户端增量 0.1.3（协议 2），具体环境要求见 README。",
+      "conflicts": [],
+      "delisted": false,
+      "description": "将已装配舰船影印为可操控的铁骑中队：三组按钮分别控制常规武器、自用与特种装备，支持模板更新与增造、智能环绕、堡垒批量控制、真实电容和配套无人机。",
+      "displayName": "舰船影印铁骑工坊",
+      "downloadUrls": [
+        {
+          "mirror": "github",
+          "priority": 1,
+          "url": "https://github.com/wbllm99199/evejs-mod-ship-fighter-conversion/releases/download/v0.1.12/ship-fighter-conversion-0.1.12.zip"
+        }
+      ],
+      "evejsVersions": [
+        "261130.2"
+      ],
+      "featured": false,
+      "highlights": [],
+      "history": [],
+      "id": "ship-fighter-conversion",
+      "publishedAt": "2026-12-13",
+      "readme": [
+        "市场详情中的长篇功能说明来自本目录的 `README.md`。修改本文，提升清单中的版本号，再从启动器的“发布模组”提交更新即可；简短的市场卡片文案则在 `evejs-launcher.mod.json` 的 `description` 字段中修改。启动器重新发布时会重新签名、打包并提交审核，市场收录更新以审核结果为准。"
+      ],
+      "repo": "https://github.com/wbllm99199/evejs-mod-ship-fighter-conversion",
+      "requiresRestart": true,
+      "sha256": "5843dff1c6da684cd20b13c970d0be41ea255a0ffdfb2127f1ac50f2d7ac8e3f",
+      "sizeBytes": 78641,
+      "tags": [
+        "铁骑",
+        "DIY",
+        "装配",
+        "自定义"
+      ],
+      "version": "0.1.12",
+      "source": "wbllm99199/evejs-mod-ship-fighter-conversion",
+      "downloads": 0,
+      "cdnHits": 0
+    },
+    {
+      "author": {
         "id": "au-muwl3cbjkr4n",
         "keyId": "90d34319723f",
         "name": "JonnyTC"
@@ -5699,7 +5744,7 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "944f9c6ed4b6",
-    "sig": "Qtbzic58WPqoIkAk/qQjYn4lf2/03VprE6Tmem+QM7rJKIVwx6IxIrd9bAR8sM4vWqBBQJ2mg01/vdNsTKx5Cw==",
-    "signedAt": "2026-12-13T07:13:29.363Z"
+    "sig": "Qz/qDfi19T5tX6k+n2r08V2IFbtj50IypLd+pkjCTUG12ASCwU7x0jxXUfpgonJthHGiyCje948mE5c4Dd8EBw==",
+    "signedAt": "2026-12-13T08:13:39.445Z"
   }
 }
