@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-12-13T12:46:44.613Z",
+  "publishedAt": "2026-12-13T12:51:28.820Z",
   "mods": [
     {
       "author": {
@@ -2578,7 +2578,7 @@
       ],
       "version": "2.3.5",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-dafeiyu-armory",
-      "downloads": 552,
+      "downloads": 553,
       "cdnHits": 0
     },
     {
@@ -5803,7 +5803,7 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "944f9c6ed4b6",
-    "sig": "Xw0EoDAFj34WuowMPaesy9O8EIXso82wdgMbG6D5JxHOOW18IfNZffduQNnmNFCXl5ZMVSJ9QCh+xHM60xgDDw==",
-    "signedAt": "2026-12-13T12:46:44.620Z"
+    "sig": "fb12msZdZvAXTCsBZ3jSX/gPrQcrwD7DxzXrP8rlYaI8sAXVDxZySQi2iGpDH3YId9foGRipjYRpPIquDD4nAg==",
+    "signedAt": "2026-12-13T12:51:28.828Z"
   }
 }
