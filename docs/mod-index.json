@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-12-14T16:02:29.742Z",
+  "publishedAt": "2026-12-14T16:06:33.391Z",
   "mods": [
     {
       "author": {
@@ -436,7 +436,7 @@
       ],
       "version": "1.0.24",
       "source": "diguo520/evejs-mod-evejs-automining",
-      "downloads": 2153,
+      "downloads": 2154,
       "cdnHits": 3129
     },
     {
@@ -1988,7 +1988,7 @@
       ],
       "version": "0.2.2",
       "source": "HotshotGOGOGO/evejs-mod-corp-ai-console",
-      "downloads": 152,
+      "downloads": 153,
       "cdnHits": 0
     },
     {
@@ -2034,7 +2034,7 @@
       ],
       "version": "0.1.9",
       "source": "HotshotGOGOGO/evejs-mod-corp-ai-combat",
-      "downloads": 304,
+      "downloads": 305,
       "cdnHits": 0
     },
     {
@@ -2725,7 +2725,7 @@
       ],
       "version": "1.8.0",
       "source": "xxxuan42/evejs-mod-evejs-missile-retarget",
-      "downloads": 423,
+      "downloads": 424,
       "cdnHits": 0
     },
     {
@@ -4571,7 +4571,7 @@
       ],
       "version": "1.8.3",
       "source": "xxxuan42/evejs-mod-evejs-mobile-tractor-enhancement",
-      "downloads": 399,
+      "downloads": 400,
       "cdnHits": 0
     },
     {
@@ -4663,7 +4663,7 @@
       ],
       "version": "1.0.4",
       "source": "jealous123456789/evejs-mod-belt-respawn-cooldown",
-      "downloads": 663,
+      "downloads": 664,
       "cdnHits": 0
     },
     {
@@ -4828,7 +4828,7 @@
       ],
       "version": "1.0.3",
       "source": "jealous123456789/evejs-mod-chat-edge-lane-fix",
-      "downloads": 487,
+      "downloads": 488,
       "cdnHits": 0
     },
     {
@@ -4944,7 +4944,7 @@
       ],
       "version": "1.0.3",
       "source": "jealous123456789/evejs-mod-autopilot-warp-zero",
-      "downloads": 641,
+      "downloads": 642,
       "cdnHits": 0
     },
     {
@@ -5253,7 +5253,7 @@
       ],
       "version": "0.1.14",
       "source": "wbllm99199/evejs-mod-ship-fighter-conversion",
-      "downloads": 36,
+      "downloads": 37,
       "cdnHits": 0
     },
     {
@@ -5635,7 +5635,7 @@
       ],
       "version": "1.24.0",
       "source": "xxxuan42/evejs-mod-evejs-jumpdrive-to-star",
-      "downloads": 876,
+      "downloads": 877,
       "cdnHits": 9
     },
     {
@@ -5824,7 +5824,7 @@
       ],
       "version": "2.4.0",
       "source": "wbllm99199/evejs-mod-fighter-auto-engage",
-      "downloads": 34,
+      "downloads": 35,
       "cdnHits": 0
     },
     {
@@ -5882,7 +5882,7 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "944f9c6ed4b6",
-    "sig": "KI+aya8NlTWJ2MuKRdRgxYk9MPEJfKbkxxZdCmmx5UY1aLArOqattUPtk97VsE336fEB9Qn0WrtDO813Jm5WCQ==",
-    "signedAt": "2026-12-14T16:02:29.748Z"
+    "sig": "sYCI6RS1ESUnskzhj6TFrmQ5Rf3IVq+dF93ER88Ab3w/sBmaccNH56BmFxKjrx5Z0H6c3WBP60DR8QO+7HCRCQ==",
+    "signedAt": "2026-12-14T16:06:33.398Z"
   }
 }
