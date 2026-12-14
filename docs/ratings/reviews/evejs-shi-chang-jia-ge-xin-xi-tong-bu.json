@@ -1,18 +1,19 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1796288255804,
+  "generatedAt": 1797169524729,
   "modId": "evejs-shi-chang-jia-ge-xin-xi-tong-bu",
   "reviews": [],
   "stars": {
-    "count": 2,
+    "count": 3,
     "keys": [
       "ec4515b3c26e",
-      "5006c71fea83"
+      "5006c71fea83",
+      "a33e396bd4fb"
     ]
   },
   "signature": {
     "alg": "ed25519",
     "keyId": "evejs-ratings-2026-10-01",
-    "sig": "x31fOmVVfT8ZdxGuLqW4EWKOuDzVm8jeZDq4yZe2I78DLAF250R7/ZLfwIwBhunvv9RjXhMOqMsIbI8ftzQlDw=="
+    "sig": "a97lgcKqsLS9zI1CtTWRoImP4aPwG6x/0YER4ViXWYXLgBRgKvYgOi2Alpq7RdRWES9NnqZpU3WGRHK3wwmHBQ=="
   }
 }

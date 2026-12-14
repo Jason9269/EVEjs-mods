@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1797141386003,
+  "generatedAt": 1797169524729,
   "mods": {
     "belt-respawn-cooldown": {
       "stars": 1,
@@ -423,17 +423,17 @@
       ]
     },
     "evejs-shi-chang-jia-ge-xin-xi-tong-bu": {
-      "stars": 2,
+      "stars": 3,
       "comments": 0,
       "average": 5,
-      "count": 2,
+      "count": 3,
       "withText": 0,
       "histogram": [
         0,
         0,
         0,
         0,
-        2
+        3
       ]
     },
     "evejs-ship-collision-fix": {
@@ -591,17 +591,17 @@
       ]
     },
     "mission-content-repair": {
-      "stars": 21,
+      "stars": 23,
       "comments": 8,
       "average": 5,
-      "count": 21,
+      "count": 23,
       "withText": 8,
       "histogram": [
         0,
         0,
         0,
         0,
-        21
+        23
       ]
     },
     "mobile-tractor-enhancement": {
@@ -748,6 +748,6 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "evejs-ratings-2026-10-01",
-    "sig": "HjmjL9Uq+x6AUkOe+2sjEHyBAEG83RAQdEB2/JNmbmidOCAzI3K4GC6ww15YcoQ3NcWBkLoWayA7zR4vEIcLDA=="
+    "sig": "Wf060Ue0XpZ2pGADKiSdwRw/dLwzPkbZwfjknp0r7nBSd9rId0b2VCY7LrUjE8JCvKPJ5Jccrnf071nl0CqDBw=="
   }
 }
