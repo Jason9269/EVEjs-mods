@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": 1797260228339,
+  "modId": "fsd-hub",
+  "reviews": [],
+  "stars": {
+    "count": 1,
+    "keys": [
+      "5cbd4a76f7f7"
+    ]
+  },
+  "signature": {
+    "alg": "ed25519",
+    "keyId": "evejs-ratings-2026-10-01",
+    "sig": "6wezvqoo54bbBTXFuFxz1UYIH6wRMDIoGMX1RozIqAB/mY0U4DQslcMTd25fIiK4HVJD07o54s9XoDwrK1CXAQ=="
+  }
+}

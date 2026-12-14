@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1797169524729,
+  "generatedAt": 1797260228339,
   "mods": {
     "belt-respawn-cooldown": {
       "stars": 1,
@@ -129,17 +129,17 @@
       ]
     },
     "evejs-autolockfire": {
-      "stars": 13,
+      "stars": 14,
       "comments": 3,
       "average": 5,
-      "count": 13,
+      "count": 14,
       "withText": 3,
       "histogram": [
         0,
         0,
         0,
         0,
-        13
+        14
       ]
     },
     "evejs-autolockfire-cn": {
@@ -535,6 +535,20 @@
       ]
     },
     "evejs-yuan-zheng": {
+      "stars": 2,
+      "comments": 0,
+      "average": 5,
+      "count": 2,
+      "withText": 0,
+      "histogram": [
+        0,
+        0,
+        0,
+        0,
+        2
+      ]
+    },
+    "fsd-hub": {
       "stars": 1,
       "comments": 0,
       "average": 5,
@@ -591,17 +605,17 @@
       ]
     },
     "mission-content-repair": {
-      "stars": 23,
+      "stars": 24,
       "comments": 8,
       "average": 5,
-      "count": 23,
+      "count": 24,
       "withText": 8,
       "histogram": [
         0,
         0,
         0,
         0,
-        23
+        24
       ]
     },
     "mobile-tractor-enhancement": {
@@ -748,6 +762,6 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "evejs-ratings-2026-10-01",
-    "sig": "Wf060Ue0XpZ2pGADKiSdwRw/dLwzPkbZwfjknp0r7nBSd9rId0b2VCY7LrUjE8JCvKPJ5Jccrnf071nl0CqDBw=="
+    "sig": "4vxd6KtBE6WlHMbhvh4Skxi5y1TkToko6T5XDAyhqnhq1nCcvzUWLhSpNKqsYVFZhxxMbiMZWAXF7jpuShTyAQ=="
   }
 }

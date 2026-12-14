@@ -1,17 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1795527054653,
+  "generatedAt": 1797224255457,
   "modId": "evejs-yuan-zheng",
   "reviews": [],
   "stars": {
-    "count": 1,
+    "count": 2,
     "keys": [
-      "d0e93ae46807"
+      "d0e93ae46807",
+      "5c23d743b680"
     ]
   },
   "signature": {
     "alg": "ed25519",
     "keyId": "evejs-ratings-2026-10-01",
-    "sig": "M+7KG4P2EobcbGlt3mGvcD1dNkpQEhigYoFpKSdg0RgH2Dps+mrOcNm4FFxifLyDgs788D6H86p5dlRtBUjiCg=="
+    "sig": "Bn5zv74tqr9cBlKYDHQmQSeTBZUaNgNkgA/MPVA0W6eluhru/4PGfv+Cossuz5jTK83O7iz1SwpKmglFXmB6DA=="
   }
 }
