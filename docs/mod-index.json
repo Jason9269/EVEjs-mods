@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-12-14T11:11:03.541Z",
+  "publishedAt": "2026-12-14T11:17:25.826Z",
   "mods": [
     {
       "author": {
@@ -2097,16 +2097,16 @@
         "name": "神秘大肥鱼"
       },
       "category": "玩法",
-      "changelog": "修复了一点点脉冲波的问题，目前属于应该是能用了，但还有点问题",
+      "changelog": "修复了一点id问题",
       "conflicts": [],
       "delisted": false,
-      "description": "米玛塔尔联合大肥鱼研究所基于冥府级改造的超级航母。双技能加成（米玛塔尔/加达里航空母舰操作）：铁骑舰载机伤害、速度、跃迁核心强度、护盾抗性、指挥脉冲波、目标照明与 ECM 脉冲波、爆炸半径/速度、跟踪/最佳/失准按技能等级结算；特有：联网感应器阵列、脉冲波投射器、双指挥脉冲波、500% 指挥脉冲波范围、轻重铁骑、导管跳跃、1000% 甲板/护盾扩展、5x 侵噬周期。船体 245 万护盾 / 150 万装甲 / 110 万结构、300 万电容、1800 速度、30AU/s、5000km 锁定、40 目标、8/8/8 槽、3 超大型改装、十管铁骑挂舱 5×2 UI。1.2.7 挂舱两排 412 全显。1.2.10 修窗口加载报错。1.2.11-1.2.13 装卸铁骑后管位与计数实时刷新（服务端按原版补推 OnFighterTubeContentUpdate/Empty/TaskStatus）。1.2.14 修复客户端 ShipFighterState 的 __notifyevents__ 退化。1.2.15 修好无法起跳：104 跃迁强度 250 → 0。 1.2.16 跃迁核心强度改走 105 负值 + 效果 670（104=-50），真免疫且能起跳。 1.2.17 修正：底船 6594 与 6592 各 +50，105 改 -150，104 落到 -50。 1.2.18 导航对齐设计文档：最大速度 1800 m/s、跃迁速度 30 AU/s。 1.2.23 铁骑每级加成减半：米玛塔尔航母操作 伤害 100→50%、速度 50→25%；加达里航母操作 伤害 100→50%、速度 50→25%。 1.2.24 内置船用脉冲波服务端补丁（842 组，仅 261126.2 基线，哈希不符自动跳过）。",
+      "description": "米玛塔尔联合大肥鱼研究所基于冥府级重新开发的冥王级超级航母！更强的属性！能释放10组重型铁骑舰载机",
       "displayName": "冥王级超级航母",
       "downloadUrls": [
         {
           "mirror": "github",
           "priority": 1,
-          "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-mingwang-class/releases/download/v1.2.25/evejs-mingwang-class-1.2.25.zip"
+          "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-mingwang-class/releases/download/v1.2.28/evejs-mingwang-class-1.2.28.zip"
         }
       ],
       "evejsVersions": [
@@ -2130,24 +2130,22 @@
       ],
       "history": [],
       "id": "evejs-mingwang-class",
-      "publishedAt": "2026-12-13",
+      "publishedAt": "2026-12-14",
       "readme": [
-        "米玛塔尔共和国联合大肥鱼研究所，基于冥府级改造的双系超级航母。"
+        "双技能加成（米玛塔尔/加达里航空母舰操作）：铁骑舰载机伤害、速度、跃迁核心强度、护盾抗性、指挥脉冲波、目标照明与 ECM 脉冲波、爆炸半径/速度、跟踪/最佳/失准按技能等级结算；特有：联网感应器阵列、脉冲波投射器、双指挥脉冲波、500% 指挥脉冲波范围、轻重铁骑、导管跳跃、1000% 甲板/护盾扩展、5x 侵噬周期。船体 245 万护盾 / 150 万装甲 / 110 万结构、300 万电容、1800 速度、30AU/s、5000km 锁定、40 目标、8/8/8 槽、3 超大型改装、十管铁骑挂舱 5×2 UI。1.2.7 挂舱两排 412 全显。1.2.10 修窗口加载报错。"
       ],
       "repo": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-mingwang-class",
       "requiresRestart": true,
-      "sha256": "e2a9b3ffa1664400c94d67073fe2488e0921c34638c2c54a99bc2df020f387e7",
-      "sizeBytes": 651959,
+      "sha256": "a2905d3631e31d630bad09290e0013b6ab9f5b6f2ced0832a08a2040d250ddf2",
+      "sizeBytes": 640601,
       "tags": [
         "舰船",
         "超级航母",
         "米玛塔尔",
         "加达里",
-        "旗舰",
-        "新船",
-        "冥王级"
+        "旗舰"
       ],
-      "version": "1.2.25",
+      "version": "1.2.28",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-mingwang-class",
       "downloads": 22,
       "cdnHits": 0
@@ -2547,7 +2545,7 @@
         {
           "mirror": "github",
           "priority": 1,
-          "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-dafeiyu-armory/releases/download/v2.3.5/evejs-dafeiyu-armory-2.3.5.zip"
+          "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-dafeiyu-armory/releases/download/v2.3.7/evejs-dafeiyu-armory-2.3.7.zip"
         }
       ],
       "evejsVersions": [
@@ -2562,14 +2560,14 @@
       ],
       "history": [],
       "id": "evejs-dafeiyu-armory",
-      "publishedAt": "2026-12-13",
+      "publishedAt": "2026-12-14",
       "readme": [
         "三件彼此独立的抗性装备："
       ],
       "repo": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-dafeiyu-armory",
       "requiresRestart": true,
-      "sha256": "4eabda1f8e32d4732b331b80b20de812c679e2bfaf8cbc0e25dc9ae6decdd8e0",
-      "sizeBytes": 15447879,
+      "sha256": "43aadd4f509fdd3cfa02c690876a3401790ba5f515276a7033957af8c0a48519",
+      "sizeBytes": 15448449,
       "tags": [
         "装备",
         "抗性",
@@ -2579,9 +2577,9 @@
         "官员",
         "下载即用"
       ],
-      "version": "2.3.5",
+      "version": "2.3.7",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-dafeiyu-armory",
-      "downloads": 598,
+      "downloads": 600,
       "cdnHits": 0
     },
     {
@@ -4420,7 +4418,7 @@
       "tags": [],
       "version": "1.7.2",
       "source": "Mimataer/evejs-mod-evejs-xin-shi-li-chuan",
-      "downloads": 284,
+      "downloads": 285,
       "cdnHits": 0
     },
     {
@@ -4684,7 +4682,7 @@
         {
           "mirror": "github",
           "priority": 1,
-          "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-shenqi-class/releases/download/v1.0.21/evejs-shenqi-class-1.0.21.zip"
+          "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-shenqi-class/releases/download/v1.0.23/evejs-shenqi-class-1.0.23.zip"
         }
       ],
       "evejsVersions": [
@@ -4703,14 +4701,14 @@
       ],
       "history": [],
       "id": "evejs-shenqi-class",
-      "publishedAt": "2026-12-13",
+      "publishedAt": "2026-12-14",
       "readme": [
         "艾玛超旗舰级无畏舰，帝国海军联合大肥鱼研究所对神示级海军型的强化改造型。面板 11 条每级 + 8 条特有；每级加成按实际技能等级结算：旗舰能量炮伤害 50%、射速 10%、跟踪速度 150%、启动消耗降低 15%、失准范围 100%、最佳射程 100%；特有加成旗舰能量炮伤害 50%。装甲抗性吃完 5 级为 72/58/37/30，护盾 20/30/50/60，立体炸弹固定 -80% 周期 / -90% 电容，锁定 500 km、目标锁定数 35。"
       ],
       "repo": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-shenqi-class",
       "requiresRestart": true,
-      "sha256": "e7f0ebbcbbc61774ffd4b1ac0c68460febf32f242a07bd32c381d12da7f8fa24",
-      "sizeBytes": 635367,
+      "sha256": "892de22df20e2b624aaccf66c0e15fad7942e13f1901018434cd1a95ef9af945",
+      "sizeBytes": 536861,
       "tags": [
         "舰船",
         "无畏舰",
@@ -4719,7 +4717,7 @@
         "新船",
         "神祇级"
       ],
-      "version": "1.0.21",
+      "version": "1.0.23",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-shenqi-class",
       "downloads": 77,
       "cdnHits": 0
@@ -5255,7 +5253,7 @@
       ],
       "version": "0.1.14",
       "source": "wbllm99199/evejs-mod-ship-fighter-conversion",
-      "downloads": 26,
+      "downloads": 27,
       "cdnHits": 0
     },
     {
@@ -5826,7 +5824,7 @@
       ],
       "version": "2.4.0",
       "source": "wbllm99199/evejs-mod-fighter-auto-engage",
-      "downloads": 22,
+      "downloads": 23,
       "cdnHits": 0
     },
     {
@@ -5884,7 +5882,7 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "944f9c6ed4b6",
-    "sig": "hU93m4VrrYWML4yURSY0roaSqx+BVjNf+SzqxWSrrB02vCKg0Vu1ASN008QMzobMBw5K4c9RBv5NBgQPXBPzDQ==",
-    "signedAt": "2026-12-14T11:11:03.548Z"
+    "sig": "j4lwHTLAKrISEKEgCj4YGTwGAEQ9HEHF/Xk6c4xH88DAt9OCKTsLwbbD8wGAygHSS6OrvmX0L/wD8dHb4FS5CQ==",
+    "signedAt": "2026-12-14T11:17:25.833Z"
   }
 }
