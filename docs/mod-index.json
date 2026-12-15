@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-12-15T17:33:00.932Z",
+  "publishedAt": "2026-12-15T17:48:19.463Z",
   "mods": [
     {
       "author": {
@@ -1685,7 +1685,7 @@
         "name": "普罗旺斯煎饼果子"
       },
       "category": "玩法",
-      "changelog": "按模组内补完血袭者索迪约，菱形怪，菱形矿队，巡逻舰队及增援",
+      "changelog": "发布了血袭者索迪约，菱形矿队，菱形战斗船等",
       "conflicts": [
         "mission-repair",
         "evejs-yuan-zheng"
@@ -1697,7 +1697,7 @@
         {
           "mirror": "github",
           "priority": 1,
-          "url": "https://github.com/jealous123456789/evejs-mod-mission-content-repair/releases/download/v1.4.6/mission-content-repair-1.4.6.zip"
+          "url": "https://github.com/jealous123456789/evejs-mod-mission-content-repair/releases/download/v1.4.8/mission-content-repair-1.4.8.zip"
         }
       ],
       "evejsVersions": [
@@ -1737,8 +1737,8 @@
       ],
       "repo": "https://github.com/jealous123456789/evejs-mod-mission-content-repair",
       "requiresRestart": true,
-      "sha256": "656ea96d12fa7d8e3dc4f3f70b911f331fd92e0b20cc0846d42e018208eed9e4",
-      "sizeBytes": 20420245,
+      "sha256": "1243d0674ac0a457c0b0d7c6eadc497f8d880fe0cc18d4e1ca650ed34e4811f5",
+      "sizeBytes": 20322305,
       "tags": [
         "任务",
         "安全代理人",
@@ -1746,7 +1746,7 @@
         "远征",
         "海盗要塞"
       ],
-      "version": "1.4.6",
+      "version": "1.4.8",
       "source": "jealous123456789/evejs-mod-mission-content-repair",
       "downloads": 4467,
       "cdnHits": 6
@@ -4042,7 +4042,7 @@
         "name": "普罗旺斯煎饼果子"
       },
       "category": "玩法",
-      "changelog": "修正bug",
+      "changelog": "修复了部分bug",
       "conflicts": [
         "npc-loot-rules-261028",
         "npc-loot-rules"
@@ -4054,7 +4054,7 @@
         {
           "mirror": "github",
           "priority": 1,
-          "url": "https://github.com/jealous123456789/evejs-mod-better-loot/releases/download/v1.1.11/better-loot-1.1.11.zip"
+          "url": "https://github.com/jealous123456789/evejs-mod-better-loot/releases/download/v1.1.12/better-loot-1.1.12.zip"
         }
       ],
       "evejsVersions": [
@@ -4097,14 +4097,14 @@
       ],
       "repo": "https://github.com/jealous123456789/evejs-mod-better-loot",
       "requiresRestart": true,
-      "sha256": "e2a7bd8b3ef33a4ec86acec53583a01d1c300f123649d2149ff819ce5d1dd443",
-      "sizeBytes": 497451,
+      "sha256": "ba473e8924b43cad24c397067ed47c20c5d4bae4cedaf4e356637aa219fa2d3a",
+      "sizeBytes": 497450,
       "tags": [
         "掉落",
         "平衡",
         "修复"
       ],
-      "version": "1.1.11",
+      "version": "1.1.12",
       "source": "jealous123456789/evejs-mod-better-loot",
       "downloads": 1507,
       "cdnHits": 6
@@ -5882,7 +5882,7 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "944f9c6ed4b6",
-    "sig": "0G20fY97IC8z1U10ZYAyVr7NBwTENHRraB2XFH06mDC7plArEhyE9k9kMV7f1AkIQrhzPH9m2YrXb0c49DjxAw==",
-    "signedAt": "2026-12-15T17:33:00.937Z"
+    "sig": "0xUKE/DzX3ZoURpByuhDBv40xMdg0+K0fjwG4n1TPVpEVgm/+dZj3ZEAdkAOFPVB5Qefut2D+tzbHk+Tn6MUDw==",
+    "signedAt": "2026-12-15T17:48:19.469Z"
   }
 }
