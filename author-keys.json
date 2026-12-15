@@ -244,5 +244,11 @@
     "publicKey": "",
     "repo": "wbllm99199/evejs-mod-ship-fighter-conversion",
     "firstSeen": "2026-12-13"
+  },
+  "au-mxp2ja1ctg4e": {
+    "keyId": "3eb009798a59",
+    "publicKey": "",
+    "repo": "STSRFF/evejs-mod-mcr-local-overrides",
+    "firstSeen": "2026-12-15"
   }
 }
