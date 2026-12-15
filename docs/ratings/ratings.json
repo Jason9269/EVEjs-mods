@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1797260228339,
+  "generatedAt": 1797268658237,
   "mods": {
     "belt-respawn-cooldown": {
       "stars": 1,
@@ -408,6 +408,20 @@
         1
       ]
     },
+    "evejs-racks16": {
+      "stars": 1,
+      "comments": 0,
+      "average": 5,
+      "count": 1,
+      "withText": 0,
+      "histogram": [
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
     "evejs-sc-ships-pack-aegis-anvil": {
       "stars": 0,
       "comments": 1,
@@ -762,6 +776,6 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "evejs-ratings-2026-10-01",
-    "sig": "4vxd6KtBE6WlHMbhvh4Skxi5y1TkToko6T5XDAyhqnhq1nCcvzUWLhSpNKqsYVFZhxxMbiMZWAXF7jpuShTyAQ=="
+    "sig": "HRU+Zad87qeRw2j1/aQshvs580BVBMasQjVUT1fOUbXsJeniLYY2tWxNeuW97HeMksJ1Y7nyy1F8z25dca01DQ=="
   }
 }

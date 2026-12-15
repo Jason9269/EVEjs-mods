@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": 1797268658237,
+  "modId": "evejs-racks16",
+  "reviews": [],
+  "stars": {
+    "count": 1,
+    "keys": [
+      "f509bf4598f4"
+    ]
+  },
+  "signature": {
+    "alg": "ed25519",
+    "keyId": "evejs-ratings-2026-10-01",
+    "sig": "8Y45tePN4Zk1GhJoDXsQnQIvGfPeB3usohAJrb6u2BrVNmnnkEGTbuHJ+FHWe5eP/33G4GEVONcuGUrefm+SAg=="
+  }
+}
