@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-12-16T00:53:27.972Z",
+  "publishedAt": "2026-12-16T02:14:19.836Z",
   "mods": [
     {
       "author": {
@@ -323,7 +323,7 @@
       ],
       "version": "1.0.3",
       "source": "ZherryAbyss/evejs-mod-evejs-equipnotdecay",
-      "downloads": 105,
+      "downloads": 106,
       "cdnHits": 0
     },
     {
@@ -436,7 +436,7 @@
       ],
       "version": "1.0.24",
       "source": "diguo520/evejs-mod-evejs-automining",
-      "downloads": 2183,
+      "downloads": 2184,
       "cdnHits": 3101
     },
     {
@@ -839,7 +839,7 @@
       ],
       "version": "1.1.1",
       "source": "fengkuangtm/evejs-mod-evejs-faction-sim-fork",
-      "downloads": 1055,
+      "downloads": 1056,
       "cdnHits": 0
     },
     {
@@ -1027,7 +1027,7 @@
       "tags": [],
       "version": "1.2.2",
       "source": "huihuangdi/evejs-mod-npc-bounty-tuning",
-      "downloads": 280,
+      "downloads": 281,
       "cdnHits": 0
     },
     {
@@ -1529,7 +1529,7 @@
       ],
       "version": "1.0.12",
       "source": "diguo520/evejs-mod-evejs-cntext-fix",
-      "downloads": 1813,
+      "downloads": 1814,
       "cdnHits": 2
     },
     {
@@ -1626,7 +1626,7 @@
       ],
       "version": "1.7.4",
       "source": "xxxuan42/evejs-mod-evejs-skyhook-reagent-boost",
-      "downloads": 1095,
+      "downloads": 1096,
       "cdnHits": 0
     },
     {
@@ -1748,7 +1748,7 @@
       ],
       "version": "1.4.8",
       "source": "jealous123456789/evejs-mod-mission-content-repair",
-      "downloads": 4506,
+      "downloads": 4523,
       "cdnHits": 6
     },
     {
@@ -1798,7 +1798,7 @@
       "tags": [],
       "version": "0.1.2",
       "source": "MateralCMX/evejs-mod-mission-repair",
-      "downloads": 632,
+      "downloads": 633,
       "cdnHits": 0
     },
     {
@@ -1895,7 +1895,7 @@
       "tags": [],
       "version": "0.1.0",
       "source": "MateralCMX/evejs-mod-clone-convenience",
-      "downloads": 267,
+      "downloads": 268,
       "cdnHits": 0
     },
     {
@@ -3414,7 +3414,7 @@
       "tags": [],
       "version": "0.1.0",
       "source": "MateralCMX/evejs-mod-salvage-repair",
-      "downloads": 342,
+      "downloads": 343,
       "cdnHits": 0
     },
     {
@@ -4106,7 +4106,7 @@
       ],
       "version": "1.1.12",
       "source": "jealous123456789/evejs-mod-better-loot",
-      "downloads": 1530,
+      "downloads": 1539,
       "cdnHits": 6
     },
     {
@@ -4166,7 +4166,7 @@
       ],
       "version": "1.0.4",
       "source": "jealous123456789/evejs-mod-industry-job-slots",
-      "downloads": 494,
+      "downloads": 495,
       "cdnHits": 0
     },
     {
@@ -4257,7 +4257,7 @@
       ],
       "version": "1.0.0",
       "source": "xuejiurong-art/evejs-mod-server-text-zh",
-      "downloads": 0,
+      "downloads": 4,
       "cdnHits": 0
     },
     {
@@ -4366,7 +4366,7 @@
       ],
       "version": "3.2.0",
       "source": "Jasper377/evejs-mod-evejs-racks16",
-      "downloads": 691,
+      "downloads": 692,
       "cdnHits": 0
     },
     {
@@ -4480,7 +4480,7 @@
         {
           "mirror": "github",
           "priority": 1,
-          "url": "https://github.com/Mimataer/evejs-mod-evejs-xin-shi-li-chuan/releases/download/v1.8.1/evejs-xin-shi-li-chuan-1.8.1.zip"
+          "url": "https://github.com/Mimataer/evejs-mod-evejs-xin-shi-li-chuan/releases/download/v1.8.4/evejs-xin-shi-li-chuan-1.8.4.zip"
         }
       ],
       "evejsVersions": [
@@ -4501,18 +4501,18 @@
       ],
       "history": [],
       "id": "evejs-xin-shi-li-chuan",
-      "publishedAt": "2026-12-14",
+      "publishedAt": "2026-12-16",
       "readme": [
         "EveJS 模组：四艘流浪者舰船 + 拉冬暴君级掠夺版 + 四型流浪者能量炮（Lux Kopis / Lux Xiphos / Lux Kontos / Lux Ballistra）。"
       ],
       "repo": "https://github.com/Mimataer/evejs-mod-evejs-xin-shi-li-chuan",
       "requiresRestart": true,
-      "sha256": "e1150b8982b2174d25e72c31afa1e49ea50897f546ab529425c9ebf21607810a",
-      "sizeBytes": 323483,
+      "sha256": "8aa14fca279c9ab6bb556554d725218336971a4fbb67f28c868a910a8da51334",
+      "sizeBytes": 37035423,
       "tags": [],
-      "version": "1.8.1",
+      "version": "1.8.4",
       "source": "Mimataer/evejs-mod-evejs-xin-shi-li-chuan",
-      "downloads": 351,
+      "downloads": 352,
       "cdnHits": 0
     },
     {
@@ -5774,7 +5774,7 @@
       ],
       "version": "1.3.6",
       "source": "Mimataer/evejs-mod-evejs-yuan-zheng",
-      "downloads": 1034,
+      "downloads": 1035,
       "cdnHits": 0
     },
     {
@@ -5918,7 +5918,7 @@
       ],
       "version": "2.5.1",
       "source": "wbllm99199/evejs-mod-fighter-auto-engage",
-      "downloads": 83,
+      "downloads": 88,
       "cdnHits": 0
     },
     {
@@ -5976,7 +5976,7 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "944f9c6ed4b6",
-    "sig": "tEKnMBB1th1BCXe5b+iuOxpnUHaJPSFNCn8i5HAKAram9qQYMA4OeS6nG9rzKvovnRQBVJyYNAB+gQnbNN01Bg==",
-    "signedAt": "2026-12-16T00:53:27.978Z"
+    "sig": "FfAKvn4YKoVZOob64UlgmssJM4dfK62dSs9ffHR3dZM3QjHN7p3DV+tgor63c0ibUdfNCEU1i8RD0RfJ+etQBQ==",
+    "signedAt": "2026-12-16T02:14:19.842Z"
   }
 }
