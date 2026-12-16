@@ -250,5 +250,11 @@
     "publicKey": "",
     "repo": "STSRFF/evejs-mod-mcr-local-overrides",
     "firstSeen": "2026-12-15"
+  },
+  "au-mxorr4v0fy6q": {
+    "keyId": "590cca4b8a2a",
+    "publicKey": "",
+    "repo": "xuejiurong-art/evejs-mod-server-text-zh",
+    "firstSeen": "2026-12-16"
   }
 }
