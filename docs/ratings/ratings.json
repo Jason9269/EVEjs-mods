@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1797440792387,
+  "generatedAt": 1797461398031,
   "mods": {
     "belt-respawn-cooldown": {
       "stars": 1,
@@ -297,6 +297,20 @@
       ]
     },
     "evejs-logo-manager": {
+      "stars": 1,
+      "comments": 0,
+      "average": 5,
+      "count": 1,
+      "withText": 0,
+      "histogram": [
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    "evejs-missile-retarget": {
       "stars": 1,
       "comments": 0,
       "average": 5,
@@ -619,17 +633,17 @@
       ]
     },
     "mission-content-repair": {
-      "stars": 26,
+      "stars": 27,
       "comments": 8,
       "average": 5,
-      "count": 26,
+      "count": 27,
       "withText": 8,
       "histogram": [
         0,
         0,
         0,
         0,
-        26
+        27
       ]
     },
     "mobile-tractor-enhancement": {
@@ -776,6 +790,6 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "evejs-ratings-2026-10-01",
-    "sig": "QqD0S5vg1MDG80loFmmTmSUH+CQ3XzwaZQVAIsqO7sR/uzFk0MsPJG2U1jeQBJG2YsZU7+aZz6VwXipMPVWSCw=="
+    "sig": "E964dl1CTbxLA1qBrb1Bs4A09w2rxkBcdF/jyZ/mX3eLdc0I4RrJtrac5Kcc7Tf2rqml/Bw4ehqAjdjKaBpzCQ=="
   }
 }

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": 1797461369857,
+  "modId": "evejs-missile-retarget",
+  "reviews": [],
+  "stars": {
+    "count": 1,
+    "keys": [
+      "bc816da2a7bc"
+    ]
+  },
+  "signature": {
+    "alg": "ed25519",
+    "keyId": "evejs-ratings-2026-10-01",
+    "sig": "L2RE1U1wgW5J+8uoO3R1XbP/ZgB0iEu/WyLhEK+IOyO7uiLNfQTU3B4JngbPuXNHl5/JzQAdQIlUz24SnNz5DQ=="
+  }
+}
