@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-12-16T20:09:03.675Z",
+  "publishedAt": "2026-12-16T20:14:45.343Z",
   "mods": [
     {
       "author": {
@@ -4199,7 +4199,7 @@
       ],
       "version": "1.1.13",
       "source": "jealous123456789/evejs-mod-better-loot",
-      "downloads": 1648,
+      "downloads": 1649,
       "cdnHits": 6
     },
     {
@@ -6076,7 +6076,7 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "944f9c6ed4b6",
-    "sig": "58nz9FIgCCHICcIE87TwwP4l5330m+3iqKvt8q9ql/ylQSKFOQs3pobiKTeZdB5uvW9IecfH0ow8qg2Xz0lsBQ==",
-    "signedAt": "2026-12-16T20:09:03.682Z"
+    "sig": "zLeGpoacXJk6vCcvCjxI06QWtoIv8YPoQaKNQ+Wpf4/BUd4WkHV1KvHicK1VcyOGml298iYme29+yyOWGZtOAQ==",
+    "signedAt": "2026-12-16T20:14:45.348Z"
   }
 }
