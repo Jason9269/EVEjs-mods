@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-12-16T02:14:19.836Z",
+  "publishedAt": "2026-12-16T02:53:41.877Z",
   "mods": [
     {
       "author": {
@@ -92,7 +92,7 @@
       ],
       "version": "1.1.0",
       "source": "jealous123456789/evejs-mod-evejs-air-crate-loot",
-      "downloads": 373,
+      "downloads": 374,
       "cdnHits": 0
     },
     {
@@ -372,7 +372,7 @@
       ],
       "version": "1.1.12",
       "source": "diguo520/evejs-mod-evejs-autolockfire",
-      "downloads": 2665,
+      "downloads": 2666,
       "cdnHits": 0
     },
     {
@@ -1436,7 +1436,7 @@
       ],
       "version": "1.0.17",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-wanxiang-class",
-      "downloads": 178,
+      "downloads": 179,
       "cdnHits": 0
     },
     {
@@ -1748,7 +1748,7 @@
       ],
       "version": "1.4.8",
       "source": "jealous123456789/evejs-mod-mission-content-repair",
-      "downloads": 4523,
+      "downloads": 4535,
       "cdnHits": 6
     },
     {
@@ -1849,7 +1849,7 @@
       ],
       "version": "1.0.4",
       "source": "starcraft110/evejs-mod-evejs-hyperion-ship",
-      "downloads": 580,
+      "downloads": 581,
       "cdnHits": 0
     },
     {
@@ -2034,7 +2034,7 @@
       ],
       "version": "0.1.9",
       "source": "HotshotGOGOGO/evejs-mod-corp-ai-combat",
-      "downloads": 313,
+      "downloads": 314,
       "cdnHits": 0
     },
     {
@@ -2147,7 +2147,7 @@
       ],
       "version": "1.2.28",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-mingwang-class",
-      "downloads": 56,
+      "downloads": 57,
       "cdnHits": 0
     },
     {
@@ -4106,7 +4106,7 @@
       ],
       "version": "1.1.12",
       "source": "jealous123456789/evejs-mod-better-loot",
-      "downloads": 1539,
+      "downloads": 1545,
       "cdnHits": 6
     },
     {
@@ -4166,7 +4166,7 @@
       ],
       "version": "1.0.4",
       "source": "jealous123456789/evejs-mod-industry-job-slots",
-      "downloads": 495,
+      "downloads": 497,
       "cdnHits": 0
     },
     {
@@ -4257,7 +4257,7 @@
       ],
       "version": "1.0.0",
       "source": "xuejiurong-art/evejs-mod-server-text-zh",
-      "downloads": 4,
+      "downloads": 6,
       "cdnHits": 0
     },
     {
@@ -4306,7 +4306,7 @@
       ],
       "version": "1.0.0",
       "source": "STSRFF/evejs-mod-mcr-local-overrides",
-      "downloads": 3,
+      "downloads": 4,
       "cdnHits": 0
     },
     {
@@ -4471,7 +4471,7 @@
         "name": "Mimataer"
       },
       "category": "舰船",
-      "changelog": "",
+      "changelog": "新增主炮伤害切换模式，右键船体即可使用",
       "conflicts": [],
       "delisted": false,
       "description": "流浪者势力四艘舰船、四型能量炮、聚焦晶石、技能、YC121 涂装，以及超盾和自动末日武器；含 Drifter 舰船树、LP 商店和自动客户端数据导入。",
@@ -4480,7 +4480,7 @@
         {
           "mirror": "github",
           "priority": 1,
-          "url": "https://github.com/Mimataer/evejs-mod-evejs-xin-shi-li-chuan/releases/download/v1.8.4/evejs-xin-shi-li-chuan-1.8.4.zip"
+          "url": "https://github.com/Mimataer/evejs-mod-evejs-xin-shi-li-chuan/releases/download/v1.8.6/evejs-xin-shi-li-chuan-1.8.6.zip"
         }
       ],
       "evejsVersions": [
@@ -4493,6 +4493,7 @@
         "角色加成：塔尔塔罗斯 伤害 **100%**、跟踪 **60%**、护盾回充 **150%**；拉冬暴君保持 **125/75/200**，并额外有**大型微型跳跃引擎重启延迟 -90%**；克莱奥护盾回充 **75%**，斯堤克斯 **100%**（塔尔塔罗斯战列 DPS 会按伤害加成下降约 17%，拉冬暴君另有 5 门炮限制）",
         "装配：克莱奥级 200 CPU / 65 PG，斯堤克斯级 425 / 1250，塔尔塔罗斯级 750 / 17500，科库斯托 1150 / 580000；科库斯托电容 75000 GJ / 1620s（27 分），6 高 8 中 6 低、4 炮位，可装专属会战装备（901402）与专属末日武器（901403）",
         "四型流浪者能量炮：短剑之辉（护卫）/圣光双刃曲剑（巡洋）/勒克斯之矛（战列）/勒克斯弩炮（旗舰），使用对应聚焦晶石",
+        "主炮伤害模式：右键自己的流浪者船 → “流浪者主炮伤害”，可选四系分散 / 电磁 / 热能 / 动能 / 爆炸或查看当前模式（HUD 不显示按钮）；内部仍使用 `/driftmode` 命令入口。只对 901001–901005 船体上的 901101–901104 勒克斯炮生效，总伤害不变（客户端装配/弹药显示仍为四系）",
         "四型聚焦晶石：短剑之辉/圣光双刃曲剑/勒克斯之矛/勒克斯弩炮聚焦晶石，EM/热能/动能/爆炸四属性同伤，每枚 4,000 发耐久",
         "八项新技能：流浪者护卫舰/巡洋舰/战列舰/无畏舰操作，以及短剑之辉/圣光双刃曲剑/勒克斯之矛/勒克斯弩炮操作；拉冬暴君级使用**原生 Marauders 技能 + 流浪者战列舰操作**",
         "炮操作技能链：短剑之辉操作 V → 解锁圣光双刃曲剑操作；圣光双刃曲剑操作 V → 解锁勒克斯之矛操作；勒克斯之矛操作 V → 解锁勒克斯弩炮操作",
@@ -4507,12 +4508,12 @@
       ],
       "repo": "https://github.com/Mimataer/evejs-mod-evejs-xin-shi-li-chuan",
       "requiresRestart": true,
-      "sha256": "8aa14fca279c9ab6bb556554d725218336971a4fbb67f28c868a910a8da51334",
-      "sizeBytes": 37035423,
+      "sha256": "349f1f926e098f042711b1f1a6c19fac677e0d480b0f4ca25d5d29f5b4d030bb",
+      "sizeBytes": 37041584,
       "tags": [],
-      "version": "1.8.4",
+      "version": "1.8.6",
       "source": "Mimataer/evejs-mod-evejs-xin-shi-li-chuan",
-      "downloads": 352,
+      "downloads": 357,
       "cdnHits": 0
     },
     {
@@ -4813,7 +4814,7 @@
       ],
       "version": "1.0.23",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-shenqi-class",
-      "downloads": 103,
+      "downloads": 104,
       "cdnHits": 0
     },
     {
@@ -4866,7 +4867,7 @@
       ],
       "version": "1.0.0",
       "source": "xfeiyu4008/evejs-mod-evejs-perfect-mutation-261028",
-      "downloads": 262,
+      "downloads": 263,
       "cdnHits": 0
     },
     {
@@ -5918,7 +5919,7 @@
       ],
       "version": "2.5.1",
       "source": "wbllm99199/evejs-mod-fighter-auto-engage",
-      "downloads": 88,
+      "downloads": 92,
       "cdnHits": 0
     },
     {
@@ -5976,7 +5977,7 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "944f9c6ed4b6",
-    "sig": "FfAKvn4YKoVZOob64UlgmssJM4dfK62dSs9ffHR3dZM3QjHN7p3DV+tgor63c0ibUdfNCEU1i8RD0RfJ+etQBQ==",
-    "signedAt": "2026-12-16T02:14:19.842Z"
+    "sig": "M3s3Y0zI6o83RrZ++2s0+W1BjUk8JV7IbDIGuPm0z8VR2w4ZIMmn1EZkPiCIGJUq9ueMJ49juQiye7tmIjZTBw==",
+    "signedAt": "2026-12-16T02:53:41.883Z"
   }
 }
