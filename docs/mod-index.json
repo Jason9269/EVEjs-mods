@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-12-16T08:37:15.117Z",
+  "publishedAt": "2026-12-16T08:40:49.962Z",
   "mods": [
     {
       "author": {
@@ -3610,7 +3610,7 @@
       "tags": [],
       "version": "0.7.3",
       "source": "huihuangdi/evejs-mod-evejs-scylla-marauder",
-      "downloads": 171,
+      "downloads": 172,
       "cdnHits": 0
     },
     {
@@ -4606,7 +4606,7 @@
       "tags": [],
       "version": "1.8.7",
       "source": "Mimataer/evejs-mod-evejs-xin-shi-li-chuan",
-      "downloads": 381,
+      "downloads": 382,
       "cdnHits": 0
     },
     {
@@ -5587,7 +5587,7 @@
       ],
       "version": "1.0.24",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-lanjing-class",
-      "downloads": 311,
+      "downloads": 312,
       "cdnHits": 0
     },
     {
@@ -6070,7 +6070,7 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "944f9c6ed4b6",
-    "sig": "QSbzS2J7ZxW5z8rr0kpMQgSjtgp6jWYtvHdwKQCdE/hk/MmlITCUyOUfBa2mK8FhnF01+LmDePkubglD42bJBQ==",
-    "signedAt": "2026-12-16T08:37:15.126Z"
+    "sig": "Z5rBOTHEpmVkk3IqW/BJZ9IL17dtYUNB9wXwahsq7R+QvYgNAA6pVHvglLYG1vfam/WmkzbggwbhwAz7mzCmAg==",
+    "signedAt": "2026-12-16T08:40:49.969Z"
   }
 }
