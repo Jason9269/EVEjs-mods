@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-12-17T13:58:49.706Z",
+  "publishedAt": "2026-12-17T21:39:01.171Z",
   "mods": [
     {
       "author": {
@@ -45,7 +45,7 @@
       ],
       "version": "1.2.3",
       "source": "jealous123456789/evejs-mod-evejs-air-career-payout",
-      "downloads": 359,
+      "downloads": 362,
       "cdnHits": 0
     },
     {
@@ -92,7 +92,7 @@
       ],
       "version": "1.1.0",
       "source": "jealous123456789/evejs-mod-evejs-air-crate-loot",
-      "downloads": 381,
+      "downloads": 382,
       "cdnHits": 0
     },
     {
@@ -179,7 +179,7 @@
       ],
       "version": "1.3.3",
       "source": "ZherryAbyss/evejs-mod-evejs-autotrade",
-      "downloads": 168,
+      "downloads": 169,
       "cdnHits": 0
     },
     {
@@ -372,7 +372,7 @@
       ],
       "version": "1.1.12",
       "source": "diguo520/evejs-mod-evejs-autolockfire",
-      "downloads": 2700,
+      "downloads": 2707,
       "cdnHits": 0
     },
     {
@@ -436,7 +436,7 @@
       ],
       "version": "1.0.24",
       "source": "diguo520/evejs-mod-evejs-automining",
-      "downloads": 2200,
+      "downloads": 2202,
       "cdnHits": 3119
     },
     {
@@ -480,7 +480,7 @@
       "tags": [],
       "version": "1.0.3",
       "source": "guihaitianyi-cmd/evejs-mod-evejs-evejs-hacking-suite-1-0-3",
-      "downloads": 409,
+      "downloads": 410,
       "cdnHits": 0
     },
     {
@@ -616,7 +616,7 @@
       "tags": [],
       "version": "0.1.6",
       "source": "MateralCMX/evejs-mod-gm-menu-localization",
-      "downloads": 1149,
+      "downloads": 1150,
       "cdnHits": 6
     },
     {
@@ -661,7 +661,7 @@
       ],
       "version": "1.0.0",
       "source": "ewinted/evejs-mod-evejs-mtu-multi-target",
-      "downloads": 238,
+      "downloads": 239,
       "cdnHits": 0
     },
     {
@@ -778,7 +778,7 @@
       ],
       "banner": "shots/Banner/banner.jpg",
       "source": "xuenaimiao/evejs-mod-evejs-faction-sim",
-      "downloads": 2771,
+      "downloads": 2772,
       "cdnHits": 3357
     },
     {
@@ -839,7 +839,7 @@
       ],
       "version": "1.1.2",
       "source": "fengkuangtm/evejs-mod-evejs-faction-sim-fork",
-      "downloads": 1091,
+      "downloads": 1109,
       "cdnHits": 0
     },
     {
@@ -889,7 +889,7 @@
       ],
       "version": "1.0.0",
       "source": "JonnyTC/evejs-mod-evejs-npc-hull-hp-fix",
-      "downloads": 274,
+      "downloads": 275,
       "cdnHits": 0
     },
     {
@@ -975,7 +975,7 @@
       ],
       "version": "2.0.1",
       "source": "shilei8206/evejs-mod-evejs-npc-fleet-summon",
-      "downloads": 50,
+      "downloads": 52,
       "cdnHits": 0
     },
     {
@@ -1301,7 +1301,7 @@
       "tags": [],
       "version": "0.7.2",
       "source": "huihuangdi/evejs-mod-npc-loot-rules-261028",
-      "downloads": 478,
+      "downloads": 479,
       "cdnHits": 0
     },
     {
@@ -1575,7 +1575,7 @@
       ],
       "version": "1.0.12",
       "source": "diguo520/evejs-mod-evejs-cntext-fix",
-      "downloads": 1835,
+      "downloads": 1838,
       "cdnHits": 2
     },
     {
@@ -1672,7 +1672,7 @@
       ],
       "version": "1.7.4",
       "source": "xxxuan42/evejs-mod-evejs-skyhook-reagent-boost",
-      "downloads": 1110,
+      "downloads": 1113,
       "cdnHits": 0
     },
     {
@@ -1721,7 +1721,7 @@
       ],
       "version": "1.0.0",
       "source": "JonnyTC/evejs-mod-evejs-agent-portraits",
-      "downloads": 332,
+      "downloads": 333,
       "cdnHits": 0
     },
     {
@@ -1794,7 +1794,7 @@
       ],
       "version": "1.4.9",
       "source": "jealous123456789/evejs-mod-mission-content-repair",
-      "downloads": 4931,
+      "downloads": 4986,
       "cdnHits": 6
     },
     {
@@ -1895,7 +1895,7 @@
       ],
       "version": "1.0.4",
       "source": "starcraft110/evejs-mod-evejs-hyperion-ship",
-      "downloads": 589,
+      "downloads": 590,
       "cdnHits": 0
     },
     {
@@ -1986,7 +1986,7 @@
       ],
       "version": "0.3.0",
       "source": "xxxuan42/evejs-mod-corp-ai",
-      "downloads": 417,
+      "downloads": 419,
       "cdnHits": 0
     },
     {
@@ -2033,7 +2033,7 @@
       ],
       "version": "1.0.0",
       "source": "HotshotGOGOGO/evejs-mod-corp-ai-control",
-      "downloads": 24,
+      "downloads": 29,
       "cdnHits": 0
     },
     {
@@ -2081,7 +2081,7 @@
       ],
       "version": "0.2.2",
       "source": "HotshotGOGOGO/evejs-mod-corp-ai-console",
-      "downloads": 175,
+      "downloads": 176,
       "cdnHits": 0
     },
     {
@@ -2127,7 +2127,7 @@
       ],
       "version": "0.1.9",
       "source": "HotshotGOGOGO/evejs-mod-corp-ai-combat",
-      "downloads": 328,
+      "downloads": 330,
       "cdnHits": 0
     },
     {
@@ -2180,7 +2180,7 @@
       ],
       "version": "1.0.2",
       "source": "HotshotGOGOGO/evejs-mod-corp-mining",
-      "downloads": 164,
+      "downloads": 166,
       "cdnHits": 0
     },
     {
@@ -2240,7 +2240,7 @@
       ],
       "version": "1.2.28",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-mingwang-class",
-      "downloads": 72,
+      "downloads": 74,
       "cdnHits": 0
     },
     {
@@ -2287,7 +2287,7 @@
       ],
       "version": "1.6.4",
       "source": "JUZIMandarin/evejs-mod-evejs-sleeper-drifters",
-      "downloads": 878,
+      "downloads": 879,
       "cdnHits": 0
     },
     {
@@ -2332,7 +2332,7 @@
       ],
       "version": "1.2.0",
       "source": "xxxuan42/evejs-mod-evejs-moonscan-all",
-      "downloads": 680,
+      "downloads": 681,
       "cdnHits": 6
     },
     {
@@ -2380,7 +2380,7 @@
       ],
       "version": "1.0.0",
       "source": "JonnyTC/evejs-mod-evejs-structure-targeting-fix",
-      "downloads": 189,
+      "downloads": 190,
       "cdnHits": 0
     },
     {
@@ -2522,7 +2522,7 @@
       ],
       "version": "1.1.1",
       "source": "xxxuan42/evejs-mod-serenity-structure-skins",
-      "downloads": 177,
+      "downloads": 178,
       "cdnHits": 0
     },
     {
@@ -2572,7 +2572,7 @@
       ],
       "version": "1.0.0",
       "source": "JonnyTC/evejs-mod-evejs-dungeon-pocket-anchor-fix",
-      "downloads": 231,
+      "downloads": 232,
       "cdnHits": 0
     },
     {
@@ -2619,7 +2619,7 @@
       ],
       "version": "1.0.0",
       "source": "Mimataer/evejs-mod-evejs-da-fei-yu-zhu-quan-bu-shu",
-      "downloads": 248,
+      "downloads": 249,
       "cdnHits": 0
     },
     {
@@ -2672,7 +2672,7 @@
       ],
       "version": "2.3.9",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-dafeiyu-armory",
-      "downloads": 749,
+      "downloads": 757,
       "cdnHits": 0
     },
     {
@@ -2720,7 +2720,7 @@
       ],
       "version": "1.0.4",
       "source": "xuejiurong-art/evejs-mod-aura-ai",
-      "downloads": 9,
+      "downloads": 13,
       "cdnHits": 0
     },
     {
@@ -2770,7 +2770,7 @@
       "tags": [],
       "version": "1.1.1",
       "source": "huihuangdi/evejs-mod-fsd-hub",
-      "downloads": 183,
+      "downloads": 186,
       "cdnHits": 0
     },
     {
@@ -2866,7 +2866,7 @@
       ],
       "version": "1.8.0",
       "source": "xxxuan42/evejs-mod-evejs-missile-retarget",
-      "downloads": 443,
+      "downloads": 444,
       "cdnHits": 0
     },
     {
@@ -3016,7 +3016,7 @@
       ],
       "version": "5.2.1",
       "source": "JonnyTC/evejs-mod-evejs-colossus-capital-fit",
-      "downloads": 290,
+      "downloads": 291,
       "cdnHits": 0
     },
     {
@@ -3118,7 +3118,7 @@
       ],
       "version": "1.1.1",
       "source": "kuroneko-lice/evejs-mod-evejs-shi-chang-jia-ge-xin-xi-tong-bu",
-      "downloads": 500,
+      "downloads": 502,
       "cdnHits": 0
     },
     {
@@ -3174,7 +3174,7 @@
       ],
       "version": "1.0.0",
       "source": "JonnyTC/evejs-mod-evejs-slimitem-name-unicode",
-      "downloads": 190,
+      "downloads": 191,
       "cdnHits": 0
     },
     {
@@ -3366,7 +3366,7 @@
       ],
       "version": "1.4.0",
       "source": "xxxuan42/evejs-mod-evejs-courier-ai",
-      "downloads": 624,
+      "downloads": 625,
       "cdnHits": 0
     },
     {
@@ -3460,7 +3460,7 @@
       ],
       "version": "1.0.2",
       "source": "jealous123456789/evejs-mod-overview-display-fix",
-      "downloads": 1037,
+      "downloads": 1040,
       "cdnHits": 0
     },
     {
@@ -3611,7 +3611,7 @@
       ],
       "version": "1.5.64",
       "source": "lxm970112-hub/evejs-mod-evejs-wa-kuang",
-      "downloads": 558,
+      "downloads": 559,
       "cdnHits": 0
     },
     {
@@ -3704,7 +3704,7 @@
       ],
       "version": "1.3.4",
       "source": "xxxuan42/evejs-mod-evejs-auto-mining-compression",
-      "downloads": 846,
+      "downloads": 848,
       "cdnHits": 12
     },
     {
@@ -3748,7 +3748,7 @@
       ],
       "version": "1.1.0",
       "source": "jealous123456789/evejs-mod-evejs-air-career-fix",
-      "downloads": 148,
+      "downloads": 149,
       "cdnHits": 0
     },
     {
@@ -3842,7 +3842,7 @@
       ],
       "version": "1.1.3",
       "source": "xxxuan42/evejs-mod-evejs-stargate-jump-anywhere",
-      "downloads": 351,
+      "downloads": 353,
       "cdnHits": 0
     },
     {
@@ -4247,7 +4247,7 @@
       ],
       "version": "1.1.13",
       "source": "jealous123456789/evejs-mod-better-loot",
-      "downloads": 1698,
+      "downloads": 1707,
       "cdnHits": 6
     },
     {
@@ -4307,7 +4307,7 @@
       ],
       "version": "1.0.4",
       "source": "jealous123456789/evejs-mod-industry-job-slots",
-      "downloads": 507,
+      "downloads": 509,
       "cdnHits": 0
     },
     {
@@ -4353,7 +4353,7 @@
       ],
       "version": "1.0.1",
       "source": "HotshotGOGOGO/evejs-mod-evejs-moon-ore-belt-grade",
-      "downloads": 91,
+      "downloads": 94,
       "cdnHits": 0
     },
     {
@@ -4398,7 +4398,7 @@
       ],
       "version": "1.0.1",
       "source": "xuejiurong-art/evejs-mod-server-text-zh",
-      "downloads": 67,
+      "downloads": 79,
       "cdnHits": 0
     },
     {
@@ -4447,7 +4447,7 @@
       ],
       "version": "1.0.0",
       "source": "STSRFF/evejs-mod-mcr-local-overrides",
-      "downloads": 23,
+      "downloads": 27,
       "cdnHits": 0
     },
     {
@@ -4507,7 +4507,7 @@
       ],
       "version": "3.2.0",
       "source": "Jasper377/evejs-mod-evejs-racks16",
-      "downloads": 701,
+      "downloads": 703,
       "cdnHits": 0
     },
     {
@@ -4554,7 +4554,7 @@
       ],
       "version": "1.3.2",
       "source": "xxxuan42/evejs-mod-evejs-industrial-module-fast-cycle",
-      "downloads": 580,
+      "downloads": 582,
       "cdnHits": 6
     },
     {
@@ -4654,7 +4654,7 @@
       "tags": [],
       "version": "1.8.7",
       "source": "Mimataer/evejs-mod-evejs-xin-shi-li-chuan",
-      "downloads": 416,
+      "downloads": 422,
       "cdnHits": 0
     },
     {
@@ -4807,7 +4807,7 @@
       ],
       "version": "1.8.3",
       "source": "xxxuan42/evejs-mod-evejs-mobile-tractor-enhancement",
-      "downloads": 422,
+      "downloads": 426,
       "cdnHits": 0
     },
     {
@@ -4899,7 +4899,7 @@
       ],
       "version": "1.0.4",
       "source": "jealous123456789/evejs-mod-belt-respawn-cooldown",
-      "downloads": 693,
+      "downloads": 695,
       "cdnHits": 0
     },
     {
@@ -5064,7 +5064,7 @@
       ],
       "version": "1.0.3",
       "source": "jealous123456789/evejs-mod-chat-edge-lane-fix",
-      "downloads": 505,
+      "downloads": 507,
       "cdnHits": 0
     },
     {
@@ -5127,7 +5127,7 @@
       ],
       "version": "1.1.1",
       "source": "jealous123456789/evejs-mod-evejs-logo-manager",
-      "downloads": 383,
+      "downloads": 384,
       "cdnHits": 0
     },
     {
@@ -5180,7 +5180,7 @@
       ],
       "version": "1.0.3",
       "source": "jealous123456789/evejs-mod-autopilot-warp-zero",
-      "downloads": 670,
+      "downloads": 672,
       "cdnHits": 0
     },
     {
@@ -5296,7 +5296,7 @@
       ],
       "version": "1.2.4",
       "source": "jealous123456789/evejs-mod-pi-manager",
-      "downloads": 781,
+      "downloads": 785,
       "cdnHits": 2
     },
     {
@@ -5413,7 +5413,7 @@
       "tags": [],
       "version": "0.1.8",
       "source": "zhukai121/evejs-mod-ship-operations-assistant-261126",
-      "downloads": 55,
+      "downloads": 57,
       "cdnHits": 0
     },
     {
@@ -5498,7 +5498,7 @@
       ],
       "version": "0.2.5",
       "source": "wbllm99199/evejs-mod-ship-fighter-conversion",
-      "downloads": 107,
+      "downloads": 114,
       "cdnHits": 0
     },
     {
@@ -5548,7 +5548,7 @@
       ],
       "version": "1.41.0",
       "source": "JonnyTC/evejs-mod-evejs-ship-collision-fix",
-      "downloads": 129,
+      "downloads": 130,
       "cdnHits": 0
     },
     {
@@ -5698,7 +5698,7 @@
       ],
       "version": "1.1.0",
       "source": "lxm970112-hub/evejs-mod-evejs-wormhole-anomaly-repair-261028",
-      "downloads": 306,
+      "downloads": 307,
       "cdnHits": 0
     },
     {
@@ -5833,7 +5833,7 @@
       ],
       "version": "1.0.0",
       "source": "lxm970112-hub/evejs-mod-evejs-fitting-ship-slots",
-      "downloads": 132,
+      "downloads": 133,
       "cdnHits": 3
     },
     {
@@ -5880,7 +5880,7 @@
       ],
       "version": "1.24.0",
       "source": "xxxuan42/evejs-mod-evejs-jumpdrive-to-star",
-      "downloads": 893,
+      "downloads": 895,
       "cdnHits": 9
     },
     {
@@ -5925,7 +5925,7 @@
       ],
       "version": "1.3.6",
       "source": "Mimataer/evejs-mod-evejs-yuan-zheng",
-      "downloads": 1066,
+      "downloads": 1071,
       "cdnHits": 0
     },
     {
@@ -6020,7 +6020,7 @@
       ],
       "version": "1.0.5",
       "source": "lxm970112-hub/evejs-mod-evejs-tie-qi-hu-hang",
-      "downloads": 420,
+      "downloads": 421,
       "cdnHits": 0
     },
     {
@@ -6069,7 +6069,7 @@
       ],
       "version": "2.6.0",
       "source": "wbllm99199/evejs-mod-fighter-auto-engage",
-      "downloads": 147,
+      "downloads": 153,
       "cdnHits": 0
     },
     {
@@ -6127,7 +6127,7 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "944f9c6ed4b6",
-    "sig": "wPwv5ksWncRaKdsdrZK5wlQ6HFcD8dBdxEp5HaxFRzHEC5VVddaNrJ8fPsS3TlvcVolAJSZDC8RdulPvRWYLCQ==",
-    "signedAt": "2026-12-17T13:58:49.715Z"
+    "sig": "ApToCvH5RO4Lo1EudG1xrwseZaSVuMU3BdYV/IE3DAK7/XaSduAtDDlEZkXkD8Dupxf+aCKY/gtwuP9oKaXqDA==",
+    "signedAt": "2026-12-17T21:39:01.180Z"
   }
 }
