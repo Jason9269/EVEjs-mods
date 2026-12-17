@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-12-17T10:21:51.475Z",
+  "publishedAt": "2026-12-17T10:25:52.816Z",
   "mods": [
     {
       "author": {
@@ -1794,7 +1794,7 @@
       ],
       "version": "1.4.9",
       "source": "jealous123456789/evejs-mod-mission-content-repair",
-      "downloads": 4886,
+      "downloads": 4887,
       "cdnHits": 6
     },
     {
@@ -6127,7 +6127,7 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "944f9c6ed4b6",
-    "sig": "/Kj63442l4dOGzDb4wjgPHr9MAnljVuoKJPBrQMzuOUdxCiEPE/jtNUxzf5rZ+hzJ7hui2YfseoDsdx/H43aCg==",
-    "signedAt": "2026-12-17T10:21:51.481Z"
+    "sig": "pmV058kE/uE/pQXYkI7UWgWS6iz3LI3pwsesCAdfkbFjJmtpFfaY/8yhZoJx3X2N/RfhKd1844uU4PTEVxtbAA==",
+    "signedAt": "2026-12-17T10:25:52.823Z"
   }
 }
