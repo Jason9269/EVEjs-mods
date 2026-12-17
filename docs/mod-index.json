@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-12-16T20:36:03.403Z",
+  "publishedAt": "2026-12-17T00:13:52.364Z",
   "mods": [
     {
       "author": {
@@ -437,7 +437,7 @@
       "version": "1.0.24",
       "source": "diguo520/evejs-mod-evejs-automining",
       "downloads": 2196,
-      "cdnHits": 3101
+      "cdnHits": 3119
     },
     {
       "author": {
@@ -779,7 +779,7 @@
       "banner": "shots/Banner/banner.jpg",
       "source": "xuenaimiao/evejs-mod-evejs-faction-sim",
       "downloads": 2768,
-      "cdnHits": 3374
+      "cdnHits": 3357
     },
     {
       "author": {
@@ -939,7 +939,7 @@
         "name": "TTA"
       },
       "category": "AI",
-      "changelog": "",
+      "changelog": "增加雷裔，召唤命令/npcft 召唤 战列  （10/30/50） 雷",
       "conflicts": [],
       "delisted": false,
       "description": "一键召唤原生 NPC 舰队：10/30/50/100 人编成，自动加入玩家舰队；响应舰队广播集火、摇修、待命与跃迁，战损自动替补。",
@@ -948,7 +948,7 @@
         {
           "mirror": "github",
           "priority": 1,
-          "url": "https://github.com/shilei8206/evejs-mod-evejs-npc-fleet-summon/releases/download/v2.0.0/evejs-npc-fleet-summon-2.0.0.zip"
+          "url": "https://github.com/shilei8206/evejs-mod-evejs-npc-fleet-summon/releases/download/v2.0.1/evejs-npc-fleet-summon-2.0.1.zip"
         }
       ],
       "evejsVersions": [
@@ -958,22 +958,22 @@
       "highlights": [],
       "history": [],
       "id": "evejs-npc-fleet-summon",
-      "publishedAt": "2026-12-16",
+      "publishedAt": "2026-12-17",
       "readme": [
         "一键召唤原生 NPC 舰队并自动编入玩家舰队：10/30/50/100 人，特种 10% / 火力 60% / 后勤 30%，按角色自动分中队。",
         "v2 只走**原生 NPC** 一条路径：召唤舰由服务端 `npcService` 生成，不再创建模拟玩家登录或模拟舰船。每艘 NPC 只额外绑定一个“模拟角色”记录，用来在舰队窗口里显示名字。"
       ],
       "repo": "https://github.com/shilei8206/evejs-mod-evejs-npc-fleet-summon",
       "requiresRestart": true,
-      "sha256": "d09b62f9812801ffa4bb26c67ee46abbdd32174aba8a4fe1fade564904f2f473",
-      "sizeBytes": 77861,
+      "sha256": "6e33a24240677e954084ea4ac0d2bc223225dfcc500d50c47fb9f2c9eb161777",
+      "sizeBytes": 80778,
       "tags": [
         "舰队",
         "NPC",
         "召唤",
         "AI"
       ],
-      "version": "2.0.0",
+      "version": "2.0.1",
       "source": "shilei8206/evejs-mod-evejs-npc-fleet-summon",
       "downloads": 24,
       "cdnHits": 0
@@ -1794,7 +1794,7 @@
       ],
       "version": "1.4.9",
       "source": "jealous123456789/evejs-mod-mission-content-repair",
-      "downloads": 4815,
+      "downloads": 4820,
       "cdnHits": 6
     },
     {
@@ -2818,7 +2818,7 @@
       ],
       "version": "1.8.0",
       "source": "xxxuan42/evejs-mod-evejs-missile-retarget",
-      "downloads": 438,
+      "downloads": 439,
       "cdnHits": 0
     },
     {
@@ -3748,7 +3748,7 @@
       ],
       "version": "1.0.0",
       "source": "kokoandqiong/evejs-mod-evejs-patrol-rats",
-      "downloads": 244,
+      "downloads": 245,
       "cdnHits": 0
     },
     {
@@ -3842,7 +3842,7 @@
       ],
       "version": "0.1.3",
       "source": "xuenaimiao/evejs-mod-evejs-sc-station",
-      "downloads": 434,
+      "downloads": 439,
       "cdnHits": 0
     },
     {
@@ -3988,7 +3988,7 @@
       "tags": [],
       "version": "0.1.0",
       "source": "xuenaimiao/evejs-mod-evejs-sc-ships-pack-rsi-crusader",
-      "downloads": 384,
+      "downloads": 386,
       "cdnHits": 0
     },
     {
@@ -4074,7 +4074,7 @@
       "tags": [],
       "version": "0.1.0",
       "source": "xuenaimiao/evejs-mod-evejs-sc-ships-pack-aegis-anvil",
-      "downloads": 354,
+      "downloads": 357,
       "cdnHits": 0
     },
     {
@@ -4199,7 +4199,7 @@
       ],
       "version": "1.1.13",
       "source": "jealous123456789/evejs-mod-better-loot",
-      "downloads": 1651,
+      "downloads": 1652,
       "cdnHits": 6
     },
     {
@@ -4350,7 +4350,7 @@
       ],
       "version": "1.0.0",
       "source": "xuejiurong-art/evejs-mod-server-text-zh",
-      "downloads": 37,
+      "downloads": 38,
       "cdnHits": 0
     },
     {
@@ -4606,7 +4606,7 @@
       "tags": [],
       "version": "1.8.7",
       "source": "Mimataer/evejs-mod-evejs-xin-shi-li-chuan",
-      "downloads": 397,
+      "downloads": 398,
       "cdnHits": 0
     },
     {
@@ -4700,7 +4700,7 @@
       "tags": [],
       "version": "0.1.6",
       "source": "MateralCMX/evejs-mod-mobile-tractor-enhancement",
-      "downloads": 781,
+      "downloads": 782,
       "cdnHits": 0
     },
     {
@@ -5447,7 +5447,7 @@
       ],
       "version": "0.2.2",
       "source": "wbllm99199/evejs-mod-ship-fighter-conversion",
-      "downloads": 68,
+      "downloads": 73,
       "cdnHits": 0
     },
     {
@@ -5874,7 +5874,7 @@
       ],
       "version": "1.3.6",
       "source": "Mimataer/evejs-mod-evejs-yuan-zheng",
-      "downloads": 1057,
+      "downloads": 1058,
       "cdnHits": 0
     },
     {
@@ -6018,7 +6018,7 @@
       ],
       "version": "2.6.0",
       "source": "wbllm99199/evejs-mod-fighter-auto-engage",
-      "downloads": 121,
+      "downloads": 126,
       "cdnHits": 0
     },
     {
@@ -6076,7 +6076,7 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "944f9c6ed4b6",
-    "sig": "mmYvGrGX7CKym4BSJB0Dphnxsk3sqzTV1LRS1Qoa3zzhJRbmb17JbbTW16UDdFvPg35xsii/YOmlXxBQhAvgCQ==",
-    "signedAt": "2026-12-16T20:36:03.411Z"
+    "sig": "ULpsVNdRPY73ya0aYfOkMbyLVIqwb/wYEwoViOEs5gwFaXj6jn04F4vUa49QAgJxPMBXBWyLheE7+s26UqC/Ag==",
+    "signedAt": "2026-12-17T00:13:52.371Z"
   }
 }
