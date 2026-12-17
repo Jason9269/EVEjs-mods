@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-12-17T09:26:42.242Z",
+  "publishedAt": "2026-12-17T09:36:10.496Z",
   "mods": [
     {
       "author": {
@@ -975,7 +975,7 @@
       ],
       "version": "2.0.1",
       "source": "shilei8206/evejs-mod-evejs-npc-fleet-summon",
-      "downloads": 40,
+      "downloads": 41,
       "cdnHits": 0
     },
     {
@@ -1672,7 +1672,7 @@
       ],
       "version": "1.7.4",
       "source": "xxxuan42/evejs-mod-evejs-skyhook-reagent-boost",
-      "downloads": 1108,
+      "downloads": 1109,
       "cdnHits": 0
     },
     {
@@ -1794,7 +1794,7 @@
       ],
       "version": "1.4.9",
       "source": "jealous123456789/evejs-mod-mission-content-repair",
-      "downloads": 4883,
+      "downloads": 4884,
       "cdnHits": 6
     },
     {
@@ -2682,7 +2682,7 @@
         "name": "Aiby"
       },
       "category": "工具",
-      "changelog": "",
+      "changelog": "增加AI对话清理命令  /ai clear",
       "conflicts": [],
       "delisted": false,
       "description": "把游戏内奥拉向导接入可自选的 AI 接口（OpenAI 兼容 / Gemini / DeepSeek / Ollama 本地），按角色独立配置人设与模型，失败自动降级回本地帮助。含 /ai 聊天命令与本地配置面板 127.0.0.1:26510。通过注入总线在内存中打补丁，不落盘改服务端源码；停用或卸载后重启即恢复原版。",
@@ -2691,7 +2691,7 @@
         {
           "mirror": "github",
           "priority": 1,
-          "url": "https://github.com/xuejiurong-art/evejs-mod-aura-ai/releases/download/v1.0.1/aura-ai-1.0.1.zip"
+          "url": "https://github.com/xuejiurong-art/evejs-mod-aura-ai/releases/download/v1.0.2/aura-ai-1.0.2.zip"
         }
       ],
       "evejsVersions": [
@@ -2707,17 +2707,17 @@
       ],
       "repo": "https://github.com/xuejiurong-art/evejs-mod-aura-ai",
       "requiresRestart": true,
-      "sha256": "f27257e184c1a989d7565604ec5af3136ab0e97b9f69d910a05b5f66c9e97196",
-      "sizeBytes": 32224,
+      "sha256": "bbc27177a1c900c260cd678cc2e15d145e182f709cc57442926ac94dcd0def9a",
+      "sizeBytes": 34022,
       "tags": [
         "奥拉",
         "AI",
         "对话",
         "聊天"
       ],
-      "version": "1.0.1",
+      "version": "1.0.2",
       "source": "xuejiurong-art/evejs-mod-aura-ai",
-      "downloads": 1,
+      "downloads": 2,
       "cdnHits": 0
     },
     {
@@ -4696,7 +4696,7 @@
       ],
       "version": "1.1.1",
       "source": "ZherryAbyss/evejs-mod-evejs-estimatedprice",
-      "downloads": 89,
+      "downloads": 90,
       "cdnHits": 0
     },
     {
@@ -6124,7 +6124,7 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "944f9c6ed4b6",
-    "sig": "ApeAjDdA45LlRFpkcBQ/2ZZtJFJOEGE2w2DcAMgxrN+EhXVYKvrS39iaSLmUDOiUPNvVWQ0CuD45omzyxY3jCw==",
-    "signedAt": "2026-12-17T09:26:42.248Z"
+    "sig": "1BX1Ei8/iO0yrxW9OliyG2CKCSVVH8eTvyf2wNvAT6v2kY1GzqxbSDfjFXPE+N8gjohII2fsEL1katjtWflMCw==",
+    "signedAt": "2026-12-17T09:36:10.502Z"
   }
 }
