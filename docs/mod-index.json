@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-12-18T10:26:18.497Z",
+  "publishedAt": "2026-12-18T10:30:54.930Z",
   "mods": [
     {
       "author": {
@@ -6127,7 +6127,7 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "944f9c6ed4b6",
-    "sig": "iZh7AQF2IlKgIFAAaZCKYeSGrzBXK/rHzBQvyRq5Ehma1btejvITT6oMU+ijO0arqlpfdi95JgJdZvZgQ+mxAA==",
-    "signedAt": "2026-12-18T10:26:18.502Z"
+    "sig": "HYQ7zcCGNJs75uflMWEKnvJWI7XQGvML7AvWMhpJsygv+UTufZrlmbRzKQP1NHWU8oguk/85J6HRHKDXeXaoBA==",
+    "signedAt": "2026-12-18T10:30:54.936Z"
   }
 }
