@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1797577869873,
+  "generatedAt": 1797592689690,
   "mods": {
     "belt-respawn-cooldown": {
       "stars": 1,
@@ -129,17 +129,17 @@
       ]
     },
     "evejs-autolockfire": {
-      "stars": 14,
+      "stars": 15,
       "comments": 3,
       "average": 5,
-      "count": 14,
+      "count": 15,
       "withText": 3,
       "histogram": [
         0,
         0,
         0,
         0,
-        14
+        15
       ]
     },
     "evejs-autolockfire-cn": {
@@ -157,17 +157,17 @@
       ]
     },
     "evejs-automining": {
-      "stars": 8,
+      "stars": 9,
       "comments": 3,
       "average": 5,
-      "count": 8,
+      "count": 9,
       "withText": 3,
       "histogram": [
         0,
         0,
         0,
         0,
-        8
+        9
       ]
     },
     "evejs-bastion-10s": {
@@ -422,6 +422,20 @@
         1
       ]
     },
+    "evejs-perfect-mutation-261028": {
+      "stars": 1,
+      "comments": 0,
+      "average": 5,
+      "count": 1,
+      "withText": 0,
+      "histogram": [
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
     "evejs-racks16": {
       "stars": 1,
       "comments": 0,
@@ -507,17 +521,17 @@
       ]
     },
     "evejs-stargate-jump-anywhere": {
-      "stars": 1,
+      "stars": 2,
       "comments": 0,
       "average": 5,
-      "count": 1,
+      "count": 2,
       "withText": 0,
       "histogram": [
         0,
         0,
         0,
         0,
-        1
+        2
       ]
     },
     "evejs-te-gong-jian-chuan-bao": {
@@ -633,17 +647,17 @@
       ]
     },
     "mission-content-repair": {
-      "stars": 28,
+      "stars": 30,
       "comments": 8,
       "average": 5,
-      "count": 28,
+      "count": 30,
       "withText": 8,
       "histogram": [
         0,
         0,
         0,
         0,
-        28
+        30
       ]
     },
     "mobile-tractor-enhancement": {
@@ -790,6 +804,6 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "evejs-ratings-2026-10-01",
-    "sig": "V5i7gvvi8gEy2C0BbHQBtyCRpHfh8EdxCjZxqqZFqwvDoTLWpozv94pMYNc319Ih5bMPP1Euz8/qXcOUil2oCw=="
+    "sig": "Ogej/I0mJjIh2j4XGA5jWRyVM6OJJncK/6y4fiicUu8tSemDB38YShjYcqkXaha6SX5NlIRrJvrmZeoHUiP/BA=="
   }
 }

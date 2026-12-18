@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": 1797582755135,
+  "modId": "evejs-perfect-mutation-261028",
+  "reviews": [],
+  "stars": {
+    "count": 1,
+    "keys": [
+      "db35753bc7ca"
+    ]
+  },
+  "signature": {
+    "alg": "ed25519",
+    "keyId": "evejs-ratings-2026-10-01",
+    "sig": "Pm/hnk1vRzNdQPE9Z2+GDoDfzZCvm2CidQEqxzE4Qwzc6QNamZ/uYl43W0B3lGL70S5NgnAknmA9xlY0eh7SCw=="
+  }
+}

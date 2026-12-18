@@ -1,17 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1796735158319,
+  "generatedAt": 1797582798104,
   "modId": "evejs-stargate-jump-anywhere",
   "reviews": [],
   "stars": {
-    "count": 1,
+    "count": 2,
     "keys": [
-      "e42543f1265c"
+      "e42543f1265c",
+      "db35753bc7ca"
     ]
   },
   "signature": {
     "alg": "ed25519",
     "keyId": "evejs-ratings-2026-10-01",
-    "sig": "CCTv3ieTdgvwEYSRwAZQmF2FSWtMLwIDSYBFjKygIVyJtK7LiPLZGNPi6H+grdC+R39v/+WD8Lx6puGkYbyACQ=="
+    "sig": "m1Q7OJFTgn1YWQcMXMMghCYQOAM/oM2eHyIYXs/K19ZYReLVqncDITDYWrPlfme0J6gZjKLrgNL5U9FedVHZAA=="
   }
 }
