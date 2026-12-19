@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-12-19T12:05:14.567Z",
+  "publishedAt": "2026-12-19T12:09:44.705Z",
   "mods": [
     {
       "author": {
@@ -2287,7 +2287,7 @@
       ],
       "version": "1.6.4",
       "source": "JUZIMandarin/evejs-mod-evejs-sleeper-drifters",
-      "downloads": 883,
+      "downloads": 885,
       "cdnHits": 0
     },
     {
@@ -2522,7 +2522,7 @@
       ],
       "version": "1.1.1",
       "source": "xxxuan42/evejs-mod-serenity-structure-skins",
-      "downloads": 189,
+      "downloads": 190,
       "cdnHits": 0
     },
     {
@@ -2718,7 +2718,7 @@
       ],
       "version": "1.0.6",
       "source": "xuejiurong-art/evejs-mod-aura-ai",
-      "downloads": 31,
+      "downloads": 32,
       "cdnHits": 0
     },
     {
@@ -4452,7 +4452,7 @@
       ],
       "version": "1.0.2",
       "source": "xuejiurong-art/evejs-mod-server-text-zh",
-      "downloads": 149,
+      "downloads": 150,
       "cdnHits": 0
     },
     {
@@ -4501,7 +4501,7 @@
       ],
       "version": "1.0.0",
       "source": "STSRFF/evejs-mod-mcr-local-overrides",
-      "downloads": 53,
+      "downloads": 54,
       "cdnHits": 0
     },
     {
@@ -4953,7 +4953,7 @@
       ],
       "version": "1.0.4",
       "source": "jealous123456789/evejs-mod-belt-respawn-cooldown",
-      "downloads": 716,
+      "downloads": 717,
       "cdnHits": 0
     },
     {
@@ -5559,7 +5559,7 @@
       ],
       "version": "0.2.10",
       "source": "wbllm99199/evejs-mod-ship-fighter-conversion",
-      "downloads": 167,
+      "downloads": 168,
       "cdnHits": 0
     },
     {
@@ -5705,7 +5705,7 @@
       ],
       "version": "1.0.24",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-lanjing-class",
-      "downloads": 335,
+      "downloads": 336,
       "cdnHits": 0
     },
     {
@@ -6131,7 +6131,7 @@
       ],
       "version": "2.7.0",
       "source": "wbllm99199/evejs-mod-fighter-auto-engage",
-      "downloads": 211,
+      "downloads": 212,
       "cdnHits": 0
     },
     {
@@ -6189,7 +6189,7 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "944f9c6ed4b6",
-    "sig": "bmke6n39qEzAtXBBlV5NVHVSvMNN52tv4vkfDpux7QYBv1lVSi4czczU0PpeV6Qcw/JeSD5wDcsT9H5CwBZHAw==",
-    "signedAt": "2026-12-19T12:05:14.574Z"
+    "sig": "hKGURd8/uNEapzRoVpxZmLSOHj1u23s40q3uIvQdjlUSJN5PriiPtpS5qmLjQktDFGPmx0xObgUW3YKWEFbMAQ==",
+    "signedAt": "2026-12-19T12:09:44.712Z"
   }
 }
