@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-12-19T03:19:12.607Z",
+  "publishedAt": "2026-12-19T05:10:24.729Z",
   "mods": [
     {
       "author": {
@@ -372,7 +372,7 @@
       ],
       "version": "1.1.12",
       "source": "diguo520/evejs-mod-evejs-autolockfire",
-      "downloads": 2730,
+      "downloads": 2731,
       "cdnHits": 0
     },
     {
@@ -975,7 +975,7 @@
       ],
       "version": "2.0.1",
       "source": "shilei8206/evejs-mod-evejs-npc-fleet-summon",
-      "downloads": 75,
+      "downloads": 76,
       "cdnHits": 0
     },
     {
@@ -1482,7 +1482,7 @@
       ],
       "version": "1.0.17",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-wanxiang-class",
-      "downloads": 202,
+      "downloads": 203,
       "cdnHits": 0
     },
     {
@@ -1575,7 +1575,7 @@
       ],
       "version": "1.0.12",
       "source": "diguo520/evejs-mod-evejs-cntext-fix",
-      "downloads": 1861,
+      "downloads": 1862,
       "cdnHits": 2
     },
     {
@@ -1794,7 +1794,7 @@
       ],
       "version": "1.4.10",
       "source": "jealous123456789/evejs-mod-mission-content-repair",
-      "downloads": 5358,
+      "downloads": 5360,
       "cdnHits": 6
     },
     {
@@ -1895,7 +1895,7 @@
       ],
       "version": "1.0.4",
       "source": "starcraft110/evejs-mod-evejs-hyperion-ship",
-      "downloads": 595,
+      "downloads": 596,
       "cdnHits": 0
     },
     {
@@ -1986,7 +1986,7 @@
       ],
       "version": "0.3.3",
       "source": "xxxuan42/evejs-mod-corp-ai",
-      "downloads": 444,
+      "downloads": 445,
       "cdnHits": 0
     },
     {
@@ -2033,7 +2033,7 @@
       ],
       "version": "1.0.0",
       "source": "HotshotGOGOGO/evejs-mod-corp-ai-control",
-      "downloads": 46,
+      "downloads": 47,
       "cdnHits": 0
     },
     {
@@ -2240,7 +2240,7 @@
       ],
       "version": "1.2.28",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-mingwang-class",
-      "downloads": 85,
+      "downloads": 86,
       "cdnHits": 0
     },
     {
@@ -2672,7 +2672,7 @@
       ],
       "version": "2.3.9",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-dafeiyu-armory",
-      "downloads": 792,
+      "downloads": 793,
       "cdnHits": 0
     },
     {
@@ -3704,7 +3704,7 @@
       ],
       "version": "1.3.5",
       "source": "xxxuan42/evejs-mod-evejs-auto-mining-compression",
-      "downloads": 869,
+      "downloads": 872,
       "cdnHits": 12
     },
     {
@@ -3796,7 +3796,7 @@
       ],
       "version": "1.0.0",
       "source": "kokoandqiong/evejs-mod-evejs-patrol-rats",
-      "downloads": 248,
+      "downloads": 249,
       "cdnHits": 0
     },
     {
@@ -4247,7 +4247,7 @@
       ],
       "version": "1.1.14",
       "source": "jealous123456789/evejs-mod-better-loot",
-      "downloads": 1810,
+      "downloads": 1811,
       "cdnHits": 6
     },
     {
@@ -4363,7 +4363,7 @@
         "name": "Aiby"
       },
       "category": "工具",
-      "changelog": "继续补全",
+      "changelog": "增加了全称号汉化",
       "conflicts": [],
       "delisted": false,
       "description": "将服务端下发的玩家可见英文提示汉化为中文，术语对齐 EVE 官方译法。覆盖停靠、星门、市场、主权、深渊、GM 命令等 273 条提示，通过注入总线在内存中替换，不落盘改服务端文件。",
@@ -4372,7 +4372,7 @@
         {
           "mirror": "github",
           "priority": 1,
-          "url": "https://github.com/xuejiurong-art/evejs-mod-server-text-zh/releases/download/v1.0.1/server-text-zh-1.0.1.zip"
+          "url": "https://github.com/xuejiurong-art/evejs-mod-server-text-zh/releases/download/v1.0.2/server-text-zh-1.0.2.zip"
         }
       ],
       "evejsVersions": [
@@ -4382,23 +4382,23 @@
       "highlights": [],
       "history": [],
       "id": "server-text-zh",
-      "publishedAt": "2026-12-17",
+      "publishedAt": "2026-12-19",
       "readme": [
         "把 EvEJS 服务端下发给客户端、但仍是英文的玩家提示，汉化为简体中文。"
       ],
       "repo": "https://github.com/xuejiurong-art/evejs-mod-server-text-zh",
       "requiresRestart": true,
-      "sha256": "628526744943568d2a88d26a5c3cfc3f79be4ad3dcdde854982eccd5a59fd54f",
-      "sizeBytes": 113489,
+      "sha256": "0ee51d2d20a02f7c92a8020a59c4bccca9e4b7c426d892f37950bcc74347bec8",
+      "sizeBytes": 124146,
       "tags": [
         "汉化",
         "中文",
         "本地化",
         "服务端文本"
       ],
-      "version": "1.0.1",
+      "version": "1.0.2",
       "source": "xuejiurong-art/evejs-mod-server-text-zh",
-      "downloads": 116,
+      "downloads": 117,
       "cdnHits": 0
     },
     {
@@ -4654,7 +4654,7 @@
       "tags": [],
       "version": "1.8.8",
       "source": "Mimataer/evejs-mod-evejs-xin-shi-li-chuan",
-      "downloads": 445,
+      "downloads": 447,
       "cdnHits": 0
     },
     {
@@ -4899,7 +4899,7 @@
       ],
       "version": "1.0.4",
       "source": "jealous123456789/evejs-mod-belt-respawn-cooldown",
-      "downloads": 712,
+      "downloads": 713,
       "cdnHits": 0
     },
     {
@@ -5505,7 +5505,7 @@
       ],
       "version": "0.2.10",
       "source": "wbllm99199/evejs-mod-ship-fighter-conversion",
-      "downloads": 144,
+      "downloads": 148,
       "cdnHits": 0
     },
     {
@@ -5651,7 +5651,7 @@
       ],
       "version": "1.0.24",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-lanjing-class",
-      "downloads": 334,
+      "downloads": 335,
       "cdnHits": 0
     },
     {
@@ -5840,7 +5840,7 @@
       ],
       "version": "1.0.0",
       "source": "lxm970112-hub/evejs-mod-evejs-fitting-ship-slots",
-      "downloads": 136,
+      "downloads": 137,
       "cdnHits": 3
     },
     {
@@ -5932,7 +5932,7 @@
       ],
       "version": "1.3.6",
       "source": "Mimataer/evejs-mod-evejs-yuan-zheng",
-      "downloads": 1096,
+      "downloads": 1097,
       "cdnHits": 0
     },
     {
@@ -6077,7 +6077,7 @@
       ],
       "version": "2.7.0",
       "source": "wbllm99199/evejs-mod-fighter-auto-engage",
-      "downloads": 180,
+      "downloads": 185,
       "cdnHits": 0
     },
     {
@@ -6128,14 +6128,14 @@
       ],
       "version": "1.0.29",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-molang-class",
-      "downloads": 451,
+      "downloads": 452,
       "cdnHits": 0
     }
   ],
   "signature": {
     "alg": "ed25519",
     "keyId": "944f9c6ed4b6",
-    "sig": "LROeLzfQE4EgTU00mHd2pQlH1JiGDXKC+ezHjYtAHSb+OZk0vhQ2TBmBr0tuj/vZukm0V7xJveWiSN2O5qJ2CQ==",
-    "signedAt": "2026-12-19T03:19:12.616Z"
+    "sig": "+Lg2iqOlrCtqg4AYVNijWrbnbets3cDQqrLCCUExb2Y9fODTsX+Q9kkd6owfir6rlbfUkNJrv3i93+VR0o+lBA==",
+    "signedAt": "2026-12-19T05:10:24.735Z"
   }
 }
