@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-12-20T06:34:22.497Z",
+  "publishedAt": "2026-12-20T06:39:14.102Z",
   "mods": [
     {
       "author": {
@@ -2621,7 +2621,7 @@
       ],
       "version": "1.0.1",
       "source": "ewinted/evejs-mod-evejs-gecko-mutation",
-      "downloads": 0,
+      "downloads": 1,
       "cdnHits": 0
     },
     {
@@ -3714,7 +3714,7 @@
       ],
       "version": "1.5.64",
       "source": "lxm970112-hub/evejs-mod-evejs-wa-kuang",
-      "downloads": 569,
+      "downloads": 570,
       "cdnHits": 0
     },
     {
@@ -5156,7 +5156,7 @@
       ],
       "version": "1.0.1",
       "source": "ewinted/evejs-mod-evejs-mutation-multiplier",
-      "downloads": 0,
+      "downloads": 1,
       "cdnHits": 0
     },
     {
@@ -6339,7 +6339,7 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "944f9c6ed4b6",
-    "sig": "hKUWGahPnlzpnmmDPZEqv4BxHCM3YqbsgM83EMRz/k7a38U8QTwkYh2Jb/L0N3YwhluIhcNFEmZZf2Ebc/8UBg==",
-    "signedAt": "2026-12-20T06:34:22.504Z"
+    "sig": "Y4ywS+QrMR6bQkaJkbBIlQLAaXgEUa9FTdmEoEXYCD8jvd3AnYqJWx2vhsNms9gpjNcc7y0H5Sva5ULpKeo8AA==",
+    "signedAt": "2026-12-20T06:39:14.107Z"
   }
 }
