@@ -268,5 +268,11 @@
     "publicKey": "",
     "repo": "shilei8206/evejs-mod-evejs-npc-fleet-summon",
     "firstSeen": "2026-12-16"
+  },
+  "au-mxv663eisqx6": {
+    "keyId": "9eed7c250f70",
+    "publicKey": "",
+    "repo": "ewinted/evejs-mod-evejs-gecko-mutation",
+    "firstSeen": "2026-12-20"
   }
 }
