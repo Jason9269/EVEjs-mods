@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-12-19T20:43:46.274Z",
+  "publishedAt": "2026-12-20T00:33:46.250Z",
   "mods": [
     {
       "author": {
@@ -437,7 +437,7 @@
       "version": "1.0.24",
       "source": "diguo520/evejs-mod-evejs-automining",
       "downloads": 2243,
-      "cdnHits": 3172
+      "cdnHits": 3122
     },
     {
       "author": {
@@ -704,7 +704,7 @@
       ],
       "version": "1.6.4",
       "source": "ZherryAbyss/evejs-mod-evejs-mymodifier",
-      "downloads": 62,
+      "downloads": 63,
       "cdnHits": 0
     },
     {
@@ -779,7 +779,7 @@
       "banner": "shots/Banner/banner.jpg",
       "source": "xuenaimiao/evejs-mod-evejs-faction-sim",
       "downloads": 2789,
-      "cdnHits": 3444
+      "cdnHits": 3466
     },
     {
       "author": {
@@ -1259,7 +1259,7 @@
       "tags": [],
       "version": "0.1.7",
       "source": "MateralCMX/evejs-mod-npc-loot-rules",
-      "downloads": 557,
+      "downloads": 559,
       "cdnHits": 0
     },
     {
@@ -1794,7 +1794,7 @@
       ],
       "version": "1.4.10",
       "source": "jealous123456789/evejs-mod-mission-content-repair",
-      "downloads": 5491,
+      "downloads": 5495,
       "cdnHits": 6
     },
     {
@@ -2522,7 +2522,7 @@
       ],
       "version": "1.1.1",
       "source": "xxxuan42/evejs-mod-serenity-structure-skins",
-      "downloads": 194,
+      "downloads": 195,
       "cdnHits": 0
     },
     {
@@ -4301,7 +4301,7 @@
       ],
       "version": "1.1.14",
       "source": "jealous123456789/evejs-mod-better-loot",
-      "downloads": 1857,
+      "downloads": 1858,
       "cdnHits": 6
     },
     {
@@ -4561,7 +4561,7 @@
       ],
       "version": "3.2.0",
       "source": "Jasper377/evejs-mod-evejs-racks16",
-      "downloads": 712,
+      "downloads": 713,
       "cdnHits": 0
     },
     {
@@ -4608,7 +4608,7 @@
       ],
       "version": "1.3.2",
       "source": "xxxuan42/evejs-mod-evejs-industrial-module-fast-cycle",
-      "downloads": 597,
+      "downloads": 598,
       "cdnHits": 6
     },
     {
@@ -4861,7 +4861,7 @@
       ],
       "version": "1.8.3",
       "source": "xxxuan42/evejs-mod-evejs-mobile-tractor-enhancement",
-      "downloads": 450,
+      "downloads": 452,
       "cdnHits": 0
     },
     {
@@ -5118,7 +5118,7 @@
       ],
       "version": "1.0.3",
       "source": "jealous123456789/evejs-mod-chat-edge-lane-fix",
-      "downloads": 521,
+      "downloads": 522,
       "cdnHits": 0
     },
     {
@@ -5351,7 +5351,7 @@
       "version": "1.2.4",
       "source": "jealous123456789/evejs-mod-pi-manager",
       "downloads": 802,
-      "cdnHits": 2
+      "cdnHits": 0
     },
     {
       "author": {
@@ -5477,7 +5477,7 @@
         "name": "廻"
       },
       "category": "玩法",
-      "changelog": "修复一条关于清空模板时导致铁骑挂舱UI卡死的恶性bug",
+      "changelog": "改进影印铁骑导弹武器的视觉效果，不产生额外导弹实体，对性能影响极小。修改影印铁骑立体炸弹的作用范围和视觉效果，由以中队首舰为圆心产生面板伤害x编队规模的爆炸改为中队中全舰均以自身为圆心产生一次爆炸，扩大多模组编队的炸弹覆盖面但伤害不再简单叠加",
       "conflicts": [],
       "delisted": false,
       "description": "把自己装配好的舰船制作成可操控的铁骑中队，用铁骑 HUD 指挥。影印会记录源舰装配，不消耗源舰。支持三组控制、环绕作战、矿船采矿、配套无人机和遥修。首次启动自动安装客户端增量，请先关闭游戏。",
@@ -5486,7 +5486,7 @@
         {
           "mirror": "github",
           "priority": 1,
-          "url": "https://github.com/wbllm99199/evejs-mod-ship-fighter-conversion/releases/download/v0.2.10/ship-fighter-conversion-0.2.10.zip"
+          "url": "https://github.com/wbllm99199/evejs-mod-ship-fighter-conversion/releases/download/v0.2.13/ship-fighter-conversion-0.2.13.zip"
         }
       ],
       "evejsVersions": [
@@ -5496,8 +5496,9 @@
       "highlights": [],
       "history": [],
       "id": "ship-fighter-conversion",
-      "publishedAt": "2026-12-19",
+      "publishedAt": "2026-12-20",
       "readme": [
+        "**立体炸弹**　同一轮里，首舰和每艘存活的僚舰都会从自己的位置放出爆炸波。敌舰只靠近一艘僚舰时，只受那一艘的伤害。进入多艘舰的重叠范围时，伤害会叠加。整队共用一份爆炸音效。搭配铁骑自动战斗 2.8.0，敌人靠近僚舰也可触发感应。",
         "自动安装失败时，请退出游戏并停止主服务，在 mods/ship-fighter-conversion 目录双击 Install-Client.cmd，选择含 tq 和 ResFiles 的客户端目录。也可把客户端文件夹拖到脚本上。提示成功后重启主服务，再登录游戏。需要支持 node:sqlite 的 Node.js，推荐 22.13 或更新的 LTS 版本。",
         "启用模组后，完全退出客户端并重启主服务，首次启动会自动安装客户端增量。等待主服务启动完成，再打开游戏。右键已装配的源舰创建影印模板，把生成的中队装入发射管中使用。",
         "【0.2.8 更新】",
@@ -5549,15 +5550,15 @@
       ],
       "repo": "https://github.com/wbllm99199/evejs-mod-ship-fighter-conversion",
       "requiresRestart": true,
-      "sha256": "9bccd31ed94fb8b7b7a700fb7e5d1a82b5169684f47b4fd82621d4f736252257",
-      "sizeBytes": 108339,
+      "sha256": "20d81672e52a149818e30cc5adb666b1efcdeef3a71c71183db8d6bc94e79d6e",
+      "sizeBytes": 115622,
       "tags": [
         "铁骑",
         "DIY",
         "装配",
         "自定义"
       ],
-      "version": "0.2.10",
+      "version": "0.2.13",
       "source": "wbllm99199/evejs-mod-ship-fighter-conversion",
       "downloads": 177,
       "cdnHits": 0
@@ -6189,7 +6190,7 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "944f9c6ed4b6",
-    "sig": "X2Vfeqea39iY54i5HI6G7J/iM/U/TY+g8mlviJjMUYzBs+zNciCsVJDxMx2dEXhNDAT6ggh1cvvLGdyCYJorDg==",
-    "signedAt": "2026-12-19T20:43:46.281Z"
+    "sig": "NbHpv6CzPE/99lXsLBlpze7UISTxbZAjtA81XxPHIOLqhpg2WARRZaPQtCXejHli4jZWOIVpYVOzHoevAZ9yBw==",
+    "signedAt": "2026-12-20T00:33:46.257Z"
   }
 }
