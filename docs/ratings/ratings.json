@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1797691017816,
+  "generatedAt": 1797780155663,
   "mods": {
     "belt-respawn-cooldown": {
       "stars": 1,
@@ -241,17 +241,17 @@
       ]
     },
     "evejs-faction-sim": {
-      "stars": 10,
+      "stars": 11,
       "comments": 6,
       "average": 5,
-      "count": 10,
+      "count": 11,
       "withText": 6,
       "histogram": [
         0,
         0,
         0,
         0,
-        10
+        11
       ]
     },
     "evejs-hyperion-ship": {
@@ -647,17 +647,17 @@
       ]
     },
     "mission-content-repair": {
-      "stars": 33,
+      "stars": 34,
       "comments": 8,
       "average": 5,
-      "count": 33,
+      "count": 34,
       "withText": 8,
       "histogram": [
         0,
         0,
         0,
         0,
-        33
+        34
       ]
     },
     "mobile-tractor-enhancement": {
@@ -804,6 +804,6 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "evejs-ratings-2026-10-01",
-    "sig": "Pu9dKSxhLNzPCf+hmslJTtB3lzG7u20Le0kRgJTk91X7wWYDUmojnoeeK0P+EsDXyI/5v8ZR4SCpqsgtV+kDBg=="
+    "sig": "kK9dUnqbbuLrlQNFuap5vZX5L24o8zRrntKTRxgWd6NfC87NLnXjF5Yh1LJVcQ/PrtYIRJKAGsE119HAUSEPDQ=="
   }
 }
