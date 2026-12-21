@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-12-21T08:26:07.719Z",
+  "publishedAt": "2026-12-21T08:30:54.975Z",
   "mods": [
     {
       "author": {
@@ -436,7 +436,7 @@
       ],
       "version": "1.0.24",
       "source": "diguo520/evejs-mod-evejs-automining",
-      "downloads": 2264,
+      "downloads": 2265,
       "cdnHits": 3141
     },
     {
@@ -4286,7 +4286,7 @@
         "name": "普罗旺斯煎饼果子"
       },
       "category": "玩法",
-      "changelog": "伴随索迪约更新",
+      "changelog": "增加五大势力海盗索迪约掉落",
       "conflicts": [
         "npc-loot-rules-261028",
         "npc-loot-rules"
@@ -6339,7 +6339,7 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "944f9c6ed4b6",
-    "sig": "c7mON2wZVmmuWl/iw/KYLtXjRcwh4Z0lV8x1ITYzf6njv1ZGsXM5QfYWulb05NFC8qEg+/2u+vOUwV4YrOGKBw==",
-    "signedAt": "2026-12-21T08:26:07.726Z"
+    "sig": "2L/1v8N6Mujf7+n5qADdmyGhf380GhwYHLmuZjddP73lA83eSGXE/isoM3M4Tv+YURxcYYbdlgOzTIWMXCruBg==",
+    "signedAt": "2026-12-21T08:30:54.981Z"
   }
 }
