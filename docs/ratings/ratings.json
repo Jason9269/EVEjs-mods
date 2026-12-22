@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1797780155663,
+  "generatedAt": 1797922854552,
   "mods": {
     "belt-respawn-cooldown": {
       "stars": 1,
@@ -618,6 +618,20 @@
         3
       ]
     },
+    "industry-job-slots": {
+      "stars": 1,
+      "comments": 0,
+      "average": 5,
+      "count": 1,
+      "withText": 0,
+      "histogram": [
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
     "jita-night-market": {
       "stars": 1,
       "comments": 1,
@@ -647,17 +661,17 @@
       ]
     },
     "mission-content-repair": {
-      "stars": 34,
+      "stars": 35,
       "comments": 8,
       "average": 5,
-      "count": 34,
+      "count": 35,
       "withText": 8,
       "histogram": [
         0,
         0,
         0,
         0,
-        34
+        35
       ]
     },
     "mobile-tractor-enhancement": {
@@ -731,17 +745,17 @@
       ]
     },
     "pi-manager": {
-      "stars": 1,
+      "stars": 2,
       "comments": 0,
       "average": 5,
-      "count": 1,
+      "count": 2,
       "withText": 0,
       "histogram": [
         0,
         0,
         0,
         0,
-        1
+        2
       ]
     },
     "salvage-repair": {
@@ -804,6 +818,6 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "evejs-ratings-2026-10-01",
-    "sig": "kK9dUnqbbuLrlQNFuap5vZX5L24o8zRrntKTRxgWd6NfC87NLnXjF5Yh1LJVcQ/PrtYIRJKAGsE119HAUSEPDQ=="
+    "sig": "95gblBSxV+3oXxH/7Tmi2z4eqXJikz/STadOt4xXy/Tkf8Co3KNcFn8A7KKFQQRXiRPEPLNSGd6mWn0uQ52cAw=="
   }
 }

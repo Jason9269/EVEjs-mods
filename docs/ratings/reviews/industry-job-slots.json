@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": 1797914496564,
+  "modId": "industry-job-slots",
+  "reviews": [],
+  "stars": {
+    "count": 1,
+    "keys": [
+      "72d1c36c0973"
+    ]
+  },
+  "signature": {
+    "alg": "ed25519",
+    "keyId": "evejs-ratings-2026-10-01",
+    "sig": "gRL47WqEFLSsXVoJpFndmBb//r9HB72loHV3hYN26H5X892UoIhpzcUEgsy6q2wucaZsJWZVUKAzyYz92cMVAQ=="
+  }
+}
