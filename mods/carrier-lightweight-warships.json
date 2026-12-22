@@ -1,0 +1,24 @@
+{
+  "author": {
+    "id": "au-mxm2nvqyiy6a",
+    "keyId": "f377577102f4",
+    "name": "月月水火木金金"
+  },
+  "displayName": "突击/战术航母与轻量化战舰",
+  "downloadParts": null,
+  "downloadUrls": [
+    {
+      "mirror": "github",
+      "priority": 1,
+      "url": "https://github.com/Jason9269/evejs-mod-carrier-lightweight-warships/releases/download/v0.9/carrier-lightweight-warships-0.9.zip"
+    }
+  ],
+  "id": "carrier-lightweight-warships",
+  "publishedAt": "2026-12-22",
+  "schemaVersion": 1,
+  "sha256": "9dffdb8d09197f2ca1eba831829ae698d630882a683ddc13db19c2fcf01f965a",
+  "sizeBytes": 212281664,
+  "source": "Jason9269/evejs-mod-carrier-lightweight-warships",
+  "submittedAt": "2026-12-22T09:49:03.260Z",
+  "version": "0.9"
+}
