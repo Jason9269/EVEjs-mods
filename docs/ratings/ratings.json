@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1798015790355,
+  "generatedAt": 1798032905856,
   "mods": {
     "belt-respawn-cooldown": {
       "stars": 1,
@@ -605,17 +605,17 @@
       ]
     },
     "gm-menu-localization": {
-      "stars": 3,
+      "stars": 4,
       "comments": 0,
       "average": 5,
-      "count": 3,
+      "count": 4,
       "withText": 0,
       "histogram": [
         0,
         0,
         0,
         0,
-        3
+        4
       ]
     },
     "industry-job-slots": {
@@ -661,17 +661,17 @@
       ]
     },
     "mission-content-repair": {
-      "stars": 36,
+      "stars": 37,
       "comments": 8,
       "average": 5,
-      "count": 36,
+      "count": 37,
       "withText": 8,
       "histogram": [
         0,
         0,
         0,
         0,
-        36
+        37
       ]
     },
     "mobile-tractor-enhancement": {
@@ -818,6 +818,6 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "evejs-ratings-2026-10-01",
-    "sig": "E1fsd59XiNAMYpsq77zRBk9LhO8H+WVQDCtJogyoaAQhF+HSHL33Vq+cfDP+ItzKPfSjOWu50rE0EcxEPmM+DQ=="
+    "sig": "eNnszTGNQiDSYhAoRu/ilOqlw/0gXhfXLi+rafLF+boWHt8g0vtrYLiiaVBhiVFUwlcCVOdIzfceZVIXykTGDA=="
   }
 }
