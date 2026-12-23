@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-12-23T21:25:13.627Z",
+  "publishedAt": "2026-12-23T22:26:34.650Z",
   "mods": [
     {
       "author": {
@@ -372,7 +372,7 @@
       ],
       "version": "1.1.12",
       "source": "diguo520/evejs-mod-evejs-autolockfire",
-      "downloads": 2824,
+      "downloads": 2825,
       "cdnHits": 0
     },
     {
@@ -436,7 +436,7 @@
       ],
       "version": "1.0.24",
       "source": "diguo520/evejs-mod-evejs-automining",
-      "downloads": 2301,
+      "downloads": 2302,
       "cdnHits": 3098
     },
     {
@@ -616,7 +616,7 @@
       "tags": [],
       "version": "0.1.6",
       "source": "MateralCMX/evejs-mod-gm-menu-localization",
-      "downloads": 1209,
+      "downloads": 1210,
       "cdnHits": 6
     },
     {
@@ -662,7 +662,7 @@
       ],
       "version": "1.1.2",
       "source": "ewinted/evejs-mod-evejs-mtu-multi-target",
-      "downloads": 300,
+      "downloads": 301,
       "cdnHits": 0
     },
     {
@@ -840,7 +840,7 @@
       ],
       "version": "1.1.2",
       "source": "fengkuangtm/evejs-mod-evejs-faction-sim-fork",
-      "downloads": 1246,
+      "downloads": 1247,
       "cdnHits": 0
     },
     {
@@ -1483,7 +1483,7 @@
       ],
       "version": "1.0.21",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-wanxiang-class",
-      "downloads": 229,
+      "downloads": 230,
       "cdnHits": 0
     },
     {
@@ -1576,7 +1576,7 @@
       ],
       "version": "1.0.12",
       "source": "diguo520/evejs-mod-evejs-cntext-fix",
-      "downloads": 1941,
+      "downloads": 1942,
       "cdnHits": 2
     },
     {
@@ -1795,7 +1795,7 @@
       ],
       "version": "1.4.11",
       "source": "jealous123456789/evejs-mod-mission-content-repair",
-      "downloads": 5960,
+      "downloads": 5962,
       "cdnHits": 6
     },
     {
@@ -2241,7 +2241,7 @@
       ],
       "version": "1.2.32",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-mingwang-class",
-      "downloads": 141,
+      "downloads": 144,
       "cdnHits": 0
     },
     {
@@ -2621,7 +2621,7 @@
       ],
       "version": "1.0.1",
       "source": "ewinted/evejs-mod-evejs-gecko-mutation",
-      "downloads": 25,
+      "downloads": 26,
       "cdnHits": 0
     },
     {
@@ -2719,7 +2719,7 @@
       ],
       "version": "2.4.11",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-dafeiyu-armory",
-      "downloads": 945,
+      "downloads": 946,
       "cdnHits": 0
     },
     {
@@ -3179,7 +3179,7 @@
       ],
       "version": "1.0.55",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-bahamut-titan",
-      "downloads": 97,
+      "downloads": 100,
       "cdnHits": 0
     },
     {
@@ -3808,7 +3808,7 @@
       ],
       "version": "1.3.5",
       "source": "xxxuan42/evejs-mod-evejs-auto-mining-compression",
-      "downloads": 956,
+      "downloads": 957,
       "cdnHits": 12
     },
     {
@@ -4351,7 +4351,7 @@
       ],
       "version": "1.1.15",
       "source": "jealous123456789/evejs-mod-better-loot",
-      "downloads": 2064,
+      "downloads": 2065,
       "cdnHits": 6
     },
     {
@@ -4999,7 +4999,7 @@
       ],
       "version": "1.0.1",
       "source": "ewinted/evejs-mod-evejs-ore-volume-multiplier",
-      "downloads": 43,
+      "downloads": 44,
       "cdnHits": 0
     },
     {
@@ -5107,7 +5107,7 @@
       ],
       "version": "1.0.27",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-shenqi-class",
-      "downloads": 170,
+      "downloads": 174,
       "cdnHits": 0
     },
     {
@@ -5203,7 +5203,7 @@
       ],
       "version": "1.0.1",
       "source": "ewinted/evejs-mod-evejs-mutation-multiplier",
-      "downloads": 50,
+      "downloads": 51,
       "cdnHits": 0
     },
     {
@@ -5900,7 +5900,7 @@
       ],
       "version": "1.0.26",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-lanjing-class",
-      "downloads": 365,
+      "downloads": 366,
       "cdnHits": 0
     },
     {
@@ -6181,7 +6181,7 @@
       ],
       "version": "1.3.6",
       "source": "Mimataer/evejs-mod-evejs-yuan-zheng",
-      "downloads": 1166,
+      "downloads": 1167,
       "cdnHits": 0
     },
     {
@@ -6379,14 +6379,14 @@
       ],
       "version": "1.0.31",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-molang-class",
-      "downloads": 468,
+      "downloads": 469,
       "cdnHits": 0
     }
   ],
   "signature": {
     "alg": "ed25519",
     "keyId": "944f9c6ed4b6",
-    "sig": "oAwd8xpaEcVNeoz9qJEg0dFqveSNPMMhJ2teB2irMNR7xGf4Q9eWO5GAPEC9ihYMlIMk4FQX+lftHOVC1wXhAA==",
-    "signedAt": "2026-12-23T21:25:13.634Z"
+    "sig": "OhCEunCmVXQ8MoFCMGa4Iw/pvQGVAAkmmOOKvpQ4gPqWn8eYRAe6TNxNkb6ejZQUYAzovTHIHcxwe5EEdv6ACA==",
+    "signedAt": "2026-12-23T22:26:34.658Z"
   }
 }
