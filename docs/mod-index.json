@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-12-23T13:39:20.737Z",
+  "publishedAt": "2026-12-23T21:25:13.627Z",
   "mods": [
     {
       "author": {
@@ -222,7 +222,7 @@
       "tags": [],
       "version": "1.1.0",
       "source": "rzwm/evejs-mod-evejs-beijing-time",
-      "downloads": 595,
+      "downloads": 596,
       "cdnHits": 0
     },
     {
@@ -372,7 +372,7 @@
       ],
       "version": "1.1.12",
       "source": "diguo520/evejs-mod-evejs-autolockfire",
-      "downloads": 2822,
+      "downloads": 2824,
       "cdnHits": 0
     },
     {
@@ -436,7 +436,7 @@
       ],
       "version": "1.0.24",
       "source": "diguo520/evejs-mod-evejs-automining",
-      "downloads": 2295,
+      "downloads": 2301,
       "cdnHits": 3098
     },
     {
@@ -616,7 +616,7 @@
       "tags": [],
       "version": "0.1.6",
       "source": "MateralCMX/evejs-mod-gm-menu-localization",
-      "downloads": 1205,
+      "downloads": 1209,
       "cdnHits": 6
     },
     {
@@ -662,7 +662,7 @@
       ],
       "version": "1.1.2",
       "source": "ewinted/evejs-mod-evejs-mtu-multi-target",
-      "downloads": 299,
+      "downloads": 300,
       "cdnHits": 0
     },
     {
@@ -705,7 +705,7 @@
       ],
       "version": "1.6.4",
       "source": "ZherryAbyss/evejs-mod-evejs-mymodifier",
-      "downloads": 74,
+      "downloads": 75,
       "cdnHits": 0
     },
     {
@@ -779,7 +779,7 @@
       ],
       "banner": "shots/Banner/banner.jpg",
       "source": "xuenaimiao/evejs-mod-evejs-faction-sim",
-      "downloads": 2830,
+      "downloads": 2832,
       "cdnHits": 3301
     },
     {
@@ -840,7 +840,7 @@
       ],
       "version": "1.1.2",
       "source": "fengkuangtm/evejs-mod-evejs-faction-sim-fork",
-      "downloads": 1240,
+      "downloads": 1246,
       "cdnHits": 0
     },
     {
@@ -976,7 +976,7 @@
       ],
       "version": "2.0.1",
       "source": "shilei8206/evejs-mod-evejs-npc-fleet-summon",
-      "downloads": 131,
+      "downloads": 132,
       "cdnHits": 0
     },
     {
@@ -1348,7 +1348,7 @@
       "tags": [],
       "version": "1.0.2",
       "source": "exiell/evejs-mod-evejs-npc",
-      "downloads": 204,
+      "downloads": 206,
       "cdnHits": 0
     },
     {
@@ -1445,7 +1445,7 @@
         "name": "神秘大肥鱼"
       },
       "category": "玩法",
-      "changelog": "修复了一个小bug",
+      "changelog": "修复了加成问题",
       "conflicts": [],
       "delisted": false,
       "description": "加强型魔像，来自大肥鱼研究所的最新力作！",
@@ -1454,7 +1454,7 @@
         {
           "mirror": "github",
           "priority": 1,
-          "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-wanxiang-class/releases/download/v1.0.17/evejs-wanxiang-class-1.0.17.zip"
+          "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-wanxiang-class/releases/download/v1.0.21/evejs-wanxiang-class-1.0.21.zip"
         }
       ],
       "evejsVersions": [
@@ -1465,15 +1465,15 @@
       "highlights": [],
       "history": [],
       "id": "evejs-wanxiang-class",
-      "publishedAt": "2026-12-14",
+      "publishedAt": "2026-12-23",
       "readme": [
         "在单机服里新增一艘加达里掠夺舰「万象级」（typeID 990007，克隆自魔像级 28710），与原版魔像级并存。护盾 15 万、装甲 12 万、结构 3 万、电容 3 万，四类电子战抗性 0.01（只承受 1%），导弹伤害/爆炸速度/导弹速度/目标标记/护盾回充/牵引按模板加强，无人机伤害与速度同步提升；四类 EWAR 抗性直接压制萨沙的感应压制与武器干扰。服务端启动时内存注入 itemTypes/shipTypes/typeDogma/shipDogmaAttributes；首次启动自动调用 tools/patch-client.js 给客户端打补丁（客户端需未运行），之后按 client-patched.json 跳过；客户端补丁写 types/typedogma/dogmaeffects/typelist/本地化/infobubbles/涂装，可 --restore 一键还原。\n> 兼容 EveJS 261125.3 / 261126.2，客户端 build 3724492。",
         "在 EveJS 单机服里新增一艘**加达里掠夺舰「万象级」**，typeID `990007`，克隆自魔像级 `28710`，与原版魔像级并存。"
       ],
       "repo": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-wanxiang-class",
       "requiresRestart": true,
-      "sha256": "24e9e7852f38cb704be4e68b091e67f90b19cd29bd2b2c31238782d3b2464929",
-      "sizeBytes": 57971,
+      "sha256": "0a5a9359af6074a208402f4d23029a6bcdc59a2b0b0090eb07b30727394fb57e",
+      "sizeBytes": 67808,
       "tags": [
         "舰船",
         "掠夺舰",
@@ -1481,9 +1481,9 @@
         "新船",
         "万象级"
       ],
-      "version": "1.0.17",
+      "version": "1.0.21",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-wanxiang-class",
-      "downloads": 226,
+      "downloads": 229,
       "cdnHits": 0
     },
     {
@@ -1576,7 +1576,7 @@
       ],
       "version": "1.0.12",
       "source": "diguo520/evejs-mod-evejs-cntext-fix",
-      "downloads": 1935,
+      "downloads": 1941,
       "cdnHits": 2
     },
     {
@@ -1673,7 +1673,7 @@
       ],
       "version": "1.7.4",
       "source": "xxxuan42/evejs-mod-evejs-skyhook-reagent-boost",
-      "downloads": 1177,
+      "downloads": 1180,
       "cdnHits": 0
     },
     {
@@ -1722,7 +1722,7 @@
       ],
       "version": "1.0.0",
       "source": "JonnyTC/evejs-mod-evejs-agent-portraits",
-      "downloads": 359,
+      "downloads": 360,
       "cdnHits": 0
     },
     {
@@ -1795,7 +1795,7 @@
       ],
       "version": "1.4.11",
       "source": "jealous123456789/evejs-mod-mission-content-repair",
-      "downloads": 5948,
+      "downloads": 5960,
       "cdnHits": 6
     },
     {
@@ -1942,7 +1942,7 @@
       "tags": [],
       "version": "0.1.0",
       "source": "MateralCMX/evejs-mod-clone-convenience",
-      "downloads": 289,
+      "downloads": 290,
       "cdnHits": 0
     },
     {
@@ -1987,7 +1987,7 @@
       ],
       "version": "0.3.3",
       "source": "xxxuan42/evejs-mod-corp-ai",
-      "downloads": 499,
+      "downloads": 500,
       "cdnHits": 0
     },
     {
@@ -2034,7 +2034,7 @@
       ],
       "version": "1.0.0",
       "source": "HotshotGOGOGO/evejs-mod-corp-ai-control",
-      "downloads": 102,
+      "downloads": 103,
       "cdnHits": 0
     },
     {
@@ -2082,7 +2082,7 @@
       ],
       "version": "0.2.2",
       "source": "HotshotGOGOGO/evejs-mod-corp-ai-console",
-      "downloads": 209,
+      "downloads": 210,
       "cdnHits": 0
     },
     {
@@ -2128,7 +2128,7 @@
       ],
       "version": "0.1.9",
       "source": "HotshotGOGOGO/evejs-mod-corp-ai-combat",
-      "downloads": 371,
+      "downloads": 373,
       "cdnHits": 0
     },
     {
@@ -2181,7 +2181,7 @@
       ],
       "version": "1.0.2",
       "source": "HotshotGOGOGO/evejs-mod-corp-mining",
-      "downloads": 207,
+      "downloads": 208,
       "cdnHits": 0
     },
     {
@@ -2191,7 +2191,7 @@
         "name": "神秘大肥鱼"
       },
       "category": "玩法",
-      "changelog": "修复了一些bug",
+      "changelog": "修复加成问题",
       "conflicts": [],
       "delisted": false,
       "description": "米玛塔尔联合大肥鱼研究所基于冥府级重新开发的冥王级超级航母！更强的属性！能释放10组重型铁骑舰载机",
@@ -2200,7 +2200,7 @@
         {
           "mirror": "github",
           "priority": 1,
-          "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-mingwang-class/releases/download/v1.2.30/evejs-mingwang-class-1.2.30.zip"
+          "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-mingwang-class/releases/download/v1.2.32/evejs-mingwang-class-1.2.32.zip"
         }
       ],
       "evejsVersions": [
@@ -2216,7 +2216,7 @@
         "挂舱布局：站内挂舱区保持原版 216 高度，网格用滚轮翻第二排，下方 `fighter bay` 物品列表拿到完整高度；出站自动展开成两排同时可见。",
         "卸载不会丢铁骑：从管位卸下的中队进入 fighter bay（`flag 158`），显示在十管网格下方的物品列表里，可直接拖回空管或重新装填。",
         "图标与卡顿修复：恢复原版圆形编队图标，不再在卸载/重装后出现小图标；空管重复通知不会再触发 `KeyError` 卡住窗口。",
-        "结算：每级加成按角色实际技能等级缩放；跃迁核心强度 `104=250` 固定值；护盾抗性 `2381=-8`（负值为抗性变好）；爆炸速度 `847=75` / 半径 `848=-75` 固定；铁骑应用 `2378=-15`（负值缩小爆炸半径）；跟踪/最佳/失准走空闲槽每级缩放。",
+        "结算：每级加成按角色实际技能等级缩放；跃迁核心强度基础 `104=0`/`105=0`，米玛塔尔/加达里两条航母操作各挂 `2392=-25`/`2382=-25` 每级，5 级合计 `104=-250`（负值越高越强，等效强度 250）；护盾抗性 `2381=-8`（负值为抗性变好）；爆炸速度 `847=75` / 半径 `848=-75` 固定；铁骑应用 `2378=-15`（负值缩小爆炸半径）；跟踪/最佳/失准走空闲槽每级缩放。",
         "客户端：`types` / `typedogma` / `typelist` / 本地化 / `infobubbles` / `skins` / `dogmaeffects` / `requiredskillsfortypes` 由 `tools/patch-client.js` 幂等打入；写入后用 `tools/verify-client.js` 回读核对。",
         "服务端：`loader.js` 启动时向 `referenceData` 注入 `itemTypes` / `shipTypes` / `typeDogma` / `shipDogmaAttributes`；不直接改服务端静态文件。",
         "船用脉冲波（可选）：`server-patch/superweaponRuntime.patched.js` 由 `loader.js` 通过 `__evejsMods.register` 注入到 `server/src/space/modules/superweapons/superweaponRuntime.js`，只在 261126.2 基线（`4ce955…`）或已打补丁（`81bc1c…`）时生效；其他版本自动跳过。没有它时，842 组脉冲波只扣燃料、不出 AOE。",
@@ -2224,14 +2224,14 @@
       ],
       "history": [],
       "id": "evejs-mingwang-class",
-      "publishedAt": "2026-12-22",
+      "publishedAt": "2026-12-23",
       "readme": [
         "双技能加成（米玛塔尔/加达里航空母舰操作）：铁骑舰载机伤害、速度、跃迁核心强度、护盾抗性、指挥脉冲波、目标照明与 ECM 脉冲波、爆炸半径/速度、跟踪/最佳/失准按技能等级结算；特有：联网感应器阵列、脉冲波投射器、双指挥脉冲波、500% 指挥脉冲波范围、轻重铁骑、导管跳跃、1000% 甲板/护盾扩展、5x 侵噬周期。船体 245 万护盾 / 150 万装甲 / 110 万结构、300 万电容、1800 速度、30AU/s、5000km 锁定、40 目标、8/8/8 槽、3 超大型改装、十管铁骑挂舱 5×2 UI。1.2.7 挂舱两排 412 全显。1.2.10 修窗口加载报错。"
       ],
       "repo": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-mingwang-class",
       "requiresRestart": true,
-      "sha256": "f0a5ddf739f069e18a19c39120c0c3c7377f7bb50e467ff2765b26554d426ebe",
-      "sizeBytes": 640784,
+      "sha256": "bdd02d3a73423b60a500c506781fdb8e9ef6c43196e44febf0aed0769297f55d",
+      "sizeBytes": 645191,
       "tags": [
         "舰船",
         "超级航母",
@@ -2239,9 +2239,9 @@
         "加达里",
         "旗舰"
       ],
-      "version": "1.2.30",
+      "version": "1.2.32",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-mingwang-class",
-      "downloads": 138,
+      "downloads": 141,
       "cdnHits": 0
     },
     {
@@ -2333,7 +2333,7 @@
       ],
       "version": "1.2.0",
       "source": "xxxuan42/evejs-mod-evejs-moonscan-all",
-      "downloads": 714,
+      "downloads": 717,
       "cdnHits": 6
     },
     {
@@ -2429,7 +2429,7 @@
       ],
       "version": "0.1.1",
       "source": "billyyyq/evejs-mod-jita-night-market",
-      "downloads": 314,
+      "downloads": 315,
       "cdnHits": 0
     },
     {
@@ -2523,7 +2523,7 @@
       ],
       "version": "1.1.1",
       "source": "xxxuan42/evejs-mod-serenity-structure-skins",
-      "downloads": 216,
+      "downloads": 220,
       "cdnHits": 0
     },
     {
@@ -2621,7 +2621,7 @@
       ],
       "version": "1.0.1",
       "source": "ewinted/evejs-mod-evejs-gecko-mutation",
-      "downloads": 22,
+      "downloads": 25,
       "cdnHits": 0
     },
     {
@@ -2668,7 +2668,7 @@
       ],
       "version": "1.0.0",
       "source": "Mimataer/evejs-mod-evejs-da-fei-yu-zhu-quan-bu-shu",
-      "downloads": 274,
+      "downloads": 277,
       "cdnHits": 0
     },
     {
@@ -2719,7 +2719,7 @@
       ],
       "version": "2.4.11",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-dafeiyu-armory",
-      "downloads": 935,
+      "downloads": 945,
       "cdnHits": 0
     },
     {
@@ -2767,7 +2767,7 @@
       ],
       "version": "1.0.6",
       "source": "xuejiurong-art/evejs-mod-aura-ai",
-      "downloads": 52,
+      "downloads": 53,
       "cdnHits": 0
     },
     {
@@ -2913,7 +2913,7 @@
       ],
       "version": "1.8.0",
       "source": "xxxuan42/evejs-mod-evejs-missile-retarget",
-      "downloads": 501,
+      "downloads": 502,
       "cdnHits": 0
     },
     {
@@ -3131,17 +3131,17 @@
         "keyId": "8596438f3c87",
         "name": "神秘大肥鱼"
       },
-      "category": "玩法",
-      "changelog": "修复了一些bug",
+      "category": "舰船",
+      "changelog": "修复了加成问题",
       "conflicts": [],
       "delisted": false,
-      "description": "巴哈姆特级泰坦（typeID 990023，克隆自勒维亚坦级）：双族泰坦技能（加达里泰坦 3346 / 米玛塔尔泰坦 3345）每级加成，16 个客户端已定义未发布空闲属性位隔离；锁定范围 5300 km 随远距锁定研究实时显示；末日武器 -75% 周期（配技能 V 最终 1 分钟一炮）；铁骑舰载机 +1000% 伤害与 HP 真生效；会战模式 50% 常规速度；结构 3,200,000 HP；低/中/高 16×3 槽位仅巴哈姆特级可用（扩展 flag 写死，避开铁骑管，客户端 HUD/装配窗口与客户端 dogma 全链路补丁）；补齐自制件技能要求表与会战装备/护盾扩展/炮台发射器/末日类舰船加成；全部 21 型 group 588 超武（四型旧末日、长枪/收割者/干扰长枪、玻色、现象发生器等）加入巴哈姆特级装配许可；巴哈姆特级可任意混搭使用 C/M 族及非种族末日武器，同型多件同一末日武器也可装配（上限按 16 高槽）；太空 HUD 高中低 16×3 槽位按新铁骑位置对齐；装配界面原版前 8×3 与 3 个改装件槽回外圈原位，巴哈姆特独有额外 8×3 与 3 个改装件槽放内圈（外圈恢复原状后保持 24px 径向间隙），其他舰船装配圈保持原版；特性面板 990023 加达里泰坦操作置顶，超大型巡航导弹/鱼雷爆炸半径 -19%/级、爆炸速度 +300%/级；铁骑召回铁骑舱/发射管后自动回满盾（仅巴哈姆特级 990023 生效）。 依赖声明补齐 evejs-dafeiyu-armory（同时保留 loadAfter），包内移除陈旧 client-ui/fighterInvCont.pyc（仅保留 .pyj 载荷）。装配窗口双圈改为按槽数判定，不再依赖 controller.GetTypeID()，兼容 1130 端及后续客户端。能量栅格输出 attr 11 提升至 7,650,000 MW；船体信息面板删除继承自勒维亚坦级的原版“百折不挠…”引文，顶部大字引文改为自制“如今，我们已经拥有了万众臣服的力量！— 舰队上将·米尼拉·艾希恩”（types 记录 +108/+112 指向 2400453/2400452），简介保留纯自制《告全体合众国公民书》文本。",
+      "description": "巴哈姆特级超级泰坦，是加达里联合大肥鱼研究所开发的新一代超级泰坦。现在！万众臣服！",
       "displayName": "巴哈姆特级泰坦",
       "downloadUrls": [
         {
           "mirror": "github",
           "priority": 1,
-          "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-bahamut-titan/releases/download/v1.0.52/evejs-bahamut-titan-1.0.52.zip"
+          "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-bahamut-titan/releases/download/v1.0.55/evejs-bahamut-titan-1.0.55.zip"
         }
       ],
       "evejsVersions": [
@@ -3162,26 +3162,24 @@
       ],
       "history": [],
       "id": "evejs-bahamut-titan",
-      "publishedAt": "2026-12-22",
+      "publishedAt": "2026-12-23",
       "readme": [
         "巴哈姆特级泰坦是拥有双泰坦技能加成的超旗舰。面板 7 条加达里泰坦操作（展示在米玛塔尔上方）+ 9 条米玛塔尔泰坦操作 + 19 条特有加成；每级加成按角色实际技能等级缩放，技能 0 级时不生效。锁定范围上限 5300 km，面板与实战一致；会战装备（大肥鱼改良型会战装备）、涂装、工业与衍生型继承勒维亚坦级。总览文案采用设定原文。"
       ],
       "repo": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-bahamut-titan",
       "requiresRestart": true,
-      "sha256": "54c8b0b7bd7e0d982e4df605bb39bbfb76d456793b76702e618e772383e69b96",
-      "sizeBytes": 636106,
+      "sha256": "2d2594ac51eadce4f951547b9acd135d73f2b4087faeb04a5972d454da156a28",
+      "sizeBytes": 639359,
       "tags": [
         "舰船",
         "泰坦",
         "加达里",
         "米玛塔尔",
-        "旗舰",
-        "新船",
-        "巴哈姆特级"
+        "旗舰"
       ],
-      "version": "1.0.52",
+      "version": "1.0.55",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-bahamut-titan",
-      "downloads": 90,
+      "downloads": 97,
       "cdnHits": 0
     },
     {
@@ -3224,7 +3222,7 @@
       ],
       "version": "1.1.1",
       "source": "kuroneko-lice/evejs-mod-evejs-shi-chang-jia-ge-xin-xi-tong-bu",
-      "downloads": 533,
+      "downloads": 534,
       "cdnHits": 0
     },
     {
@@ -3422,7 +3420,7 @@
       ],
       "version": "1.1.1",
       "source": "GH301/evejs-mod-evejs-anomaly-rewards",
-      "downloads": 371,
+      "downloads": 372,
       "cdnHits": 0
     },
     {
@@ -3472,7 +3470,7 @@
       ],
       "version": "1.4.0",
       "source": "xxxuan42/evejs-mod-evejs-courier-ai",
-      "downloads": 662,
+      "downloads": 664,
       "cdnHits": 0
     },
     {
@@ -3661,7 +3659,7 @@
       "tags": [],
       "version": "0.1.0",
       "source": "MateralCMX/evejs-mod-salvage-repair",
-      "downloads": 355,
+      "downloads": 356,
       "cdnHits": 0
     },
     {
@@ -3810,7 +3808,7 @@
       ],
       "version": "1.3.5",
       "source": "xxxuan42/evejs-mod-evejs-auto-mining-compression",
-      "downloads": 953,
+      "downloads": 956,
       "cdnHits": 12
     },
     {
@@ -3948,7 +3946,7 @@
       ],
       "version": "1.1.3",
       "source": "xxxuan42/evejs-mod-evejs-stargate-jump-anywhere",
-      "downloads": 390,
+      "downloads": 392,
       "cdnHits": 0
     },
     {
@@ -4353,7 +4351,7 @@
       ],
       "version": "1.1.15",
       "source": "jealous123456789/evejs-mod-better-loot",
-      "downloads": 2059,
+      "downloads": 2064,
       "cdnHits": 6
     },
     {
@@ -4413,7 +4411,7 @@
       ],
       "version": "1.0.4",
       "source": "jealous123456789/evejs-mod-industry-job-slots",
-      "downloads": 556,
+      "downloads": 558,
       "cdnHits": 0
     },
     {
@@ -4459,7 +4457,7 @@
       ],
       "version": "1.0.1",
       "source": "HotshotGOGOGO/evejs-mod-evejs-moon-ore-belt-grade",
-      "downloads": 140,
+      "downloads": 144,
       "cdnHits": 0
     },
     {
@@ -4504,7 +4502,7 @@
       ],
       "version": "1.0.4",
       "source": "xuejiurong-art/evejs-mod-server-text-zh",
-      "downloads": 304,
+      "downloads": 313,
       "cdnHits": 0
     },
     {
@@ -4553,7 +4551,7 @@
       ],
       "version": "1.0.0",
       "source": "STSRFF/evejs-mod-mcr-local-overrides",
-      "downloads": 85,
+      "downloads": 86,
       "cdnHits": 0
     },
     {
@@ -4613,7 +4611,7 @@
       ],
       "version": "3.2.0",
       "source": "Jasper377/evejs-mod-evejs-racks16",
-      "downloads": 730,
+      "downloads": 731,
       "cdnHits": 0
     },
     {
@@ -4660,7 +4658,7 @@
       ],
       "version": "1.3.2",
       "source": "xxxuan42/evejs-mod-evejs-industrial-module-fast-cycle",
-      "downloads": 622,
+      "downloads": 624,
       "cdnHits": 6
     },
     {
@@ -4760,7 +4758,7 @@
       "tags": [],
       "version": "1.8.8",
       "source": "Mimataer/evejs-mod-evejs-xin-shi-li-chuan",
-      "downloads": 532,
+      "downloads": 533,
       "cdnHits": 0
     },
     {
@@ -4913,7 +4911,7 @@
       ],
       "version": "1.8.3",
       "source": "xxxuan42/evejs-mod-evejs-mobile-tractor-enhancement",
-      "downloads": 493,
+      "downloads": 496,
       "cdnHits": 0
     },
     {
@@ -5001,7 +4999,7 @@
       ],
       "version": "1.0.1",
       "source": "ewinted/evejs-mod-evejs-ore-volume-multiplier",
-      "downloads": 39,
+      "downloads": 43,
       "cdnHits": 0
     },
     {
@@ -5053,7 +5051,7 @@
       ],
       "version": "1.0.4",
       "source": "jealous123456789/evejs-mod-belt-respawn-cooldown",
-      "downloads": 768,
+      "downloads": 770,
       "cdnHits": 0
     },
     {
@@ -5063,7 +5061,7 @@
         "name": "神秘大肥鱼"
       },
       "category": "玩法",
-      "changelog": "修复了一些bug",
+      "changelog": "修复了加成问题",
       "conflicts": [],
       "delisted": false,
       "description": "艾玛超旗舰级无畏舰，帝国海军联合大肥鱼研究所对神示级海军型的强化改造型。面板 11 条每级 + 8 条特有；每级加成按实际技能等级结算：旗舰能量炮伤害 25%、射速 5%、跟踪速度 150%、启动消耗降低 15%、失准范围 50%、最佳射程 50%；特有加成旗舰能量炮伤害 20%。船体护盾 551,750 / 装甲 1,530,000 / 结构 1,530,000。装甲抗性吃完 5 级为 72/58/37/30，护盾 20/30/50/60，立体炸弹 -80% 周期 / -90% 电容，锁定 500 km、目标锁定数 35。1.0.19 起跃迁核心强度走 105 负值 + 效果 670（104=-50），1.0.20 未动。",
@@ -5072,7 +5070,7 @@
         {
           "mirror": "github",
           "priority": 1,
-          "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-shenqi-class/releases/download/v1.0.25/evejs-shenqi-class-1.0.25.zip"
+          "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-shenqi-class/releases/download/v1.0.27/evejs-shenqi-class-1.0.27.zip"
         }
       ],
       "evejsVersions": [
@@ -5091,14 +5089,14 @@
       ],
       "history": [],
       "id": "evejs-shenqi-class",
-      "publishedAt": "2026-12-22",
+      "publishedAt": "2026-12-23",
       "readme": [
         "艾玛超旗舰级无畏舰，帝国海军联合大肥鱼研究所对神示级海军型的强化改造型。面板 11 条每级 + 8 条特有；每级加成按实际技能等级结算：旗舰能量炮伤害 25%、射速 5%、跟踪速度 150%、启动消耗降低 15%、失准范围 50%、最佳射程 50%；特有加成旗舰能量炮伤害 20%。装甲抗性吃完 5 级为 72/58/37/30，护盾 20/30/50/60，立体炸弹固定 -80% 周期 / -90% 电容，锁定 500 km、目标锁定数 35。"
       ],
       "repo": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-shenqi-class",
       "requiresRestart": true,
-      "sha256": "3cc6eaabb6476efb0d3dfeddce1e08d78f0014f73b095f6acde74a16b7d8800d",
-      "sizeBytes": 537113,
+      "sha256": "73ee2e3410dcc5f7a48248f904daf41034a5f707239569667117155cd5c0916d",
+      "sizeBytes": 537971,
       "tags": [
         "舰船",
         "无畏舰",
@@ -5107,9 +5105,9 @@
         "新船",
         "神祇级"
       ],
-      "version": "1.0.25",
+      "version": "1.0.27",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-shenqi-class",
-      "downloads": 165,
+      "downloads": 170,
       "cdnHits": 0
     },
     {
@@ -5155,7 +5153,7 @@
       ],
       "version": "0.95",
       "source": "Jason9269/evejs-mod-carrier-lightweight-warships",
-      "downloads": 200,
+      "downloads": 245,
       "cdnHits": 0
     },
     {
@@ -5205,7 +5203,7 @@
       ],
       "version": "1.0.1",
       "source": "ewinted/evejs-mod-evejs-mutation-multiplier",
-      "downloads": 45,
+      "downloads": 50,
       "cdnHits": 0
     },
     {
@@ -5314,7 +5312,7 @@
       ],
       "version": "1.0.3",
       "source": "jealous123456789/evejs-mod-chat-edge-lane-fix",
-      "downloads": 547,
+      "downloads": 548,
       "cdnHits": 0
     },
     {
@@ -5377,7 +5375,7 @@
       ],
       "version": "1.1.1",
       "source": "jealous123456789/evejs-mod-evejs-logo-manager",
-      "downloads": 399,
+      "downloads": 400,
       "cdnHits": 0
     },
     {
@@ -5430,7 +5428,7 @@
       ],
       "version": "1.0.3",
       "source": "jealous123456789/evejs-mod-autopilot-warp-zero",
-      "downloads": 722,
+      "downloads": 725,
       "cdnHits": 0
     },
     {
@@ -5480,7 +5478,7 @@
       "tags": [],
       "version": "1.0.0",
       "source": "rzwm/evejs-mod-evejs-autopilot-jump-stargate-0km",
-      "downloads": 416,
+      "downloads": 417,
       "cdnHits": 0
     },
     {
@@ -5546,7 +5544,7 @@
       ],
       "version": "1.2.4",
       "source": "jealous123456789/evejs-mod-pi-manager",
-      "downloads": 835,
+      "downloads": 840,
       "cdnHits": 0
     },
     {
@@ -5663,7 +5661,7 @@
       "tags": [],
       "version": "0.1.8",
       "source": "zhukai121/evejs-mod-ship-operations-assistant-261126",
-      "downloads": 65,
+      "downloads": 66,
       "cdnHits": 0
     },
     {
@@ -5756,7 +5754,7 @@
       ],
       "version": "0.2.13",
       "source": "wbllm99199/evejs-mod-ship-fighter-conversion",
-      "downloads": 235,
+      "downloads": 236,
       "cdnHits": 0
     },
     {
@@ -5864,8 +5862,8 @@
         "keyId": "8596438f3c87",
         "name": "神秘大肥鱼"
       },
-      "category": "舰船",
-      "changelog": "修复了一个小bug",
+      "category": "玩法",
+      "changelog": "修复了加成问题",
       "conflicts": [],
       "delisted": false,
       "description": "新增一艘大肥鱼与联合矿业研发的蓝鲸级，属于长须鲸级的升级款。",
@@ -5874,7 +5872,7 @@
         {
           "mirror": "github",
           "priority": 1,
-          "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-lanjing-class/releases/download/v1.0.24/evejs-lanjing-class-1.0.24.zip"
+          "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-lanjing-class/releases/download/v1.0.26/evejs-lanjing-class-1.0.26.zip"
         }
       ],
       "evejsVersions": [
@@ -5885,14 +5883,14 @@
       "highlights": [],
       "history": [],
       "id": "evejs-lanjing-class",
-      "publishedAt": "2026-12-14",
+      "publishedAt": "2026-12-23",
       "readme": [
         "支持10架无人机，工业核心改成1分钟一轮，加强了采掘者系列无人机。"
       ],
       "repo": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-lanjing-class",
       "requiresRestart": true,
-      "sha256": "10dc266410f1d08d58f32d5d5e57e9ae1b03afd641bee89fe53f0a93d7aadac8",
-      "sizeBytes": 59547,
+      "sha256": "9722844dc18fbe7cbe9f9ba58b5fc880de1beef4ae6f907af7b1488dea5ff5d9",
+      "sizeBytes": 68502,
       "tags": [
         "舰船",
         "工业舰",
@@ -5900,9 +5898,9 @@
         "新船",
         "蓝鲸级"
       ],
-      "version": "1.0.24",
+      "version": "1.0.26",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-lanjing-class",
-      "downloads": 362,
+      "downloads": 365,
       "cdnHits": 0
     },
     {
@@ -6005,7 +6003,7 @@
       "tags": [],
       "version": "0.1.6",
       "source": "MateralCMX/evejs-mod-planetary-industry-enhancement",
-      "downloads": 386,
+      "downloads": 387,
       "cdnHits": 0
     },
     {
@@ -6138,7 +6136,7 @@
       ],
       "version": "1.24.0",
       "source": "xxxuan42/evejs-mod-evejs-jumpdrive-to-star",
-      "downloads": 941,
+      "downloads": 943,
       "cdnHits": 6
     },
     {
@@ -6183,7 +6181,7 @@
       ],
       "version": "1.3.6",
       "source": "Mimataer/evejs-mod-evejs-yuan-zheng",
-      "downloads": 1163,
+      "downloads": 1166,
       "cdnHits": 0
     },
     {
@@ -6278,7 +6276,7 @@
       ],
       "version": "1.0.5",
       "source": "lxm970112-hub/evejs-mod-evejs-tie-qi-hu-hang",
-      "downloads": 444,
+      "downloads": 445,
       "cdnHits": 0
     },
     {
@@ -6330,7 +6328,7 @@
       ],
       "version": "2.8.0",
       "source": "wbllm99199/evejs-mod-fighter-auto-engage",
-      "downloads": 312,
+      "downloads": 317,
       "cdnHits": 0
     },
     {
@@ -6340,7 +6338,7 @@
         "name": "神秘大肥鱼"
       },
       "category": "玩法",
-      "changelog": "修复了一个小bug",
+      "changelog": "修复加成问题",
       "conflicts": [],
       "delisted": false,
       "description": "在单机服里新增一艘米玛塔尔掠夺舰「魔狼级」（typeID 990001，克隆自恶狼级），与原版恶狼级并存。升级时自动把旧 91901/92100 的魔狼级物品迁到 990001；服务端启动时内存注入 itemTypes/shipTypes/typeDogma/shipDogmaAttributes；首次启动自动调用 tools/patch-client.js 给客户端打补丁（客户端需未运行），之后按 client-patched.json 跳过；客户端补丁写 types/typedogma/dogmaeffects/typelist/本地化/infobubbles/涂装，可 --restore 一键还原。",
@@ -6349,7 +6347,7 @@
         {
           "mirror": "github",
           "priority": 1,
-          "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-molang-class/releases/download/v1.0.29/evejs-molang-class-1.0.29.zip"
+          "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-molang-class/releases/download/v1.0.31/evejs-molang-class-1.0.31.zip"
         }
       ],
       "evejsVersions": [
@@ -6360,18 +6358,18 @@
       "highlights": [],
       "history": [],
       "id": "evejs-molang-class",
-      "publishedAt": "2026-12-14",
+      "publishedAt": "2026-12-23",
       "readme": [
         "新增一艘**米玛塔尔掠夺舰「魔狼级」**，与原来的恶狼级并存。typeID `990001`（旧版 `91901` / `92100` 已迁移），克隆自恶狼级 `28665`。"
       ],
       "repo": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-molang-class",
       "requiresRestart": true,
-      "sha256": "95e082d6942afa8c85384e835463513b59a152a892e223801e481b24dd1d98be",
+      "sha256": "15b797f89086543ca31188a0f70aec16d32c47adb6730e43e36ed1a25a7d2e42",
       "shots": [
         "shots/01-机库双船.png",
         "shots/02-特性.jpg"
       ],
-      "sizeBytes": 304515,
+      "sizeBytes": 313828,
       "tags": [
         "舰船",
         "掠夺舰",
@@ -6379,7 +6377,7 @@
         "新船",
         "魔狼级"
       ],
-      "version": "1.0.29",
+      "version": "1.0.31",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-molang-class",
       "downloads": 468,
       "cdnHits": 0
@@ -6388,7 +6386,7 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "944f9c6ed4b6",
-    "sig": "Ppyxc+tQ0H1FCM+I9wlSv/iYYCgnilEJcj0pbo7LqL2gTRZzC1WrIR2f2e+wZruOhkJ594j3MuM9+9PdQapaAg==",
-    "signedAt": "2026-12-23T13:39:20.745Z"
+    "sig": "oAwd8xpaEcVNeoz9qJEg0dFqveSNPMMhJ2teB2irMNR7xGf4Q9eWO5GAPEC9ihYMlIMk4FQX+lftHOVC1wXhAA==",
+    "signedAt": "2026-12-23T21:25:13.634Z"
   }
 }
