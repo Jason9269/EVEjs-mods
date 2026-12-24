@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-12-24T01:48:36.760Z",
+  "publishedAt": "2026-12-24T01:53:34.807Z",
   "mods": [
     {
       "author": {
@@ -1749,7 +1749,7 @@
       ],
       "version": "1.4.11",
       "source": "jealous123456789/evejs-mod-mission-content-repair",
-      "downloads": 5974,
+      "downloads": 5976,
       "cdnHits": 6
     },
     {
@@ -2195,7 +2195,7 @@
       ],
       "version": "1.2.32",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-mingwang-class",
-      "downloads": 146,
+      "downloads": 147,
       "cdnHits": 0
     },
     {
@@ -5062,7 +5062,7 @@
       ],
       "version": "1.0.27",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-shenqi-class",
-      "downloads": 176,
+      "downloads": 177,
       "cdnHits": 0
     },
     {
@@ -5386,7 +5386,7 @@
       ],
       "version": "1.0.4",
       "source": "jealous123456789/evejs-mod-autopilot-warp-zero",
-      "downloads": 725,
+      "downloads": 726,
       "cdnHits": 0
     },
     {
@@ -5503,7 +5503,7 @@
       ],
       "version": "1.2.5",
       "source": "jealous123456789/evejs-mod-pi-manager",
-      "downloads": 840,
+      "downloads": 841,
       "cdnHits": 0
     },
     {
@@ -6345,7 +6345,7 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "944f9c6ed4b6",
-    "sig": "MpZFiCkE5KVtxAxYz2lrDxEN2xjwf4jJ6n31xcPG/Nxf6NxIj1keSA/+l3j/F0svXHPULsIOp4SigVMy6C5bAA==",
-    "signedAt": "2026-12-24T01:48:36.768Z"
+    "sig": "uObvvTthgiC7jnXvbz0olH67bCJ5yqlC6gCnUuzo1NJXhujg6KN0qn/UJFM0Cmt4oWaVIVzREUgxFa7J6c16Aw==",
+    "signedAt": "2026-12-24T01:53:34.813Z"
   }
 }
