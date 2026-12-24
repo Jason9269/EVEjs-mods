@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-12-24T02:27:06.293Z",
+  "publishedAt": "2026-12-24T02:31:35.796Z",
   "mods": [
     {
       "author": {
@@ -976,7 +976,6 @@
       ],
       "version": "2.0.1",
       "source": "shilei8206/evejs-mod-evejs-npc-fleet-summon",
-      "downloads": 133,
       "cdnHits": 0
     },
     {
@@ -1988,7 +1987,6 @@
       ],
       "version": "1.0.0",
       "source": "HotshotGOGOGO/evejs-mod-corp-ai-control",
-      "downloads": 103,
       "cdnHits": 0
     },
     {
@@ -2036,7 +2034,6 @@
       ],
       "version": "0.2.2",
       "source": "HotshotGOGOGO/evejs-mod-corp-ai-console",
-      "downloads": 210,
       "cdnHits": 0
     },
     {
@@ -2135,7 +2132,6 @@
       ],
       "version": "1.0.2",
       "source": "HotshotGOGOGO/evejs-mod-corp-mining",
-      "downloads": 208,
       "cdnHits": 0
     },
     {
@@ -2195,7 +2191,6 @@
       ],
       "version": "1.2.32",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-mingwang-class",
-      "downloads": 149,
       "cdnHits": 0
     },
     {
@@ -2575,7 +2570,6 @@
       ],
       "version": "1.0.1",
       "source": "ewinted/evejs-mod-evejs-gecko-mutation",
-      "downloads": 30,
       "cdnHits": 0
     },
     {
@@ -2721,7 +2715,6 @@
       ],
       "version": "1.0.6",
       "source": "xuejiurong-art/evejs-mod-aura-ai",
-      "downloads": 53,
       "cdnHits": 0
     },
     {
@@ -3133,7 +3126,6 @@
       ],
       "version": "1.0.55",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-bahamut-titan",
-      "downloads": 105,
       "cdnHits": 0
     },
     {
@@ -4412,7 +4404,6 @@
       ],
       "version": "1.0.1",
       "source": "HotshotGOGOGO/evejs-mod-evejs-moon-ore-belt-grade",
-      "downloads": 144,
       "cdnHits": 0
     },
     {
@@ -4457,7 +4448,6 @@
       ],
       "version": "1.0.4",
       "source": "xuejiurong-art/evejs-mod-server-text-zh",
-      "downloads": 319,
       "cdnHits": 0
     },
     {
@@ -4506,7 +4496,6 @@
       ],
       "version": "1.0.0",
       "source": "STSRFF/evejs-mod-mcr-local-overrides",
-      "downloads": 86,
       "cdnHits": 0
     },
     {
@@ -4714,7 +4703,6 @@
       "tags": [],
       "version": "1.8.10",
       "source": "Mimataer/evejs-mod-evejs-xin-shi-li-chuan",
-      "downloads": 534,
       "cdnHits": 0
     },
     {
@@ -4955,7 +4943,6 @@
       ],
       "version": "1.0.1",
       "source": "ewinted/evejs-mod-evejs-ore-volume-multiplier",
-      "downloads": 48,
       "cdnHits": 0
     },
     {
@@ -5063,7 +5050,6 @@
       ],
       "version": "1.0.27",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-shenqi-class",
-      "downloads": 179,
       "cdnHits": 0
     },
     {
@@ -5109,7 +5095,6 @@
       ],
       "version": "0.95",
       "source": "Jason9269/evejs-mod-carrier-lightweight-warships",
-      "downloads": 258,
       "cdnHits": 0
     },
     {
@@ -5159,7 +5144,6 @@
       ],
       "version": "1.0.1",
       "source": "ewinted/evejs-mod-evejs-mutation-multiplier",
-      "downloads": 55,
       "cdnHits": 0
     },
     {
@@ -5621,7 +5605,6 @@
       "tags": [],
       "version": "0.1.8",
       "source": "zhukai121/evejs-mod-ship-operations-assistant-261126",
-      "downloads": 66,
       "cdnHits": 0
     },
     {
@@ -5714,7 +5697,6 @@
       ],
       "version": "0.2.13",
       "source": "wbllm99199/evejs-mod-ship-fighter-conversion",
-      "downloads": 236,
       "cdnHits": 0
     },
     {
@@ -6289,7 +6271,6 @@
       ],
       "version": "2.8.0",
       "source": "wbllm99199/evejs-mod-fighter-auto-engage",
-      "downloads": 317,
       "cdnHits": 0
     },
     {
@@ -6347,7 +6328,7 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "944f9c6ed4b6",
-    "sig": "sGlmMUAWJvihhXrEZalGa66FIw3kHsR3S4W4rVnYPYqb6HiQkiCRRsCdHu1yEAce7PMK9/YKdQy2//E3zLOSBQ==",
-    "signedAt": "2026-12-24T02:27:06.299Z"
+    "sig": "xS5ljHMni2TMc4/1qTV1qWSY/FxoYFWA53hXiGP8GjQ9jEYpeU7kE0VlMc+zL+avP3gqVjNfb3DKNKqjFn6kCw==",
+    "signedAt": "2026-12-24T02:31:35.803Z"
   }
 }
