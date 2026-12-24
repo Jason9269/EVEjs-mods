@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1796585170361,
+  "generatedAt": 1798104749657,
   "modId": "bug-fixes",
   "reviews": [
     {
@@ -17,15 +17,16 @@
     }
   ],
   "stars": {
-    "count": 2,
+    "count": 3,
     "keys": [
       "ef007c17aa45",
-      "cf44ec645d7f"
+      "cf44ec645d7f",
+      "c3bf6e9a40e5"
     ]
   },
   "signature": {
     "alg": "ed25519",
     "keyId": "evejs-ratings-2026-10-01",
-    "sig": "78W8ePC095Zh6bTQ5rnt11lyvWqWz/dB8pKuPlTDhxT3VGEanhryOtICTTn+EL2Yz9G6OTyKfzBYMW5OZFZFBQ=="
+    "sig": "6PXVGvmMpxMHAD2Ajbu8Ke+hfQ+qnu3AbpTyFiXKMOtYSug6x+WQP6+BZe6zm+e0dMFU0Y3TrtsZbQPSkcI5AQ=="
   }
 }

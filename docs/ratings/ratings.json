@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1798072253213,
+  "generatedAt": 1798104749657,
   "mods": {
     "belt-respawn-cooldown": {
       "stars": 1,
@@ -31,17 +31,17 @@
       ]
     },
     "bug-fixes": {
-      "stars": 2,
+      "stars": 3,
       "comments": 1,
       "average": 5,
-      "count": 2,
+      "count": 3,
       "withText": 1,
       "histogram": [
         0,
         0,
         0,
         0,
-        2
+        3
       ]
     },
     "chat-edge-lane-fix": {
@@ -129,17 +129,17 @@
       ]
     },
     "evejs-autolockfire": {
-      "stars": 15,
+      "stars": 16,
       "comments": 3,
       "average": 5,
-      "count": 15,
+      "count": 16,
       "withText": 3,
       "histogram": [
         0,
         0,
         0,
         0,
-        15
+        16
       ]
     },
     "evejs-autolockfire-cn": {
@@ -661,17 +661,17 @@
       ]
     },
     "mission-content-repair": {
-      "stars": 37,
+      "stars": 38,
       "comments": 8,
       "average": 5,
-      "count": 37,
+      "count": 38,
       "withText": 8,
       "histogram": [
         0,
         0,
         0,
         0,
-        37
+        38
       ]
     },
     "mobile-tractor-enhancement": {
@@ -818,6 +818,6 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "evejs-ratings-2026-10-01",
-    "sig": "fyjWyTF38L1q69/uOglZJeWzbdSWtscJVyVMGCwyk3TEaUWS+xuQxosN13iEHEwdGXNSJnFmg9RPdiFm1wqrAw=="
+    "sig": "t253+iChpDyAsFlFsCgTV5ilMyPN7ioqbWSGGusJWXLB96knnOWTnc+VB+96Md4F4GYd3oV+ZVZ1JrtL1vZxDw=="
   }
 }

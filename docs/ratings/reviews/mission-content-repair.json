@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1798030758281,
+  "generatedAt": 1798098229087,
   "modId": "mission-content-repair",
   "reviews": [
     {
@@ -141,7 +141,7 @@
     }
   ],
   "stars": {
-    "count": 37,
+    "count": 38,
     "keys": [
       "1cf18c6a9660",
       "f7363ebbc238",
@@ -179,12 +179,13 @@
       "d09cd88f1d78",
       "bda78eaefc21",
       "6d218baa968e",
-      "66f6ab90c214"
+      "66f6ab90c214",
+      "7f6e924a757a"
     ]
   },
   "signature": {
     "alg": "ed25519",
     "keyId": "evejs-ratings-2026-10-01",
-    "sig": "1mghmfTmwbtAQiqi3o11l51RK/NDPeN2pvanZvPlGTXtdpx+Kvf7ZzKOwg/rWunlR9AnQYb7SZsy9VZfVN1oDw=="
+    "sig": "GdCucsdizInU0odlDpCHPLYsDkLTqDBDvuA/GpZ8v+Wq5C9mO0LhxDSLW09+93ZhlqonAAgPI+fEQz0ApMpgBw=="
   }
 }
