@@ -280,5 +280,11 @@
     "publicKey": "",
     "repo": "Jason9269/evejs-mod-carrier-lightweight-warships",
     "firstSeen": "2026-12-22"
+  },
+  "au-mx8yhnw9zc4v": {
+    "keyId": "c9c968c6bfe1",
+    "publicKey": "",
+    "repo": "exiell/evejs-mod-evejs-fsd",
+    "firstSeen": "2026-12-24"
   }
 }
