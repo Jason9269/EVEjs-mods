@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-12-27T03:20:38.129Z",
+  "publishedAt": "2026-12-27T04:06:35.869Z",
   "mods": [
     {
       "author": {
@@ -891,7 +891,7 @@
       ],
       "version": "1.0.0",
       "source": "JonnyTC/evejs-mod-evejs-npc-hull-hp-fix",
-      "downloads": 299,
+      "downloads": 300,
       "cdnHits": 0
     },
     {
@@ -1029,7 +1029,7 @@
       "tags": [],
       "version": "0.2.0",
       "source": "xuenaimiao/evejs-mod-evejs-npc-fleet",
-      "downloads": 510,
+      "downloads": 511,
       "cdnHits": 0
     },
     {
@@ -1440,7 +1440,7 @@
       ],
       "version": "1.0.23",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-wanxiang-class",
-      "downloads": 316,
+      "downloads": 317,
       "cdnHits": 3
     },
     {
@@ -1597,7 +1597,7 @@
         {
           "mirror": "github",
           "priority": 1,
-          "url": "https://github.com/xxxuan42/evejs-mod-evejs-skyhook-reagent-boost/releases/download/v1.7.4/evejs-skyhook-reagent-boost-1.7.4.zip"
+          "url": "https://github.com/xxxuan42/evejs-mod-evejs-skyhook-reagent-boost/releases/download/v1.7.6/evejs-skyhook-reagent-boost-1.7.6.zip"
         }
       ],
       "evejsVersions": [
@@ -1608,14 +1608,14 @@
       "highlights": [],
       "history": [],
       "id": "evejs-skyhook-reagent-boost",
-      "publishedAt": "2026-12-01",
+      "publishedAt": "2026-12-27",
       "readme": [
         "- 容量在服务端以「单位」存储，客户端按试剂体积（如岩浆气 0.01 m³/单位）换算成 m³ 显示。\n- 能量 / 劳动力按行星定义原值 ×10（若服务端自身还有资源倍率，会与它叠加）。\n- 战略指数以星系被占领的时间（`claimTime`）为起点；通过 GM 工具把 `claimTime` 设为 0 的星系不会自动加速（仍可用 GM 指令直接设置天数）。\n- 卫星钻探燃料按周期折算并向上取整：每个 10 分钟周期扣 1 个燃料块 + 34 岩浆气，不留余数，折算每小时约 **6 个燃料块 + 204 岩浆气**；服务从离线转在线时一次性扣的 1,000 块燃料保持原版。\n- 结构权限补丁只影响 `OWNER_ACCESS` 类设置（17、36）；停靠、税率等 `DOCK_ACCESS` / `ALWAYS` 类设置仍按 Profile 规则判定。\n- 卫星材料舱「全部拾取」在服务端按结构 ID 校验：必须是玩家军团的梅特诺克斯（类型 81826）；其他军团的钻探或非梅特诺克斯结构会被拒绝并发送失败邮件。该入口不把产物搬进舰船货舱，也没有 2.5 km 距离限制；右键菜单「打开卫星材料舱」保持原版，只打开窗口。\n- **不会误触发其他仓库窗口**：客户端只替换卫星材料舱专用控制器 `invControllers.StructureMoonMaterialBay.LootAll`，残骸、漂浮货柜、空间站货柜、POS 模块等仍用原版 `BaseCelestialContainer.LootAll`；结构机库/燃料舱继承 `BaseInvContainer`，`GetSpecialActions()` 返回空，本来就没有「全部拾取」。此外客户端加了类型门（非 81826 回退原版），服务端还会再校验结构类型与军团归属，双重兜底。\n- 月矿时间轴只影响**新建**的开采计划；已存在的开采记录不回填，压缩比与碎裂延迟变化在下次开始开采时生效。\n- 蓝图 ME 上限提升后，已有蓝图需要继续研究才能从 10 升到 50；研究等级越高耗时越长（第 10 级之后按最高档时长计算）。客户端提示文案里的「最多不超过 10%」已由覆盖层在内存中同步为 50%，客户端磁盘文件（含本地化数据）零改动。\n- 一键提取只处理**本军团**、处于在线（`active`）且安全舱（`securedStock`）有库存的天钩；同一玩家军团在其他星系的天钩也会一起提取，单个天钩的提取异常会被跳过。\n- 卫星产物来自**本军团**所有梅特诺克斯钻探（类型 81826）的卫星产物舱（flag 186），与其他星系的钻探一并提取；单次点击只生成**一份** 100 万 ISK 合同，天钩试剂和卫星产物合并交付，不额外收费。\n- 燃料补充只作用于**已锚定且未摧毁**的军团梅特诺克斯钻探：目标为 30 天实际消耗（每 10 分钟周期 1 块燃料 + 34 岩浆气，即 4,320 块 + 146,880 气）；只从玩家基地空间站机库取燃料，不动舰船货舱和其他站点，基地不足时补多少算多少并在邮件里列出缺口。\n- 补料后会自动启动未启动的自动月矿服务（service 18）。服务离线时目标燃料块数额外包含 **1000 块上线费**（`onlineFuelBlocks`），启动时由服务端原生流程扣除；服务已在线时不扣费、不重复启动。被强化、受损或已摧毁的钻探会启动失败，并在邮件「失败钻探（服务启动）」中报告。\n- 合同由军团签发、指定给点击按钮的玩家，物品从合同托管交付到**基地空间站**机库（支持 NPC 站与建筑），价格为 100 万 ISK；合同 ID 从 2,000,000,000 起分配，正常合同号段不受影响。若合同接受失败（例如钱包在两步之间被用掉），合同与物品会保留在托管中，可在合同窗口手动接受。\n- 兼容 EveJS `261223.2` 与 `261130.2`；需要启动器提供注入总线（`globalThis.__evejsMods`）。\n- 加载前置检查：`lib/launcherGuard.js`（清单 `binding.enforce = observe`，只记日志）。"
       ],
       "repo": "https://github.com/xxxuan42/evejs-mod-evejs-skyhook-reagent-boost",
       "requiresRestart": true,
-      "sha256": "835edc3f0cd2fd6c5a894192f93517677c84961c7834f11280138cf2895e23aa",
-      "sizeBytes": 84546,
+      "sha256": "0e865a7c3cb19efc4915d76fc069fee17ee6888351d25d7c935d664a2f2b40fe",
+      "sizeBytes": 84959,
       "tags": [
         "主权",
         "行星开发",
@@ -1628,9 +1628,9 @@
         "产量",
         "合同"
       ],
-      "version": "1.7.4",
+      "version": "1.7.6",
       "source": "xxxuan42/evejs-mod-evejs-skyhook-reagent-boost",
-      "downloads": 1226,
+      "downloads": 1227,
       "cdnHits": 2
     },
     {
@@ -1754,7 +1754,7 @@
       ],
       "version": "1.4.13",
       "source": "jealous123456789/evejs-mod-mission-content-repair",
-      "downloads": 6517,
+      "downloads": 6535,
       "cdnHits": 6
     },
     {
@@ -1920,7 +1920,7 @@
         {
           "mirror": "github",
           "priority": 1,
-          "url": "https://github.com/xxxuan42/evejs-mod-corp-ai/releases/download/v0.3.3/corp-ai-0.3.3.zip"
+          "url": "https://github.com/xxxuan42/evejs-mod-corp-ai/releases/download/v0.4.1/corp-ai-0.4.1.zip"
         }
       ],
       "evejsVersions": [
@@ -1931,20 +1931,20 @@
       "highlights": [],
       "history": [],
       "id": "corp-ai",
-      "publishedAt": "2026-12-18",
+      "publishedAt": "2026-12-27",
       "readme": [
         "- 五个源码补丁（注入总线 `__evejsMods.register`，MOD_AUTHORING.md 附录 G）：\n  1. `moonMiningSpaceRuntime.js`：包装 `createFieldFromExtraction` 发出碎裂事件；\n  2. `miningNpcOperations.js`：导出内部函数供模组复用；\n  3. `contractRuntimeState.js`：导出 `createContract` 供模组以指定角色签发；\n  4. `charService.js`：导出角色自动创建与按名查找（\"军团AI\"发行人角色，无需玩家建号）；\n  5. `npcData.js`：向 `npcProfiles` / `npcLoadouts` 注入 `corp_ai_rorqual`（长须鲸级 28352）与 `corp_ai_orca`（逆戟鲸级 28606），\n     含开采先锋/工业核心/月矿压缩器装配。\n- 全部参数配置化；停用模组并重启服务端即恢复原版行为。\n- 261223.2 起单份合同物品列表上限 500 项：模组在正常签发与遗留矿石补发时会自动按 500 项分批开合同\n  （单批时行为与旧版一致，261130.2 同样兼容）。"
       ],
       "repo": "https://github.com/xxxuan42/evejs-mod-corp-ai",
       "requiresRestart": true,
-      "sha256": "c60400a6f63eb38c14c13b340fb7b559caea3893ea7170970ba08c1084dac33e",
-      "sizeBytes": 91930,
+      "sha256": "222da6e7ba07e77a097b33a910a9f48d34d593526534366d30da6d3f7d6699d0",
+      "sizeBytes": 93032,
       "tags": [
         "采矿",
         "月矿",
         "舰队"
       ],
-      "version": "0.3.3",
+      "version": "0.4.1",
       "source": "xxxuan42/evejs-mod-corp-ai",
       "downloads": 527,
       "cdnHits": 2
@@ -2202,7 +2202,7 @@
       ],
       "version": "1.2.35",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-mingwang-class",
-      "downloads": 231,
+      "downloads": 232,
       "cdnHits": 0
     },
     {
@@ -2268,7 +2268,7 @@
         {
           "mirror": "github",
           "priority": 1,
-          "url": "https://github.com/xxxuan42/evejs-mod-evejs-moonscan-all/releases/download/v1.2.0/evejs-moonscan-all-1.2.0.zip"
+          "url": "https://github.com/xxxuan42/evejs-mod-evejs-moonscan-all/releases/download/v1.3.0/evejs-moonscan-all-1.3.0.zip"
         }
       ],
       "evejsVersions": [
@@ -2279,22 +2279,22 @@
       "highlights": [],
       "history": [],
       "id": "evejs-moonscan-all",
-      "publishedAt": "2026-12-01",
+      "publishedAt": "2026-12-25",
       "readme": [
         "- 探针本身的行为不变：仍按 `explosionDelay`（属性 281）等待、按 `maxVelocity`（属性 37）飞行。\n- 组成包未安装 / 指定星系不在包内（例如 Pochven）时，保持服务端原本的失败关闭行为：只回传探针实际命中的那颗卫星。\n- **兼容当前与上一版服务端：EveJS `261223.2` / `261130.2`**（服务端 `E:\\Xuan\\YX\\EVE-X4\\EveJS-261125.3`）与客户端 `3724492`\n  （客户端 `D:\\XUAN\\EVE-3724492`）；更老版本不再声明兼容。需要启动器提供注入总线（`globalThis.__evejsMods`）。\n- 客户端契约已在 `3724492` 上复核：`OnMoonScanComplete(moonID, {typeID: 丰度})` 与\n  `OnScanNoMaterials(moonID)` 名称、参数均未变化，「卫星探测和分析」仍按字典渲染，无需客户端补丁。"
       ],
       "repo": "https://github.com/xxxuan42/evejs-mod-evejs-moonscan-all",
       "requiresRestart": true,
-      "sha256": "28e97444c95bf0dfaa05984395f92ecb5555377d4a993f86c3bdf74fb49f45b1",
-      "sizeBytes": 17424,
+      "sha256": "53ab2dd2def6d1d03151de17290e2ff1fbf12f9c37e68a1d2fa7d1907937d905",
+      "sizeBytes": 17657,
       "tags": [
         "卫星",
         "探测",
         "扫描"
       ],
-      "version": "1.2.0",
+      "version": "1.3.0",
       "source": "xxxuan42/evejs-mod-evejs-moonscan-all",
-      "downloads": 754,
+      "downloads": 755,
       "cdnHits": 6
     },
     {
@@ -2439,7 +2439,7 @@
       ],
       "version": "1.1.12",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-jita-xl-deploy",
-      "downloads": 277,
+      "downloads": 278,
       "cdnHits": 0
     },
     {
@@ -2458,7 +2458,7 @@
         {
           "mirror": "github",
           "priority": 1,
-          "url": "https://github.com/xxxuan42/evejs-mod-serenity-structure-skins/releases/download/v1.1.1/serenity-structure-skins-1.1.1.zip"
+          "url": "https://github.com/xxxuan42/evejs-mod-serenity-structure-skins/releases/download/v1.1.2/serenity-structure-skins-1.1.2.zip"
         }
       ],
       "evejsVersions": [
@@ -2469,14 +2469,14 @@
       "highlights": [],
       "history": [],
       "id": "serenity-structure-skins",
-      "publishedAt": "2026-12-01",
+      "publishedAt": "2026-12-25",
       "readme": [
         "- 模组不校验玩家是否拥有对应 SKIN 许可证；这是本地/私人服务器用的\n  直接应用方案。需要“必须持有许可证”时可以在此基础上加校验。\n- 服务端补丁只在内存里，磁盘上的 `server/` 文件不会被修改。"
       ],
       "repo": "https://github.com/xxxuan42/evejs-mod-serenity-structure-skins",
       "requiresRestart": true,
-      "sha256": "237491c3703c857e3704fe3a72d0abf6b0ba7988a5be7975465a68d9f969af82",
-      "sizeBytes": 78944,
+      "sha256": "9e138518d86e7db46d336b354842bf299d14a1fa1b170da2c10d1e24ff4a509e",
+      "sizeBytes": 80085,
       "tags": [
         "建筑",
         "涂装",
@@ -2484,7 +2484,7 @@
         "国服",
         "龙腾霄汉"
       ],
-      "version": "1.1.1",
+      "version": "1.1.2",
       "source": "xxxuan42/evejs-mod-serenity-structure-skins",
       "downloads": 234,
       "cdnHits": 3
@@ -2630,7 +2630,7 @@
       ],
       "version": "1.0.1",
       "source": "exiell/evejs-mod-evejs-fsd",
-      "downloads": 65,
+      "downloads": 66,
       "cdnHits": 3
     },
     {
@@ -2730,7 +2730,7 @@
       ],
       "version": "2.4.14",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-dafeiyu-armory",
-      "downloads": 1077,
+      "downloads": 1082,
       "cdnHits": 2
     },
     {
@@ -2896,7 +2896,7 @@
         {
           "mirror": "github",
           "priority": 1,
-          "url": "https://github.com/xxxuan42/evejs-mod-evejs-missile-retarget/releases/download/v1.8.0/evejs-missile-retarget-1.8.0.zip"
+          "url": "https://github.com/xxxuan42/evejs-mod-evejs-missile-retarget/releases/download/v1.9.0/evejs-missile-retarget-1.9.0.zip"
         }
       ],
       "evejsVersions": [
@@ -2907,14 +2907,14 @@
       "highlights": [],
       "history": [],
       "id": "evejs-missile-retarget",
-      "publishedAt": "2026-12-01",
+      "publishedAt": "2026-12-25",
       "readme": [
         "导弹还在飞，目标先死了？让它改追你当前锁定的目标。"
       ],
       "repo": "https://github.com/xxxuan42/evejs-mod-evejs-missile-retarget",
       "requiresRestart": true,
-      "sha256": "de8263318d4d5c1c77ce6adfdf1d0e12c5e83cb907ecc47226e309993dacf854",
-      "sizeBytes": 52326,
+      "sha256": "aae78c8a8b1706f666506225eabd76cf87b162ddd99f2d8707fd2bb566ed02f6",
+      "sizeBytes": 52741,
       "tags": [
         "导弹",
         "转火",
@@ -2922,9 +2922,9 @@
         "战斗",
         "自动"
       ],
-      "version": "1.8.0",
+      "version": "1.9.0",
       "source": "xxxuan42/evejs-mod-evejs-missile-retarget",
-      "downloads": 551,
+      "downloads": 553,
       "cdnHits": 2
     },
     {
@@ -3192,7 +3192,7 @@
       ],
       "version": "1.0.58",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-bahamut-titan",
-      "downloads": 220,
+      "downloads": 221,
       "cdnHits": 0
     },
     {
@@ -3452,7 +3452,7 @@
         {
           "mirror": "github",
           "priority": 1,
-          "url": "https://github.com/xxxuan42/evejs-mod-evejs-courier-ai/releases/download/v1.4.0/evejs-courier-ai-1.4.0.zip"
+          "url": "https://github.com/xxxuan42/evejs-mod-evejs-courier-ai/releases/download/v1.5.0/evejs-courier-ai-1.5.0.zip"
         }
       ],
       "evejsVersions": [
@@ -3463,15 +3463,15 @@
       "highlights": [],
       "history": [],
       "id": "evejs-courier-ai",
-      "publishedAt": "2026-12-01",
+      "publishedAt": "2026-12-25",
       "readme": [
         "公开快递合同一发布，服务端里的 NPC 快递员「快递AI」就会自己接单，驾驶方尖塔级把包裹送到目的地。",
         "> 适配版本：EveJS `261223.2`（当前版）与 `261130.2`（上一版），客户端 build `3724492`。清单同时声明这两个版本，更旧的服务端不再兼容。"
       ],
       "repo": "https://github.com/xxxuan42/evejs-mod-evejs-courier-ai",
       "requiresRestart": true,
-      "sha256": "61b07df602b559d12bd0de67d0a1499d1d01d84ce3fef26fcf4f56db7a9460c6",
-      "sizeBytes": 44492,
+      "sha256": "1a239d2c90371d6bb8462c2e2732e2cb66b3e5426387a192b0d201acf847ec35",
+      "sizeBytes": 44740,
       "tags": [
         "快递",
         "合同",
@@ -3481,9 +3481,9 @@
         "邮件通知",
         "席拉"
       ],
-      "version": "1.4.0",
+      "version": "1.5.0",
       "source": "xxxuan42/evejs-mod-evejs-courier-ai",
-      "downloads": 689,
+      "downloads": 690,
       "cdnHits": 2
     },
     {
@@ -3794,7 +3794,7 @@
         {
           "mirror": "github",
           "priority": 1,
-          "url": "https://github.com/xxxuan42/evejs-mod-evejs-auto-mining-compression/releases/download/v1.3.5/evejs-auto-mining-compression-1.3.5.zip"
+          "url": "https://github.com/xxxuan42/evejs-mod-evejs-auto-mining-compression/releases/download/v1.3.6/evejs-auto-mining-compression-1.3.6.zip"
         }
       ],
       "evejsVersions": [
@@ -3805,23 +3805,23 @@
       "highlights": [],
       "history": [],
       "id": "evejs-auto-mining-compression",
-      "publishedAt": "2026-12-18",
+      "publishedAt": "2026-12-25",
       "readme": [
         "无人机自动采矿 + 服务端自动压矿（EveJS 服务端内存注入型模组）。",
         "服务端 `server/src` 一个字节都不改：补丁通过启动器注入总线在**内存中**追加到目标模块，\n停用模组并重启服务端即完全还原。"
       ],
       "repo": "https://github.com/xxxuan42/evejs-mod-evejs-auto-mining-compression",
       "requiresRestart": true,
-      "sha256": "350453fe01082fedf789bedeab14dd12690548de195bc0047de37500f75a5848",
-      "sizeBytes": 57180,
+      "sha256": "56147c57ad03933ba7b1856e59a0bb379ee1d46fe381cc5ea0488adaf8f80708",
+      "sizeBytes": 59840,
       "tags": [
         "无人机",
         "采矿",
         "压缩"
       ],
-      "version": "1.3.5",
+      "version": "1.3.6",
       "source": "xxxuan42/evejs-mod-evejs-auto-mining-compression",
-      "downloads": 1027,
+      "downloads": 1028,
       "cdnHits": 14
     },
     {
@@ -3932,7 +3932,7 @@
         {
           "mirror": "github",
           "priority": 1,
-          "url": "https://github.com/xxxuan42/evejs-mod-evejs-stargate-jump-anywhere/releases/download/v1.1.3/evejs-stargate-jump-anywhere-1.1.3.zip"
+          "url": "https://github.com/xxxuan42/evejs-mod-evejs-stargate-jump-anywhere/releases/download/v1.1.4/evejs-stargate-jump-anywhere-1.1.4.zip"
         }
       ],
       "evejsVersions": [
@@ -3943,23 +3943,23 @@
       "highlights": [],
       "history": [],
       "id": "evejs-stargate-jump-anywhere",
-      "publishedAt": "2026-12-01",
+      "publishedAt": "2026-12-25",
       "readme": [
         "右键星门点「跳跃」直接过门，不再需要先把船贴近到星门 2500m 内。"
       ],
       "repo": "https://github.com/xxxuan42/evejs-mod-evejs-stargate-jump-anywhere",
       "requiresRestart": true,
-      "sha256": "abc886b2cf6e124e0e0080cf1feb0c941f52371b454a74194cbfff467815b690",
-      "sizeBytes": 38782,
+      "sha256": "1e3ec50b3611734dc5b563549e12bcd08751a0eaffa6e28e09f15420f727d791",
+      "sizeBytes": 39016,
       "tags": [
         "星门",
         "跳跃",
         "距离",
         "右键菜单"
       ],
-      "version": "1.1.3",
+      "version": "1.1.4",
       "source": "xxxuan42/evejs-mod-evejs-stargate-jump-anywhere",
-      "downloads": 413,
+      "downloads": 414,
       "cdnHits": 0
     },
     {
@@ -4365,7 +4365,7 @@
       ],
       "version": "1.1.16",
       "source": "jealous123456789/evejs-mod-better-loot",
-      "downloads": 2273,
+      "downloads": 2274,
       "cdnHits": 6
     },
     {
@@ -4520,7 +4520,7 @@
       ],
       "version": "1.1.11",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-threading-tune",
-      "downloads": 31,
+      "downloads": 32,
       "cdnHits": 0
     },
     {
@@ -4693,7 +4693,7 @@
         {
           "mirror": "github",
           "priority": 1,
-          "url": "https://github.com/xxxuan42/evejs-mod-evejs-industrial-module-fast-cycle/releases/download/v1.3.2/evejs-industrial-module-fast-cycle-1.3.2.zip"
+          "url": "https://github.com/xxxuan42/evejs-mod-evejs-industrial-module-fast-cycle/releases/download/v1.3.3/evejs-industrial-module-fast-cycle-1.3.3.zip"
         }
       ],
       "evejsVersions": [
@@ -4704,14 +4704,14 @@
       "highlights": [],
       "history": [],
       "id": "evejs-industrial-module-fast-cycle",
-      "publishedAt": "2026-12-01",
+      "publishedAt": "2026-12-25",
       "readme": [
         "把工业模块的循环时间统一改成 **5 秒**，并把消耗按循环比例下调；纯服务端内存补丁，\n不改客户端文件、不改数据库、不改服务端源码，停用模组并重启服务端即恢复原版。"
       ],
       "repo": "https://github.com/xxxuan42/evejs-mod-evejs-industrial-module-fast-cycle",
       "requiresRestart": true,
-      "sha256": "ca4d81e471ecacc02164fa191eca03a6c0cb8297e15c08d04130beccf961463d",
-      "sizeBytes": 27893,
+      "sha256": "2e98907bd7f9280c9791c5b04ae7a83bcfc1dde38885135d03fb3fe6a60409c4",
+      "sizeBytes": 27958,
       "tags": [
         "工业",
         "压缩",
@@ -4719,9 +4719,9 @@
         "工业核心",
         "燃料"
       ],
-      "version": "1.3.2",
+      "version": "1.3.3",
       "source": "xxxuan42/evejs-mod-evejs-industrial-module-fast-cycle",
-      "downloads": 655,
+      "downloads": 657,
       "cdnHits": 8
     },
     {
@@ -4771,7 +4771,7 @@
       ],
       "version": "1.0.15",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-bastion-10s",
-      "downloads": 337,
+      "downloads": 338,
       "cdnHits": 3
     },
     {
@@ -4824,7 +4824,7 @@
       "tags": [],
       "version": "1.8.10",
       "source": "Mimataer/evejs-mod-evejs-xin-shi-li-chuan",
-      "downloads": 624,
+      "downloads": 625,
       "cdnHits": 0
     },
     {
@@ -4937,7 +4937,7 @@
         {
           "mirror": "github",
           "priority": 1,
-          "url": "https://github.com/xxxuan42/evejs-mod-evejs-mobile-tractor-enhancement/releases/download/v1.8.3/evejs-mobile-tractor-enhancement-1.8.3.zip"
+          "url": "https://github.com/xxxuan42/evejs-mod-evejs-mobile-tractor-enhancement/releases/download/v1.9.0/evejs-mobile-tractor-enhancement-1.9.0.zip"
         }
       ],
       "evejsVersions": [
@@ -4959,14 +4959,14 @@
       ],
       "history": [],
       "id": "evejs-mobile-tractor-enhancement",
-      "publishedAt": "2026-12-04",
+      "publishedAt": "2026-12-25",
       "readme": [
         "1. 启用模组（`loader.js` 存在即启用），重启游戏服务端。\n2. 部署任意移动牵引装置即可生效；已经部署的装置会在下一轮牵引周期自动使用新的射程、速度与容量。\n3. 客户端物品信息窗口会同步显示新属性，不需要改客户端文件（容量显示为尽力同步，个别客户端版本可能仍显示旧值）。\n4. 货仓容量为 10,000,000 m³；×10 拾取仍受该容量限制，装不下的部分会留在残骸里，下一轮继续。\n5. 回收至货柜舱的合同交付仅对玩家角色放置的牵引装置生效；需设置有效的基地空间站或堡垒结构。非玩家放置的装置右键回收仍走原版：内容物弹出为太空货柜，装置本身收回货柜舱，不创建合同。\n6. 同一装置回收期间再次点击只会收到“正在回收”提示，不会重复处理。"
       ],
       "repo": "https://github.com/xxxuan42/evejs-mod-evejs-mobile-tractor-enhancement",
       "requiresRestart": true,
-      "sha256": "7528bcfd4c7303159d4a3c6ca8bda5a7c80d7ff7de6eae7aa3a71aae6fd35851",
-      "sizeBytes": 61052,
+      "sha256": "c5b9d0a7c464476a991c915a048e6d371def5703b078a50a6c1831e839cfb85a",
+      "sizeBytes": 62477,
       "tags": [
         "牵引",
         "打捞",
@@ -4975,9 +4975,9 @@
         "回收",
         "合同"
       ],
-      "version": "1.8.3",
+      "version": "1.9.0",
       "source": "xxxuan42/evejs-mod-evejs-mobile-tractor-enhancement",
-      "downloads": 540,
+      "downloads": 541,
       "cdnHits": 0
     },
     {
@@ -5177,7 +5177,7 @@
       ],
       "version": "1.0.29",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-shenqi-class",
-      "downloads": 244,
+      "downloads": 245,
       "cdnHits": 0
     },
     {
@@ -5223,7 +5223,7 @@
       ],
       "version": "0.98.3",
       "source": "Jason9269/evejs-mod-carrier-lightweight-warships",
-      "downloads": 557,
+      "downloads": 577,
       "cdnHits": 3
     },
     {
@@ -5926,7 +5926,7 @@
       ],
       "version": "1.0.29",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-lanjing-class",
-      "downloads": 445,
+      "downloads": 446,
       "cdnHits": 0
     },
     {
@@ -6134,7 +6134,7 @@
         {
           "mirror": "github",
           "priority": 1,
-          "url": "https://github.com/xxxuan42/evejs-mod-evejs-jumpdrive-to-star/releases/download/v1.24.0/evejs-jumpdrive-to-star-1.24.0.zip"
+          "url": "https://github.com/xxxuan42/evejs-mod-evejs-jumpdrive-to-star/releases/download/v1.25.0/evejs-jumpdrive-to-star-1.25.0.zip"
         }
       ],
       "evejsVersions": [
@@ -6145,24 +6145,24 @@
       "highlights": [],
       "history": [],
       "id": "evejs-jumpdrive-to-star",
-      "publishedAt": "2026-12-01",
+      "publishedAt": "2026-12-25",
       "readme": [
         "> 适配：EveJS **261223.2（当前版）** 与 **261130.2（上一版）** + EVE 客户端 **build 3724492**（V24.02，Python 2.7）。\n> 旧 HUD 与新「舰船控制面板」都可用：旧 HUD 按钮在左侧按钮列，新 HUD 按钮在中央圆环左上方，两者外围都有 5 秒冷却细弧。",
         "跳跃引擎：一键把飞船跳到当前终点。用法：①在星图/信息面板把目标设为终点（星系、空间站、建筑、星门、天体、小行星带、深空书签、虫洞空间星系均可）；②点击 HUD 右侧的跳跃按钮（悬停可看使用说明）。落点规则：星系终点→恒星表面上方 1000km 随机点；若该星系有活跃任务地点→直接落到任务地点表面外 14m（无需再右键跃迁一次）；空间站/建筑/星门/天体/小行星带/深空书签→目标表面外 14m 随机点。跨星系播放约 3–4 秒旗舰跳跃动画，同星系为 5 秒充能后落到精确终点。任何飞船可用，不检查跳跃引擎、不消耗燃料、不检查距离。按钮与登录载荷由本模组自带；仅服务端内存补丁，不改客户端文件、数据库与服务端源码。"
       ],
       "repo": "https://github.com/xxxuan42/evejs-mod-evejs-jumpdrive-to-star",
       "requiresRestart": true,
-      "sha256": "99734899887d6b1aff7bd1d6a8cc89c1e947841525f13d8d5a241b94af9ee177",
-      "sizeBytes": 78961,
+      "sha256": "6a0da01c2ed7b123d5bf45aaa34ef970b58aadc4a8fd5cc0f6b7339961c796a0",
+      "sizeBytes": 78967,
       "tags": [
         "跳跃引擎",
         "跳跃",
         "HUD",
         "落点"
       ],
-      "version": "1.24.0",
+      "version": "1.25.0",
       "source": "xxxuan42/evejs-mod-evejs-jumpdrive-to-star",
-      "downloads": 974,
+      "downloads": 975,
       "cdnHits": 8
     },
     {
@@ -6357,7 +6357,7 @@
       ],
       "version": "2.9.0",
       "source": "wbllm99199/evejs-mod-fighter-auto-engage",
-      "downloads": 390,
+      "downloads": 391,
       "cdnHits": 3
     },
     {
@@ -6410,14 +6410,14 @@
       ],
       "version": "1.0.34",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-molang-class",
-      "downloads": 533,
+      "downloads": 534,
       "cdnHits": 0
     }
   ],
   "signature": {
     "alg": "ed25519",
     "keyId": "944f9c6ed4b6",
-    "sig": "VAdSLDTOx254ucv3bGYlUUI58jx1k55LKlH7CCS1aPqjryl1dGJ8oDD4kGtFrkVXfRpDMatz5M5Y/5zXk9HCCQ==",
-    "signedAt": "2026-12-27T03:20:38.137Z"
+    "sig": "ftSwbyruZ9EPQkipOETBjCsB2+bYxNcxuaILAjbk5/SA9wqemQCWdy684XE1BHyj1JgKzpzXWfX6X3opWgjfBQ==",
+    "signedAt": "2026-12-27T04:06:35.876Z"
   }
 }
