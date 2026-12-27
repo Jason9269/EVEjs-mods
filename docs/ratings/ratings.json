@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1798357245473,
+  "generatedAt": 1798385768688,
   "mods": {
     "belt-respawn-cooldown": {
       "stars": 1,
@@ -17,17 +17,17 @@
       ]
     },
     "better-loot": {
-      "stars": 7,
+      "stars": 8,
       "comments": 0,
       "average": 5,
-      "count": 7,
+      "count": 8,
       "withText": 0,
       "histogram": [
         0,
         0,
         0,
         0,
-        7
+        8
       ]
     },
     "bug-fixes": {
@@ -520,6 +520,20 @@
         0
       ]
     },
+    "evejs-skyhook-reagent-boost": {
+      "stars": 1,
+      "comments": 0,
+      "average": 5,
+      "count": 1,
+      "withText": 0,
+      "histogram": [
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
     "evejs-sleeper-drifters": {
       "stars": 6,
       "comments": 2,
@@ -596,6 +610,20 @@
       "average": 5,
       "count": 1,
       "withText": 4,
+      "histogram": [
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    "evejs-wormhole-anomaly-repair-261028": {
+      "stars": 1,
+      "comments": 0,
+      "average": 5,
+      "count": 1,
+      "withText": 0,
       "histogram": [
         0,
         0,
@@ -846,6 +874,6 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "evejs-ratings-2026-10-01",
-    "sig": "1CUAlRmNRu5zC7cKt198lMZEMD7S0hkYPYh573QkpFUZb2AhJXRFmJ9les+3iLUr9H3vLW6ISNdxQ6Vwmj87DA=="
+    "sig": "cUK+XQNRaNpjoD4TzI8RMUBAaxVSTT8eSSTkQP6Pk4IODn6SGo1RnxVfXb2r/iV0m9R+8P4XjEdQGeAfOPjhCw=="
   }
 }

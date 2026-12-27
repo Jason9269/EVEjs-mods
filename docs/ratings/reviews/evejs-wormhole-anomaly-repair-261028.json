@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": 1798385768688,
+  "modId": "evejs-wormhole-anomaly-repair-261028",
+  "reviews": [],
+  "stars": {
+    "count": 1,
+    "keys": [
+      "970032a51332"
+    ]
+  },
+  "signature": {
+    "alg": "ed25519",
+    "keyId": "evejs-ratings-2026-10-01",
+    "sig": "1vRpjbCgJ0dGUqWrTtSF9rSJIoQ1T708lQo9FhP78GV4Lr/RunKUlPlMy8CBXh6DYH3hD+j3MDKxTFNFo1ySBQ=="
+  }
+}
