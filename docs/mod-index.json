@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-12-27T02:04:03.581Z",
+  "publishedAt": "2026-12-27T02:47:17.487Z",
   "mods": [
     {
       "author": {
@@ -1754,7 +1754,7 @@
       ],
       "version": "1.4.13",
       "source": "jealous123456789/evejs-mod-mission-content-repair",
-      "downloads": 6496,
+      "downloads": 6503,
       "cdnHits": 6
     },
     {
@@ -4771,7 +4771,7 @@
       ],
       "version": "1.0.15",
       "source": "moyuxitypebigFatfish/evejs-mod-evejs-bastion-10s",
-      "downloads": 335,
+      "downloads": 336,
       "cdnHits": 3
     },
     {
@@ -5778,7 +5778,7 @@
       ],
       "version": "0.2.17",
       "source": "wbllm99199/evejs-mod-ship-fighter-conversion",
-      "downloads": 287,
+      "downloads": 290,
       "cdnHits": 0
     },
     {
@@ -6357,7 +6357,7 @@
       ],
       "version": "2.9.0",
       "source": "wbllm99199/evejs-mod-fighter-auto-engage",
-      "downloads": 384,
+      "downloads": 387,
       "cdnHits": 3
     },
     {
@@ -6417,7 +6417,7 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "944f9c6ed4b6",
-    "sig": "fnqSfWWoAE3qsqYyT0EkHtObdF+Kk79sltRZvACxpApa8SQS7vBuyDdkb7E278fMVPXgFo7JWrA6Didk7fqXBA==",
-    "signedAt": "2026-12-27T02:04:03.589Z"
+    "sig": "+kT3KSNhRgtJqO07J6TfN/L4MtbhKAx6iqnx0IKtTpjDXIF9S1FNdUma7/O/zqP9T1M4ErcrpedRd0GWiDb6Dw==",
+    "signedAt": "2026-12-27T02:47:17.494Z"
   }
 }
