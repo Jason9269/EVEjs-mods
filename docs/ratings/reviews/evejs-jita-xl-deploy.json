@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": 1798345235602,
+  "modId": "evejs-jita-xl-deploy",
+  "reviews": [],
+  "stars": {
+    "count": 1,
+    "keys": [
+      "b993d7ff3af4"
+    ]
+  },
+  "signature": {
+    "alg": "ed25519",
+    "keyId": "evejs-ratings-2026-10-01",
+    "sig": "r3I/N8X3vyxzMlmFi+yugGU8s7GiLX5MPoq754SBb2ZufS0JepiKlGy8GsGv/rW7Ra53No8CdhCqm85wf0VyAQ=="
+  }
+}

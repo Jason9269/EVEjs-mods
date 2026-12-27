@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1798318846026,
+  "generatedAt": 1798357835575,
   "modId": "mission-content-repair",
   "reviews": [
     {
@@ -190,6 +190,6 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "evejs-ratings-2026-10-01",
-    "sig": "6XYSy85LbTTqi58Zf+BEK13GwuXwarmFJzhRd+Fqddu+YeO8iG9jPz8RR+GWV+y3p1Sqc9dX2LZpz1ic4XZ/Cg=="
+    "sig": "V8lhNn3ghq53NMgfamDhW2VU/xpNTKS8BbE4ZWk72mybUtZo7u0Ldbj8oUgdiTR9M1WcWS6iesZ4eayrDVwgAw=="
   }
 }
