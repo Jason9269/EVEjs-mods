@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1798385768688,
+  "generatedAt": 1798476718398,
   "mods": {
     "belt-respawn-cooldown": {
       "stars": 1,
@@ -717,17 +717,17 @@
       ]
     },
     "mission-content-repair": {
-      "stars": 42,
+      "stars": 44,
       "comments": 8,
       "average": 5,
-      "count": 42,
+      "count": 44,
       "withText": 8,
       "histogram": [
         0,
         0,
         0,
         0,
-        42
+        44
       ]
     },
     "mobile-tractor-enhancement": {
@@ -874,6 +874,6 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "evejs-ratings-2026-10-01",
-    "sig": "cUK+XQNRaNpjoD4TzI8RMUBAaxVSTT8eSSTkQP6Pk4IODn6SGo1RnxVfXb2r/iV0m9R+8P4XjEdQGeAfOPjhCw=="
+    "sig": "mfsn0blI2cWs0G+BiIT0rfvC/2/q6WQ4KzrsgC9mUzdHIk9cPqp7jg0NlxrtIdgPua/hG4O3hWVjzljhGLoRDw=="
   }
 }
