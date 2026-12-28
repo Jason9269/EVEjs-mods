@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-12-28T12:10:47.166Z",
+  "publishedAt": "2026-12-28T12:15:20.976Z",
   "mods": [
     {
       "author": {
@@ -373,7 +373,7 @@
       ],
       "version": "1.1.14",
       "source": "diguo520/evejs-mod-evejs-autolockfire",
-      "downloads": 3069,
+      "downloads": 3071,
       "cdnHits": 2
     },
     {
@@ -1630,7 +1630,7 @@
       ],
       "version": "1.7.6",
       "source": "xxxuan42/evejs-mod-evejs-skyhook-reagent-boost",
-      "downloads": 1283,
+      "downloads": 1284,
       "cdnHits": 2
     },
     {
@@ -1754,7 +1754,7 @@
       ],
       "version": "1.4.15",
       "source": "jealous123456789/evejs-mod-mission-content-repair",
-      "downloads": 6882,
+      "downloads": 6894,
       "cdnHits": 0
     },
     {
@@ -6417,7 +6417,7 @@
   "signature": {
     "alg": "ed25519",
     "keyId": "944f9c6ed4b6",
-    "sig": "ELDIo5iTkGmuCsO7+EHhp7Z+IeBTkU+XCrRS4hA1LGiOaBaLKlb2RF/BX6X/08T/wI0/9v2rNCfTWNOYOuEBCQ==",
-    "signedAt": "2026-12-28T12:10:47.173Z"
+    "sig": "WbqRzGand1NgrcZ7uOvz1BhK/OUD7Kgwbq3rhHFSy4JR7EePcIeb0s7EwvTyuMtDi4f8/kobP96sVESODNIEAA==",
+    "signedAt": "2026-12-28T12:15:20.983Z"
   }
 }
